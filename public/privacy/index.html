@@ -243,7 +243,7 @@
 
   <h1 class="title">Política de privacidad</h1>
   <p class="subtitle">KonquerAI: web y aplicación móvil</p>
-  <p class="updated">Última actualización: 4 de diciembre de 2026</p>
+  <p class="updated">Última actualización: 5 de diciembre de 2026</p>
 
   <article>
 
@@ -284,14 +284,18 @@
     <p class="legal-base"><strong>Base legal:</strong> interés legítimo en mantener el servicio operativo y seguro.</p>
 
     <h3>2.4. Tu correo, solo si decides conectarlo</h3>
-    <p>Puedes conectar tu buzón de correo para que tus facturas y albaranes entren solos en tu cuenta. Es opcional. Si lo haces:</p>
+    <p>Puedes conectar tu buzón de correo para que tus facturas y albaranes entren solos en tu cuenta. Es opcional. Se conecta de una de estas dos formas:</p>
     <ul>
-      <li><strong>Tu contraseña del correo</strong> se cifra en tu propio dispositivo antes de enviarse y se guarda cifrada. Solo la descifra, de forma automática, el servidor que entra en tu buzón.</li>
+      <li><strong>Con la contraseña de tu correo</strong> (correo de tu empresa o de tu hosting). Se cifra en tu propio dispositivo antes de enviarse y se guarda cifrada. Solo la descifra, de forma automática, el servidor que entra en tu buzón.</li>
+      <li><strong>Con «Entrar con Microsoft»</strong> (Outlook.com, Hotmail, Live y Microsoft 365). No nos das tu contraseña: la escribes solo en la página de Microsoft y allí das un <strong>permiso de solo lectura</strong> (leer tu correo y tus datos básicos de cuenta). Microsoft nos entrega una llave de ese permiso, que guardamos cifrada y que solo abre el servidor que lee tu buzón. Puedes retirar el permiso cuando quieras, también desde tu cuenta de Microsoft (<em>account.live.com/consent/Manage</em>, o <em>myapps.microsoft.com</em> si es un correo de empresa). Si lo retiras, el servidor deja de poder entrar, te lo decimos en la app y las facturas que ya están en tu cuenta se quedan. Hasta una hora después de retirarlo puede seguir funcionando el último acceso que Microsoft dio.</li>
+    </ul>
+    <p>En ambos casos:</p>
+    <ul>
       <li><strong>Qué miramos:</strong> el remitente, el asunto, la fecha y el tipo de contenido de tus correos recibidos, incluida la papelera, para encontrar facturas y albaranes. No miramos los enviados, los borradores ni el correo no deseado.</li>
       <li><strong>Qué guardamos:</strong> solo los correos que parecen una factura o un albarán, con sus adjuntos. Puede colarse alguno que no lo sea. Del resto no guardamos nada.</li>
       <li><strong>Qué no hacemos:</strong> borrar, mover o marcar tus correos, ni enviar nada en tu nombre.</li>
     </ul>
-    <p>Puedes desconectarlo cuando quieras en <strong>Mi empresa → Recibir facturas por correo</strong>: borramos tu contraseña al momento y las copias de trabajo de tus correos en unos minutos. Las facturas que ya están en tu cuenta se quedan.</p>
+    <p>Puedes desconectarlo cuando quieras en <strong>Mi empresa → Recibir facturas por correo</strong>: borramos tu contraseña o el permiso de Microsoft al momento y las copias de trabajo de tus correos en unos minutos. Las facturas que ya están en tu cuenta se quedan.</p>
     <p class="legal-base"><strong>Base legal:</strong> tu consentimiento, que puedes retirar en cualquier momento.</p>
 
     <h3>2.5. Lo que NO recogemos</h3>
@@ -362,6 +366,7 @@
     <h2 id="eliminacion-de-datos"><span class="num">§ 06</span>Cuánto tiempo conservamos tus datos</h2>
     <ul>
       <li><strong>Mientras tu cuenta esté activa</strong>: conservamos todos tus datos para que puedas usar el servicio.</li>
+      <li><strong>Los correos que te llegan, 90 días</strong>: el contenido de los correos recibidos en KonquerAI (texto, formato y adjuntos del correo) se borra automáticamente a los 90 días. Se queda quién lo envió, el asunto, la fecha y el estado, que hacen falta para no repetir facturas y para atender incidencias. Tus facturas y sus PDF no se tocan: siguen en tu cuenta mientras la tengas. La copia de trabajo del servidor que lee tu buzón, si lo conectas, se conserva 90 días como máximo y se borra a los pocos minutos si te desconectas.</li>
       <li><strong>Cuando cierras tu cuenta</strong>: el borrado es <strong>inmediato y completo</strong>. Eliminamos en segundos tu perfil, presupuestos, facturas, clientes, proveedores, configuración del negocio y sesiones activas. La acción no se puede deshacer. El RGPD nos otorga hasta 30 días como plazo máximo legal de borrado, pero no necesitamos ese margen.</li>
       <li><strong>Datos de facturación tras cierre de cuenta</strong>: cuando borras tu cuenta, eliminamos también todas las facturas y presupuestos que hayas creado en KonquerAI. Recuerda que, como autónomo, eres tú quien tiene la obligación legal de conservar tus registros fiscales durante 4 años (Ley 58/2003, art. 70). Antes de cerrar tu cuenta, asegúrate de descargar y guardar localmente los documentos que necesites conservar.</li>
       <li><strong>Nuestros propios registros</strong>: conservaremos durante el plazo legal exigible los datos mínimos necesarios para acreditar nuestra relación contractual contigo (fecha de alta, fecha de baja, facturas que KonquerAI te haya emitido por el servicio). Esto deriva de <strong>nuestras</strong> obligaciones fiscales como prestadores del servicio, no del contenido que tú almacenaste en la app.</li>
@@ -387,7 +392,8 @@
     <ul>
       <li>Toda la comunicación con nuestros servidores va cifrada por HTTPS / TLS.</li>
       <li>La contraseña de tu cuenta de KonquerAI se almacena con hash + salt (Supabase Auth — bcrypt).</li>
-      <li>La contraseña de tu correo, si lo conectas, se cifra en tu dispositivo y se guarda cifrada. La llave para abrirla está en un servidor distinto del que la guarda.</li>
+      <li>La contraseña de tu correo, si lo conectas con contraseña, se cifra en tu dispositivo y se guarda cifrada. La llave para abrirla está en un servidor distinto del que la guarda.</li>
+      <li>Si conectas Outlook, Hotmail o Microsoft 365 con «Entrar con Microsoft», no guardamos ninguna contraseña tuya: el permiso de solo lectura que te da Microsoft se guarda cifrado de la misma manera.</li>
       <li>Los tokens de sesión en el dispositivo se guardan en el almacenamiento seguro del sistema operativo (Keychain en iOS, EncryptedSharedPreferences en Android).</li>
       <li>Aplicamos reglas de seguridad a nivel de fila (Row Level Security) para que cada usuario solo pueda acceder a sus propios datos.</li>
     </ul>
