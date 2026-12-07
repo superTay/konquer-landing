@@ -67,6 +67,8 @@ export default defineConfig({
       filter: (page) =>
         !page.includes('/legal/') &&
         !page.includes('/precios') &&
+        // /oferta (beta de 5 fundadores) solo se comparte por enlace: noindex y fuera del sitemap
+        !page.endsWith('/oferta/') &&
         !page.endsWith('/newsletter/') &&
         (hasPublishedPosts || !page.endsWith('/blog/')),
     }),

@@ -8,6 +8,8 @@
  * cómo trabajamos juntos → bonus → precio y urgencia → quién está detrás →
  * preguntas → cierre («dentro» por WhatsApp).
  * Reutiliza el sistema visual de la home (Hero, Preguntas, Contacto, Header y Footer con props).
+ * Oculta a buscadores mientras dure la beta (noindex y fuera del sitemap): solo llega quien
+ * recibe el enlace por WhatsApp (decisión de Christian, 2026-12-07).
  */
 import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
@@ -52,6 +54,7 @@ const faqs = [
   description="Presupuestos el mismo día, cada factura en su sitio y tu caja controlada con semanas de margen. Sin aprender nada: lo montamos nosotros. Solo 5 plazas de fundador."
   ogTitle="La mitad de tu papeleo, fuera en tu primer mes. Y tu negocio, por fin en orden."
   ogDescription="5 plazas de fundador: montaje y primer mes gratis, después 97 €/mes para siempre."
+  noindex
 >
   <Header variant="oferta" />
   <main>
