@@ -23,7 +23,8 @@ LinkedIn, el boca a boca, el blog o una llamada en frío, muchas veces desde el 
 KonquerAI monta y acompaña la oficina administrativa digital de estos negocios: un equipo de empleados
 digitales que hace presupuestos, ordena compras y facturas y lleva la caja, con todo en un solo sitio,
 al día y a un clic. Éxito para el cliente: orden, control, tiempo, tranquilidad y libertad. Éxito para
-la landing: que el visitante contacte (WhatsApp, email o LinkedIn) para una llamada de 15 minutos.
+la landing: que el visitante pida una de las 5 plazas de fundador (WhatsApp con «dentro»; email o LinkedIn
+como alternativa).
 
 ## Positioning
 
@@ -35,8 +36,10 @@ detrás.").
 
 ## Operating Context
 
-Se vende con llamada de 15-20 min (descubrimiento) y una segunda reunión con presentación y precio.
-La web no muestra precios: se dan en la llamada. El canal natural del cliente es WhatsApp. La
+Desde el 2026-12-07 la home es la página de la oferta v2 (beta de 5 fundadores, arranque el lunes 11 de
+enero) y sí muestra el precio: normal 750 € de montaje + 120 €/mes; fundadores, montaje y primer mes gratis
+y después 97 €/mes para siempre. Texto aprobado en iAmasters OS › konquerai/01-estrategia/oferta/.
+El canal natural del cliente es WhatsApp. La
 herramienta tiene app móvil (tiendas) y versión web (app.konquerai.com) para clientes existentes.
 
 ## Capabilities and Constraints
@@ -48,7 +51,7 @@ herramienta tiene app móvil (tiendas) y versión web (app.konquerai.com) para c
 - Tesorería: hoy por subida de extracto bancario; la conexión directa con el banco no se promete.
 - IVA: "cuánto vas acumulando", estimación de gestión, nunca cifra fiscal oficial.
 - Verifactu: *pendiente* confirmar si la factura cumple hoy; no usar como gancho hasta entonces.
-- Precio de lanzamiento existe, pero no se publica en la web.
+- Precio publicado en la home (oferta v2). `src/pages/_precios.astro` (sin ruta) conserva el checkout antiguo de 490 € + 97 €.
 
 ## Brand Commitments
 
