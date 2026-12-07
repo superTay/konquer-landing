@@ -1,0 +1,247 @@
+---
+/**
+ * Entrega — "Cómo trabajamos juntos": tres cosas y una hora (oferta v2, cerrada el 2026-12-07).
+ * La hoja de la derecha imita un parte de trabajo: las tres cosas que pedimos y la medición de
+ * horas de papeleo (al empezar y al final del mes). Los huecos van en blanco a propósito:
+ * no hay cifras de la beta todavía.
+ */
+const cosas = [
+  {
+    titulo: "Tus presupuestos de siempre",
+    texto: "Tu logo, tus datos, tus partidas y precios y algún presupuesto antiguo, para que tu asistente presupueste como tú desde el primer día.",
+  },
+  {
+    titulo: "Tu correo",
+    texto: "Lo conectamos juntos en dos minutos, para que no vuelvas a buscar una factura ni un albarán.",
+  },
+  {
+    titulo: "El extracto de tu banco",
+    texto: "Te enseñamos a descargarlo y subirlo, para que veas quién te debe, qué debes y cómo va a ir tu caja.",
+  },
+];
+---
+
+<section class="entrega" id="como-trabajamos">
+  <div class="container-narrow entrega-inner">
+    <div class="entrega-copy">
+      <h2 class="entrega-h2 reveal">Cómo trabajamos juntos</h2>
+      <p class="entrega-lead reveal">
+        Nosotros lo montamos todo. De ti solo necesitamos <strong>tres cosas</strong>, y las hacemos
+        juntos en <strong>una hora</strong>.
+      </p>
+      <p class="entrega-close reveal">
+        Lo demás es cosa nuestra. Y durante todo el primer mes nos tienes por WhatsApp, de lunes a viernes.
+      </p>
+    </div>
+
+    <article class="parte reveal" aria-label="Tu hora de arranque">
+      <header class="parte-head">
+        <span class="parte-title">Tu hora de arranque</span>
+        <span class="parte-ref">1 hora, contigo</span>
+      </header>
+
+      <ol class="parte-list">
+        {cosas.map((c, i) => (
+          <li class="parte-row">
+            <span class="parte-n" aria-hidden="true">{i + 1}</span>
+            <div>
+              <h3 class="parte-item">{c.titulo}</h3>
+              <p class="parte-text">{c.texto}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+
+      <footer class="parte-medida">
+        <p class="parte-medida-text">
+          En esa misma hora apuntamos cuántas horas dedicas hoy al papeleo. Al final del mes lo
+          volvemos a mirar, para que veas con tus propios números lo que has recuperado.
+        </p>
+        <dl class="parte-fields">
+          <div class="parte-field">
+            <dt>Hoy</dt>
+            <dd><span class="parte-blank" aria-label="por apuntar"></span> h de papeleo al mes</dd>
+          </div>
+          <div class="parte-field">
+            <dt>Al final del mes</dt>
+            <dd><span class="parte-blank" aria-label="por apuntar"></span> h de papeleo al mes</dd>
+          </div>
+        </dl>
+      </footer>
+    </article>
+  </div>
+</section>
+
+<style>
+  .entrega {
+    background: #fff;
+    padding-block: clamp(4.5rem, 9vw, 8rem);
+  }
+
+  .entrega-inner {
+    max-width: 1180px;
+    display: grid;
+    gap: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  @media (min-width: 960px) {
+    .entrega-inner {
+      grid-template-columns: 0.85fr 1.15fr;
+      column-gap: 5rem;
+      align-items: start;
+    }
+    .entrega-copy { position: sticky; top: 7rem; }
+  }
+
+  .entrega-copy {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .entrega-h2 {
+    font-size: clamp(2rem, 4.4vw, 3.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  .entrega-lead {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    font-size: clamp(1.25rem, 2.1vw, 1.625rem);
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+    max-width: 26ch;
+  }
+
+  .entrega-lead strong {
+    font-weight: 700;
+    color: var(--color-teal-dark);
+  }
+
+  .entrega-close {
+    font-size: clamp(1.0625rem, 1.4vw, 1.1875rem);
+    line-height: 1.6;
+    color: var(--color-slate);
+    max-width: 38ch;
+  }
+
+  /* ── Hoja tipo parte de trabajo (misma familia que la hoja del caso real) ── */
+  .parte {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+    box-shadow: 0 30px 70px -40px rgba(11, 31, 36, 0.4);
+    transform: rotate(0.5deg);
+  }
+
+  .parte-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--color-ink);
+  }
+
+  .parte-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+
+  .parte-ref {
+    align-self: end;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-teal-dark);
+  }
+
+  .parte-list {
+    list-style: none;
+  }
+
+  .parte-row {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr;
+    gap: 1rem;
+    padding-block: 1.25rem;
+    border-bottom: 1px dashed var(--color-border);
+  }
+
+  .parte-n {
+    width: 2.25rem;
+    height: 2.25rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--color-teal-light);
+    color: #00695C;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .parte-item {
+    font-size: clamp(1.125rem, 1.6vw, 1.3125rem);
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+
+  .parte-text {
+    margin-top: 0.35rem;
+    line-height: 1.6;
+    color: var(--color-slate);
+  }
+
+  .parte-medida {
+    margin-top: 1.5rem;
+    padding: clamp(1.1rem, 2.4vw, 1.5rem);
+    border-radius: 6px;
+    background: var(--color-ink);
+    color: rgba(255, 255, 255, 0.82);
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .parte-medida-text {
+    line-height: 1.6;
+  }
+
+  .parte-fields {
+    display: grid;
+    gap: 0.75rem 2rem;
+  }
+
+  @media (min-width: 600px) {
+    .parte-fields { grid-template-columns: 1fr 1fr; }
+  }
+
+  .parte-field dt {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-teal);
+  }
+
+  .parte-field dd {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .parte-blank {
+    display: inline-block;
+    width: 3.5rem;
+    border-bottom: 2px dashed rgba(0, 209, 178, 0.7);
+    height: 1.25rem;
+  }
+
+  @media (max-width: 599px) {
+    .parte { transform: none; }
+  }
+</style>

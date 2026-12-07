@@ -9,3 +9,8 @@ export const whatsappUrl = (message = "Hola, quiero saber más sobre KonquerAI")
 
 export const emailUrl = (subject = "Quiero saber más sobre KonquerAI") =>
   `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}`;
+
+// Oferta de fundadores (v2, 2026-12-07): el cierre aprobado es «contéstame con un "dentro"».
+// Todos los CTA de la oferta abren WhatsApp con ese mensaje ya escrito.
+export const PLAZA_MESSAGE = "Dentro. Quiero una de las 5 plazas de fundador de KonquerAI.";
+export const plazaUrl = () => whatsappUrl(PLAZA_MESSAGE);

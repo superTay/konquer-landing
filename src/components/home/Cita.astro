@@ -1,0 +1,61 @@
+---
+/**
+ * Cita — cierre de los 3 pasos (oferta v2). Resume el sistema entero en una frase.
+ * Texto aprobado: «Delegar no es perder el control. Es dejar de controlar cada movimiento
+ * para empezar a controlar el resultado.»
+ */
+---
+
+<section class="cita" aria-label="Delegar">
+  <div class="container-narrow cita-inner">
+    <blockquote class="cita-quote reveal">
+      <p>
+        <span class="cita-mark" aria-hidden="true">«</span>Delegar no es perder el control.
+        <span class="cita-turn">Es dejar de controlar cada movimiento para empezar a controlar <span class="cita-end"><em>el resultado</em>.<span class="cita-mark" aria-hidden="true">»</span></span></span>
+      </p>
+    </blockquote>
+  </div>
+</section>
+
+<style>
+  .cita {
+    background:
+      radial-gradient(55% 90% at 90% 10%, rgba(0, 209, 178, 0.16), transparent 70%),
+      var(--color-ink);
+    color: #fff;
+    padding-block: clamp(4.5rem, 10vw, 8.5rem);
+  }
+
+  .cita-inner {
+    max-width: 1180px;
+  }
+
+  .cita-quote p {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: clamp(2rem, 4.6vw, 4rem);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    max-width: 24ch;
+  }
+
+  .cita-turn {
+    display: block;
+    margin-top: 0.4em;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.72);
+  }
+
+  .cita-turn em {
+    font-style: normal;
+    font-weight: 700;
+    color: var(--color-teal);
+  }
+
+  .cita-end { white-space: nowrap; }
+
+  .cita-mark {
+    color: var(--color-orange);
+  }
+</style>

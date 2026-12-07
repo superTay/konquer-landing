@@ -1,33 +1,44 @@
 ---
 /**
- * index.astro — Home de KonquerAI (borrador de copy, posicionamiento de octubre 2026).
- * Fuente del mensaje: iAmasters OS › konquerai/01-estrategia y 02-venta, y posts de LinkedIn.
- * Recorrido: equipo → dolor → qué vendemos → tu equipo en 21 días → caso real →
- * tres caminos → preguntas → historia → contacto. Sin precios: se dan en la llamada.
+ * index.astro — Home de KonquerAI como página de la oferta v2 (beta de 5 fundadores, 2026-12-07).
+ * Fuente del texto: iAmasters OS › konquerai/01-estrategia/oferta/
+ *   oferta-konquerai-beta-fundadores-whatsapp.md (aprobado palabra por palabra) y
+ *   oferta-konquerai-v2-en-construccion.md (el porqué de cada pieza).
+ * Recorrido (orden No-Phone): outcome → 3 pasos → cita → caso real (prueba del paso 1) →
+ * cómo trabajamos juntos → todo lo que hace → bonus → precio y urgencia → preguntas →
+ * historia del fundador → cierre («dentro» por WhatsApp).
  */
 import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Hero from "../components/home/Hero.astro";
-import Problema from "../components/home/Problema.astro";
-import LoQueVendemos from "../components/home/LoQueVendemos.astro";
-import Equipo from "../components/home/Equipo.astro";
+import Pasos from "../components/home/Pasos.astro";
+import Cita from "../components/home/Cita.astro";
 import CasoReal from "../components/home/CasoReal.astro";
-import TresCaminos from "../components/home/TresCaminos.astro";
+import Entrega from "../components/home/Entrega.astro";
+import Funciones from "../components/home/Funciones.astro";
+import Bonus from "../components/home/Bonus.astro";
+import Precio from "../components/home/Precio.astro";
 import Preguntas from "../components/home/Preguntas.astro";
 import Historia from "../components/home/Historia.astro";
 import Contacto from "../components/home/Contacto.astro";
 import Footer from "../components/Footer.astro";
 ---
 
-<Base>
+<Base
+  description="La mitad de tu papeleo, fuera en tu primer mes. Presupuestos el mismo día, cada factura en su sitio y tu caja controlada. Para autónomos de la construcción y las reformas. 5 plazas de fundador."
+  ogTitle="KonquerAI · La mitad de tu papeleo, fuera en tu primer mes"
+  ogDescription="Presupuestos el mismo día, cada factura en su sitio y tu caja controlada con semanas de margen. Sin aprender nada: lo montamos nosotros."
+>
   <Header />
   <main>
     <Hero />
-    <Problema />
-    <LoQueVendemos />
-    <Equipo />
+    <Pasos />
+    <Cita />
     <CasoReal />
-    <TresCaminos />
+    <Entrega />
+    <Funciones />
+    <Bonus />
+    <Precio />
     <Preguntas />
     <Historia />
     <Contacto />

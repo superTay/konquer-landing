@@ -1,7 +1,7 @@
 ---
 /**
- * Hero — titular "El equipo" (elegido por Christian, 2026-10-16).
- * Texto a la izquierda y el pintor de fondo. Las fotos de los empleados viven en la sección del equipo.
+ * Hero — outcome de la oferta v2 (cerrado el 2026-12-07, oferta-konquerai-v2-en-construccion.md §1A).
+ * Texto a la izquierda y el pintor de fondo. Las fotos de los asistentes viven en los 3 pasos.
  * Fondo: src/assets/equipo/hero-fondo.jpg (si falta, se muestra la variante clara).
  */
 import { Image } from "astro:assets";
@@ -27,25 +27,24 @@ const fondo = Object.values(fotos)[0]?.default ?? null;
   <div class="hero-inner container-narrow">
     <div class="hero-copy">
       <h1 class="hero-h1">
-        Un equipo administrativo trabajando para ti.
-        <span class="hero-h1-turn">Sin contratar a nadie.</span>
+        La mitad de tu papeleo, fuera en tu primer mes.
+        <span class="hero-h1-turn">Y tu negocio, por fin en orden.</span>
       </h1>
 
       <p class="hero-sub">
-        Presupuestos, facturas, cobros y tus números, ordenados y al día, sin que tengas que
-        ocuparte tú de todo. Te montamos tu oficina digital y te acompañamos.
-        Tú sigues a lo tuyo.
+        Presupuestos el mismo día, cada factura en su sitio y tu caja controlada con semanas de
+        margen. Sin aprender nada: lo montamos nosotros.
       </p>
 
       <div class="hero-actions">
-        <a href="#contacto" class="btn btn-primary hero-cta">Cuéntanos tu caso</a>
-        <a href="#equipo" class="hero-link">Conoce a tu equipo <span aria-hidden="true">→</span></a>
+        <a href="#precio" class="btn btn-primary hero-cta">Quiero una de las 5 plazas</a>
+        <a href="#pasos" class="hero-link">Mira cómo lo hacemos <span aria-hidden="true">→</span></a>
       </div>
 
-      <ul class="hero-proof" aria-label="Cómo trabajamos">
-        <li>Para la construcción y los oficios de reformas</li>
-        <li>Te lo dejamos montado</li>
-        <li>Te acompañamos el primer mes</li>
+      <ul class="hero-proof" aria-label="La oferta de fundadores">
+        <li>Montaje y primer mes, gratis</li>
+        <li>Solo 5 plazas de fundador</li>
+        <li>Empezamos el lunes 11 de enero</li>
       </ul>
     </div>
   </div>
@@ -86,22 +85,18 @@ const fondo = Object.values(fotos)[0]?.default ?? null;
   }
 
   .hero-h1 {
-    font-size: clamp(2.4rem, 4.4vw, 4.25rem);
+    font-size: clamp(2.3rem, 4.2vw, 4rem);
     line-height: 1.02;
     letter-spacing: -0.035em;
     font-weight: 700;
     text-wrap: balance;
-    max-width: 18ch;
+    max-width: 17ch;
   }
 
   .hero-h1-turn {
     display: block;
     margin-top: 0.25em;
     color: var(--color-teal-dark);
-  }
-
-  @media (min-width: 640px) {
-    .hero-h1-turn { white-space: nowrap; }
   }
 
   .hero-sub {

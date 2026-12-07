@@ -1,0 +1,420 @@
+---
+/**
+ * Precio + urgencia — oferta v2 (§4 y §4c, cerradas el 2026-12-07).
+ * Normal: 750 € de montaje + 120 €/mes. Fundadores (5 plazas): montaje y primer mes gratis,
+ * después 97 €/mes para siempre. Arranque: lunes 11 de enero.
+ * La hoja imita un presupuesto: los precios normales se tachan al entrar en pantalla.
+ */
+import { plazaUrl } from "../../lib/contact";
+
+const lineas = [
+  { concepto: "Montaje de tu oficina digital", normal: "750 €", fundador: "Gratis" },
+  { concepto: "Tu primer mes", normal: "120 €", fundador: "Gratis" },
+  { concepto: "Después, si quieres seguir", normal: "120 €/mes", fundador: "97 €/mes", nota: "para siempre" },
+];
+---
+
+<section class="precio" id="precio">
+  <div class="container-narrow precio-inner" data-precio>
+    <div class="precio-main">
+      <h2 class="precio-h2 reveal">Lo que te cuesta</h2>
+      <p class="precio-lead reveal">
+        Para las 5 primeras personas, el montaje es gratis (su precio normal es 750 €) y el primer
+        mes, también.
+      </p>
+
+      <article class="hoja reveal" aria-label="Precio de fundador">
+        <header class="hoja-head">
+          <span class="hoja-title">Precio de fundador</span>
+          <span class="hoja-ref">5 plazas · desde el 11 de enero</span>
+        </header>
+
+        <table class="hoja-table">
+          <thead>
+            <tr>
+              <th scope="col">Concepto</th>
+              <th scope="col">Normal</th>
+              <th scope="col">Fundador</th>
+            </tr>
+          </thead>
+          <tbody>
+            {lineas.map((l) => (
+              <tr>
+                <th scope="row">{l.concepto}</th>
+                <td class="is-normal"><s>{l.normal}</s></td>
+                <td class="is-fundador">
+                  {l.fundador}
+                  {l.nota && <span class="hoja-nota">{l.nota}</span>}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+
+        <footer class="hoja-total">
+          <span>Para empezar pagas</span>
+          <strong>0 €</strong>
+        </footer>
+      </article>
+
+      <p class="precio-sigue reveal">
+        Si al acabar el mes quieres seguir, te quedas con un precio de fundador de
+        <strong>97 € al mes para siempre</strong> (el precio normal será de 120 €). Si no quieres
+        seguir, no pagas nada: te llevas tus datos y borramos los nuestros.
+      </p>
+    </div>
+
+    <aside class="precio-side">
+      <div class="cambio reveal">
+        <h3 class="cambio-h">A cambio te pido</h3>
+        <p>
+          Que lo uses de verdad este mes, me des tu opinión sincera tres veces (a la semana, a las
+          tres semanas y al final del mes) y, si te funciona, me grabes un vídeo de un minuto
+          contándolo.
+        </p>
+      </div>
+
+      <div class="plazas reveal" id="plazas">
+        <div class="plazas-top">
+          <ol class="plazas-seats" aria-label="5 plazas de fundador">
+            {[1, 2, 3, 4, 5].map((n) => (
+              <li class="seat" style={`--i:${n - 1}`}><span>{n}</span></li>
+            ))}
+          </ol>
+          <p class="plazas-fecha">
+            <span class="plazas-dia">Lunes</span>
+            <strong>11 de enero</strong>
+          </p>
+        </div>
+
+        <p class="plazas-text">
+          <strong>Solo hay 5 plazas</strong>, porque el montaje lo hacemos uno a uno, contigo.
+          Empezamos el <strong>lunes 11 de enero</strong>. Cuando se llenen, la siguiente tanda ya
+          paga: 750 € de montaje y 120 € al mes.
+        </p>
+
+        <a href={plazaUrl()} target="_blank" rel="noopener noreferrer" class="btn plazas-cta">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.28-1.38a9.9 9.9 0 0 0 4.76 1.21h.01c5.46 0 9.9-4.45 9.9-9.92C21.96 6.45 17.5 2 12.04 2Zm5.79 14.11c-.24.68-1.4 1.32-1.93 1.4-.51.08-1.15.11-1.86-.12-.43-.13-.98-.32-1.68-.62-2.96-1.28-4.89-4.26-5.04-4.46-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.47.27-.29.6-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.6.83 2.06.9 2.21.07.15.11.32.02.52-.09.2-.13.32-.27.49-.13.17-.28.37-.4.5-.13.13-.27.28-.12.55.15.27.68 1.12 1.46 1.82 1 .9 1.85 1.18 2.12 1.31.27.13.43.11.59-.07.16-.18.68-.79.87-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.27.13.44.2.51.31.06.11.06.66-.18 1.34Z"/></svg>
+          Quiero una de las 5 plazas
+        </a>
+        <p class="plazas-small">Se abre WhatsApp con el mensaje escrito. Te contesto yo y buscamos la hora para montarlo.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<script>
+  // Al entrar la hoja en pantalla, los precios normales se tachan y las 5 plazas se encienden.
+  const root = document.querySelector<HTMLElement>('[data-precio]');
+  if (root && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    root.classList.add('will-animate');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        (e.target as HTMLElement).classList.add('is-in');
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.4 });
+    root.querySelectorAll<HTMLElement>('.hoja, .plazas').forEach((el) => io.observe(el));
+  }
+</script>
+
+<style>
+  .precio {
+    background:
+      radial-gradient(50% 70% at 100% 0%, rgba(255, 138, 0, 0.14), transparent 70%),
+      radial-gradient(50% 70% at 0% 100%, rgba(0, 209, 178, 0.14), transparent 70%),
+      var(--color-ink);
+    color: rgba(255, 255, 255, 0.8);
+    padding-block: clamp(4.5rem, 9vw, 8rem);
+  }
+
+  .precio-inner {
+    max-width: 1180px;
+    display: grid;
+    gap: clamp(3rem, 6vw, 4.5rem);
+  }
+
+  @media (min-width: 1024px) {
+    .precio-inner {
+      grid-template-columns: 1.1fr 0.9fr;
+      column-gap: 4.5rem;
+      align-items: start;
+    }
+    .precio-side { padding-top: 6.5rem; }
+  }
+
+  .precio-main { display: grid; gap: 1.5rem; }
+
+  .precio-h2 {
+    color: #fff;
+    font-size: clamp(2rem, 4.4vw, 3.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
+
+  .precio-lead,
+  .precio-sigue {
+    font-size: clamp(1.0625rem, 1.4vw, 1.1875rem);
+    line-height: 1.6;
+    max-width: 52ch;
+  }
+
+  .precio-lead { color: #fff; }
+
+  .precio-sigue strong { color: var(--color-teal); }
+
+  /* ── Hoja tipo presupuesto (misma familia que la del caso real) ── */
+  .hoja {
+    margin-block: 0.5rem;
+    background: #fff;
+    color: var(--color-ink);
+    border-radius: 6px;
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+    box-shadow: 0 40px 80px -36px rgba(0, 0, 0, 0.8);
+    transform: rotate(-0.6deg);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hoja-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--color-ink);
+  }
+
+  .hoja-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+
+  .hoja-ref {
+    align-self: end;
+    font-size: 0.875rem;
+    color: var(--color-slate);
+  }
+
+  .hoja-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.5rem;
+  }
+
+  .hoja-table th,
+  .hoja-table td {
+    text-align: left;
+    padding: 0.9rem 0.5rem 0.9rem 0;
+    border-bottom: 1px dashed var(--color-border);
+    vertical-align: baseline;
+  }
+
+  .hoja-table thead th {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-slate);
+    padding-block: 0.75rem;
+  }
+
+  .hoja-table tbody th {
+    font-weight: 500;
+    font-size: 1rem;
+    width: 46%;
+  }
+
+  .hoja-table .is-normal {
+    color: var(--color-slate);
+    white-space: nowrap;
+  }
+
+  /* Tachado dibujado en naranja */
+  .is-normal s {
+    position: relative;
+    text-decoration: none;
+  }
+
+  .is-normal s::after {
+    content: "";
+    position: absolute;
+    left: -2px;
+    right: -2px;
+    top: 52%;
+    height: 2px;
+    background: var(--color-orange);
+    transform-origin: left;
+  }
+
+  .will-animate .is-normal s::after {
+    transform: scaleX(0);
+    transition: transform 0.5s var(--ease-out-expo);
+  }
+
+  .will-animate .hoja.is-in .is-normal s::after { transform: scaleX(1); }
+  .will-animate .hoja.is-in tr:nth-child(2) s::after { transition-delay: 0.18s; }
+  .will-animate .hoja.is-in tr:nth-child(3) s::after { transition-delay: 0.36s; }
+
+  .hoja-table .is-fundador {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.1875rem;
+    color: var(--color-teal-dark);
+    white-space: nowrap;
+  }
+
+  .hoja-nota {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #8A4B00;
+  }
+
+  .hoja-total {
+    margin-top: 1.25rem;
+    padding: 1rem 1.25rem;
+    border-radius: 6px;
+    background: var(--color-ink);
+    color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+  }
+
+  .hoja-total span {
+    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.72);
+  }
+
+  .hoja-total strong {
+    font-family: var(--font-heading);
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    line-height: 1;
+    color: var(--color-teal);
+  }
+
+  /* ── Lado derecho ── */
+  .precio-side {
+    display: grid;
+    gap: 2.5rem;
+  }
+
+  .cambio {
+    display: grid;
+    gap: 0.75rem;
+    font-size: clamp(1.0625rem, 1.4vw, 1.125rem);
+    line-height: 1.6;
+  }
+
+  .cambio-h {
+    color: #fff;
+    font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+    letter-spacing: -0.015em;
+  }
+
+  .plazas {
+    display: grid;
+    gap: 1.5rem;
+    padding: clamp(1.5rem, 3.5vw, 2.25rem);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .plazas-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+
+  .plazas-seats {
+    list-style: none;
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .seat {
+    width: 2.75rem;
+    height: 2.75rem;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    border: 2px solid var(--color-orange);
+    color: var(--color-orange);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.125rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .will-animate .seat {
+    opacity: 0.25;
+    transform: translateY(6px);
+    transition: opacity 0.45s ease, transform 0.6s var(--ease-out-expo);
+    transition-delay: calc(var(--i) * 90ms);
+  }
+
+  .will-animate .plazas.is-in .seat { opacity: 1; transform: none; }
+
+  .plazas-fecha {
+    display: grid;
+    line-height: 1.1;
+  }
+
+  .plazas-dia {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-teal);
+  }
+
+  .plazas-fecha strong {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: #fff;
+  }
+
+  .plazas-text {
+    font-size: clamp(1.0625rem, 1.4vw, 1.125rem);
+    line-height: 1.6;
+  }
+
+  .plazas-text strong { color: #fff; }
+
+  .plazas-cta {
+    justify-self: start;
+    background: var(--color-teal);
+    color: var(--color-ink);
+    font-size: 1.0625rem;
+    padding-inline: 1.75rem;
+  }
+
+  .plazas-cta svg { width: 1.25rem; height: 1.25rem; flex: none; }
+
+  .plazas-cta:hover {
+    background: #2fe0c4;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px -14px rgba(0, 209, 178, 0.7);
+  }
+
+  .plazas-cta:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+  .plazas-small {
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.62);
+  }
+
+  @media (max-width: 599px) {
+    .hoja { transform: none; }
+    .hoja-table thead { display: none; }
+    .hoja-table tr { display: grid; grid-template-columns: 1fr 1fr; padding-block: 0.75rem; border-bottom: 1px dashed var(--color-border); }
+    .hoja-table tbody th { grid-column: 1 / -1; width: auto; padding-bottom: 0.25rem; }
+    .hoja-table th, .hoja-table td { border: 0; padding-block: 0.15rem; }
+    .plazas-cta { width: 100%; justify-self: stretch; padding-inline: 1rem; white-space: nowrap; }
+  }
+</style>

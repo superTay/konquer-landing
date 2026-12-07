@@ -1,0 +1,107 @@
+---
+/**
+ * Bonus — "Y además, para los 5 fundadores" (oferta v2, §4b, cerrada el 2026-12-07).
+ * Naranja = lo que es solo de fundadores (mismo acento que en Precio).
+ */
+const bonus = [
+  {
+    titulo: "Lo que ganas en cada obra.",
+    texto: "Ves el margen real de cada trabajo: lo que presupuestaste, lo que llevas gastado y lo que te queda. Para que sepas qué obras te compensan y cuáles no.",
+    sello: "Incluido en tu cuota",
+  },
+  {
+    titulo: "Te pasamos nosotros tus partidas y tus clientes.",
+    texto: "Desde tu Excel, tu libreta o tus presupuestos en PDF, para que no tengas que teclear ni una línea.",
+    sello: "Lo hacemos nosotros",
+  },
+  {
+    titulo: "Siempre hay alguien al otro lado.",
+    texto: "Si tienes una duda o algo no va, nos escribes y lo resolvemos. Y no solo el primer mes: mientras estés con nosotros.",
+    sello: "WhatsApp · L a V · 9:00 a 19:00",
+  },
+];
+---
+
+<section class="bonus" id="bonus">
+  <div class="container-narrow bonus-inner">
+    <h2 class="bonus-h2 reveal">
+      Y además,
+      <span>para los 5 fundadores.</span>
+    </h2>
+
+    <ul class="bonus-list">
+      {bonus.map((b) => (
+        <li class="bonus-item reveal">
+          <span class="bonus-sello">{b.sello}</span>
+          <h3 class="bonus-titulo">{b.titulo}</h3>
+          <p class="bonus-texto">{b.texto}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .bonus {
+    background: #fff;
+    padding-block: clamp(4.5rem, 9vw, 8rem);
+  }
+
+  .bonus-inner {
+    max-width: 1180px;
+  }
+
+  .bonus-h2 {
+    font-size: clamp(2rem, 4.4vw, 3.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  .bonus-h2 span {
+    display: block;
+    color: #A85800;
+  }
+
+  .bonus-list {
+    list-style: none;
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+    display: grid;
+    gap: 2.5rem;
+  }
+
+  @media (min-width: 900px) {
+    .bonus-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem; }
+  }
+
+  .bonus-item {
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--color-orange);
+  }
+
+  .bonus-sello {
+    justify-self: start;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    background: var(--color-orange-light);
+    color: #8A4B00;
+    font-size: 0.8125rem;
+    font-weight: 600;
+  }
+
+  .bonus-titulo {
+    font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .bonus-texto {
+    font-size: clamp(1.0625rem, 1.4vw, 1.125rem);
+    line-height: 1.6;
+    color: var(--color-slate);
+  }
+</style>
