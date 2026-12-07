@@ -1,17 +1,25 @@
 ---
 /**
- * Cita — cierre de los 3 pasos (oferta v2). Resume el sistema entero en una frase.
- * Texto aprobado: «Delegar no es perder el control. Es dejar de controlar cada movimiento
- * para empezar a controlar el resultado.»
+ * Cita — frase de Christian a página completa (oferta v2). Dos usos en /oferta:
+ * puente entre el outcome y los 3 pasos («No necesitas más horas…») y cierre de los 3 pasos
+ * («Delegar no es perder el control…»). Texto palabra por palabra; `end` se resalta en teal.
  */
+interface Props {
+  lead: string;
+  turn: string;
+  end: string;
+  label: string;
+  id?: string;
+}
+const { lead, turn, end, label, id } = Astro.props;
 ---
 
-<section class="cita" aria-label="Delegar">
+<section class="cita" aria-label={label} id={id}>
   <div class="container-narrow cita-inner">
     <blockquote class="cita-quote reveal">
       <p>
-        <span class="cita-mark" aria-hidden="true">«</span>Delegar no es perder el control.
-        <span class="cita-turn">Es dejar de controlar cada movimiento para empezar a controlar <span class="cita-end"><em>el resultado</em>.<span class="cita-mark" aria-hidden="true">»</span></span></span>
+        <span class="cita-mark" aria-hidden="true">«</span>{lead}
+        <span class="cita-turn">{turn} <span class="cita-end"><em>{end}</em>.<span class="cita-mark" aria-hidden="true">»</span></span></span>
       </p>
     </blockquote>
   </div>

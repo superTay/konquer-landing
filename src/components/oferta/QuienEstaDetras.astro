@@ -1,0 +1,146 @@
+---
+/**
+ * Quién está detrás — versión corta de la historia que ya cuenta la landing (Historia.astro y
+ * /sobre-nosotros). Sin datos nuevos: el storytelling completo se hará en otra sesión.
+ * Redes: los mismos enlaces que el pie de página (src/lib/contact.ts).
+ */
+import { Image } from "astro:assets";
+import retrato from "../../assets/christian-retrato.jpg";
+import { EMAIL, LINKEDIN_URL, emailUrl, whatsappUrl } from "../../lib/contact";
+---
+
+<section class="detras" id="quien" aria-labelledby="detras-h">
+  <div class="container-narrow detras-inner">
+    <Image
+      src={retrato}
+      alt="Christian Marzal, fundador de KonquerAI"
+      width={480}
+      widths={[240, 360, 480]}
+      sizes="(min-width: 768px) 220px, 160px"
+      loading="lazy"
+      class="detras-img reveal"
+    />
+
+    <div class="detras-copy">
+      <h2 class="detras-h2 reveal" id="detras-h">Quién está detrás</h2>
+      <p class="detras-text reveal">
+        Hola, soy Christian. Mi padre fue pintor toda la vida y de crío le echaba una mano en
+        verano. Vengo de familia de pintores, y casi todos mis amigos son autónomos de reformas. Así
+        que esta vida me la sé: terminas la jornada en la obra y empieza otra en casa, con
+        presupuestos de noche, facturas perdidas y el IVA que te pilla por sorpresa.
+      </p>
+
+      <div class="detras-actions reveal">
+        <a href="/sobre-nosotros/" class="detras-link">Lee mi historia completa <span aria-hidden="true">→</span></a>
+        <ul class="detras-social" aria-label="Christian en redes">
+          <li>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Christian Marzal">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 5.98V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.75Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href={whatsappUrl("Hola Christian, tengo una duda sobre la oferta de KonquerAI")} target="_blank" rel="noopener noreferrer" aria-label="Escribe a Christian por WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.28-1.38a9.9 9.9 0 0 0 4.76 1.21h.01c5.46 0 9.9-4.45 9.9-9.92C21.96 6.45 17.5 2 12.04 2Zm5.79 14.11c-.24.68-1.4 1.32-1.93 1.4-.51.08-1.15.11-1.86-.12-.43-.13-.98-.32-1.68-.62-2.96-1.28-4.89-4.26-5.04-4.46-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.47.27-.29.6-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.6.83 2.06.9 2.21.07.15.11.32.02.52-.09.2-.13.32-.27.49-.13.17-.28.37-.4.5-.13.13-.27.28-.12.55.15.27.68 1.12 1.46 1.82 1 .9 1.85 1.18 2.12 1.31.27.13.43.11.59-.07.16-.18.68-.79.87-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.27.13.44.2.51.31.06.11.06.66-.18 1.34Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href={emailUrl("Una duda sobre la oferta de KonquerAI")} aria-label={`Escribe a ${EMAIL}`}>
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .detras {
+    background: #fff;
+    padding-block: clamp(4rem, 8vw, 6.5rem);
+  }
+
+  .detras-inner {
+    max-width: 980px;
+    display: grid;
+    gap: 1.75rem;
+    align-items: center;
+  }
+
+  @media (min-width: 768px) {
+    .detras-inner { grid-template-columns: 220px minmax(0, 1fr); gap: 3.5rem; }
+  }
+
+  .detras-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 18%;
+    box-shadow: 0 0 0 6px var(--color-teal-light), 0 24px 50px -28px rgba(11, 31, 36, 0.6);
+  }
+
+  @media (min-width: 768px) {
+    .detras-img { width: 220px; height: 220px; }
+  }
+
+  .detras-copy {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .detras-h2 {
+    font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+  }
+
+  .detras-text {
+    font-size: clamp(1.0625rem, 1.4vw, 1.1875rem);
+    line-height: 1.65;
+    color: var(--color-slate);
+    max-width: 58ch;
+  }
+
+  .detras-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 2rem;
+    margin-top: 0.5rem;
+  }
+
+  .detras-link {
+    font-weight: 600;
+    color: var(--color-ink);
+    border-bottom: 2px solid var(--color-teal);
+    padding-bottom: 2px;
+    transition: color 0.2s ease;
+  }
+  .detras-link:hover { color: var(--color-teal-dark); }
+
+  .detras-social {
+    list-style: none;
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .detras-social a {
+    width: 2.75rem;
+    height: 2.75rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid var(--color-border);
+    color: var(--color-ink);
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .detras-social a:hover {
+    background: var(--color-teal-light);
+    border-color: var(--color-teal-dark);
+    color: var(--color-teal-dark);
+  }
+
+  .detras-social svg { width: 1.125rem; height: 1.125rem; }
+</style>

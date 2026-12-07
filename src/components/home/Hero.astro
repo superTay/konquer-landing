@@ -1,10 +1,32 @@
 ---
 /**
- * Hero — outcome de la oferta v2 (cerrado el 2026-12-07, oferta-konquerai-v2-en-construccion.md §1A).
- * Texto a la izquierda y el pintor de fondo. Las fotos de los asistentes viven en los 3 pasos.
+ * Hero — titular "El equipo" (elegido por Christian, 2026-10-16).
+ * Texto a la izquierda y el pintor de fondo. Las fotos de los empleados viven en la sección del equipo.
  * Fondo: src/assets/equipo/hero-fondo.jpg (si falta, se muestra la variante clara).
+ * Los textos son props: sin props se ve la home; /oferta pasa el outcome de la oferta v2.
  */
 import { Image } from "astro:assets";
+
+interface Props {
+  title?: string;
+  turn?: string;
+  sub?: string;
+  cta?: { href: string; label: string };
+  link?: { href: string; label: string };
+  proof?: string[];
+  proofLabel?: string;
+}
+
+const {
+  title = "Un equipo administrativo trabajando para ti.",
+  turn = "Sin contratar a nadie.",
+  sub = "Presupuestos, facturas, cobros y tus números, ordenados y al día, sin que tengas que ocuparte tú de todo. Te montamos tu oficina digital y te acompañamos. Tú sigues a lo tuyo.",
+  cta = { href: "#contacto", label: "Cuéntanos tu caso" },
+  link = { href: "#equipo", label: "Conoce a tu equipo" },
+  proof = ["Para la construcción y los oficios de reformas", "Te lo dejamos montado", "Te acompañamos el primer mes"],
+  proofLabel = "Cómo trabajamos",
+} = Astro.props;
+const long = title.length > 46;
 
 const fotos = import.meta.glob<{ default: ImageMetadata }>(
   "../../assets/equipo/hero-fondo.{jpg,jpeg,png,webp}",
@@ -26,25 +48,20 @@ const fondo = Object.values(fotos)[0]?.default ?? null;
   )}
   <div class="hero-inner container-narrow">
     <div class="hero-copy">
-      <h1 class="hero-h1">
-        La mitad de tu papeleo, fuera en tu primer mes.
-        <span class="hero-h1-turn">Y tu negocio, por fin en orden.</span>
+      <h1 class:list={["hero-h1", long && "is-long"]}>
+        {title}
+        <span class="hero-h1-turn">{turn}</span>
       </h1>
 
-      <p class="hero-sub">
-        Presupuestos el mismo día, cada factura en su sitio y tu caja controlada con semanas de
-        margen. Sin aprender nada: lo montamos nosotros.
-      </p>
+      <p class="hero-sub">{sub}</p>
 
       <div class="hero-actions">
-        <a href="#precio" class="btn btn-primary hero-cta">Quiero una de las 5 plazas</a>
-        <a href="#pasos" class="hero-link">Mira cómo lo hacemos <span aria-hidden="true">→</span></a>
+        <a href={cta.href} class="btn btn-primary hero-cta">{cta.label}</a>
+        <a href={link.href} class="hero-link">{link.label} <span aria-hidden="true">→</span></a>
       </div>
 
-      <ul class="hero-proof" aria-label="La oferta de fundadores">
-        <li>Montaje y primer mes, gratis</li>
-        <li>Solo 5 plazas de fundador</li>
-        <li>Empezamos el lunes 11 de enero</li>
+      <ul class="hero-proof" aria-label={proofLabel}>
+        {proof.map((p) => <li>{p}</li>)}
       </ul>
     </div>
   </div>
@@ -85,18 +102,29 @@ const fondo = Object.values(fotos)[0]?.default ?? null;
   }
 
   .hero-h1 {
-    font-size: clamp(2.3rem, 4.2vw, 4rem);
+    font-size: clamp(2.4rem, 4.4vw, 4.25rem);
     line-height: 1.02;
     letter-spacing: -0.035em;
     font-weight: 700;
     text-wrap: balance;
-    max-width: 17ch;
+    max-width: 18ch;
   }
 
   .hero-h1-turn {
     display: block;
     margin-top: 0.25em;
     color: var(--color-teal-dark);
+  }
+
+  @media (min-width: 640px) {
+    .hero-h1-turn { white-space: nowrap; }
+    .is-long .hero-h1-turn { white-space: normal; }
+  }
+
+  /* Titulares largos (outcome de /oferta): un punto más pequeños para que respiren */
+  .hero-h1.is-long {
+    font-size: clamp(2.3rem, 4.2vw, 4rem);
+    max-width: 17ch;
   }
 
   .hero-sub {

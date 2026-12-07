@@ -2,7 +2,7 @@
 /**
  * Precio + urgencia — oferta v2 (§4 y §4c, cerradas el 2026-12-07).
  * Normal: 750 € de montaje + 120 €/mes. Fundadores (5 plazas): montaje y primer mes gratis,
- * después 97 €/mes para siempre. Arranque: lunes 11 de enero.
+ * después 97 €/mes para siempre. Sin fecha de arranque (Christian, 2026-12-07).
  * La hoja imita un presupuesto: los precios normales se tachan al entrar en pantalla.
  */
 import { plazaUrl } from "../../lib/contact";
@@ -26,7 +26,7 @@ const lineas = [
       <article class="hoja reveal" aria-label="Precio de fundador">
         <header class="hoja-head">
           <span class="hoja-title">Precio de fundador</span>
-          <span class="hoja-ref">5 plazas · desde el 11 de enero</span>
+          <span class="hoja-ref">5 plazas · montaje uno a uno</span>
         </header>
 
         <table class="hoja-table">
@@ -81,15 +81,11 @@ const lineas = [
               <li class="seat" style={`--i:${n - 1}`}><span>{n}</span></li>
             ))}
           </ol>
-          <p class="plazas-fecha">
-            <span class="plazas-dia">Lunes</span>
-            <strong>11 de enero</strong>
-          </p>
         </div>
 
         <p class="plazas-text">
           <strong>Solo hay 5 plazas</strong>, porque el montaje lo hacemos uno a uno, contigo.
-          Empezamos el <strong>lunes 11 de enero</strong>. Cuando se llenen, la siguiente tanda ya
+          Cuando se llenen, la siguiente tanda ya
           paga: 750 € de montaje y 120 € al mes.
         </p>
 

@@ -5,6 +5,28 @@
  * High contrast nav for older users (16px min, weight 500)
  */
 import Logo from "./Logo.astro";
+
+interface Props {
+  /** "oferta": navegación por las secciones de /oferta y CTA a la plaza. */
+  variant?: "home" | "oferta";
+}
+const { variant = "home" } = Astro.props;
+const links = variant === "oferta"
+  ? [
+      { href: "#pasos", label: "Cómo funciona" },
+      { href: "#que-incluye", label: "Qué incluye" },
+      { href: "#precio", label: "Precio" },
+      { href: "#preguntas", label: "Preguntas" },
+    ]
+  : [
+      { href: "/#que-hacemos", label: "Qué hacemos" },
+      { href: "/#equipo", label: "Tu equipo" },
+      { href: "/#caso", label: "Caso de éxito" },
+      { href: "/#preguntas", label: "Preguntas" },
+    ];
+const cta = variant === "oferta"
+  ? { href: "#precio", label: "Quiero mi plaza" }
+  : { href: "/#contacto", label: "Hablemos" };
 ---
 
 <header class="header" id="header">
@@ -13,12 +35,9 @@ import Logo from "./Logo.astro";
 
     <!-- Desktop nav -->
     <nav class="header-nav" aria-label="Navegación principal">
-      <a href="/#pasos" class="nav-link">Cómo funciona</a>
-      <a href="/#que-incluye" class="nav-link">Qué incluye</a>
-      <a href="/#precio" class="nav-link">Precio</a>
-      <a href="/#preguntas" class="nav-link">Preguntas</a>
+      {links.map((l) => <a href={l.href} class="nav-link">{l.label}</a>)}
       <a href="https://app.konquerai.com" rel="noopener" class="header-login btn btn-secondary">Acceder</a>
-      <a href="/#precio" class="header-cta btn btn-primary">Quiero mi plaza</a>
+      <a href={cta.href} class="header-cta btn btn-primary">{cta.label}</a>
     </nav>
 
     <!-- Mobile hamburger -->
@@ -38,12 +57,9 @@ import Logo from "./Logo.astro";
 
   <!-- Mobile drawer -->
   <nav class="mobile-menu" id="mobile-menu" aria-label="Menú móvil" hidden>
-    <a href="/#pasos" class="mobile-link">Cómo funciona</a>
-    <a href="/#que-incluye" class="mobile-link">Qué incluye</a>
-    <a href="/#precio" class="mobile-link">Precio</a>
-    <a href="/#preguntas" class="mobile-link">Preguntas</a>
+    {links.map((l) => <a href={l.href} class="mobile-link">{l.label}</a>)}
     <a href="https://app.konquerai.com" rel="noopener" class="btn btn-secondary mobile-cta">Acceder</a>
-    <a href="/#precio" class="btn btn-primary mobile-cta">Quiero mi plaza</a>
+    <a href={cta.href} class="btn btn-primary mobile-cta">{cta.label}</a>
   </nav>
 </header>
 

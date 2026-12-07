@@ -1,32 +1,42 @@
 ---
 /**
  * Preguntas — acordeón de dos columnas (etiqueta a la izquierda; título y preguntas a la derecha).
- * Las 5 preguntas aprobadas de la oferta v2 (§4d, 2026-12-07), palabra por palabra.
- * Datos: «tu información se guarda en la UE», nunca «todo está en la UE». Se abre una pregunta cada vez.
+ * Sin precios: el coste se explica en la llamada. Se abre una pregunta cada vez.
+ * Props opcionales (faqs, title): /oferta pasa las 5 preguntas aprobadas de la oferta v2.
  */
-const faqs = [
+interface Props {
+  faqs?: { q: string; a: string }[];
+  title?: string;
+}
+
+const defaultFaqs = [
   {
-    q: "«Esto ya me lo lleva el gestor.»",
-    a: "Y te lo va a seguir llevando. Tu gestor presenta tus impuestos cada tres meses con lo que le das. Esto es tu gestor del día a día: te dice hoy cómo vas, cuánto IVA llevas y lo que ganas en cada obra. Y cuando te pida los papeles, se los mandas en un clic. No dejas de tener gestor: dejas de ir detrás de él.",
+    q: "¿Esto es una app o un programa de gestión?",
+    a: "No. Es un servicio: te montamos la oficina, la adaptamos a tu forma de trabajar y te acompañamos. La usas desde el móvil o el ordenador, pero no tienes que configurar nada ni aprenderte un programa.",
   },
   {
-    q: "«No tengo tiempo de aprender nada nuevo.»",
-    a: "No tienes que aprender nada. Una hora con nosotros y lo demás está montado. Está hecho para gente del gremio: si sabes mandar un audio por WhatsApp, sabes usarlo. Y si algo se te atasca, nos escribes.",
+    q: "¿Tengo que saber de tecnología?",
+    a: "No. Si sabes mandar un audio por WhatsApp, sabes usarlo. Te lo dejamos todo montado y durante el primer mes te acompañamos semana a semana.",
   },
   {
-    q: "«¿Qué pasa con mis datos?»",
-    a: "Tu información se guarda en servidores de la Unión Europea, y no la vendemos ni se la cedemos a nadie. Para leer tus facturas y preparar tus presupuestos usamos servicios de grandes empresas, como Google y OpenAI, que no usan tus datos para entrenar sus sistemas y cumplen las garantías legales europeas. Si un día te vas, te llevas tus datos y borramos los nuestros. (Antes, descarga tus facturas: como autónomo tienes que guardarlas 4 años.)",
+    q: "¿Sustituye a mi gestor?",
+    a: "No. Tu gestor sigue con los impuestos, los modelos y la contabilidad oficial. Tú dejas de depender de él para saber cómo va tu negocio.",
   },
   {
-    q: "«¿Y si no me sirve?»",
-    a: "Durante el primer mes no pagas nada. Si al acabar no ves que te ha quitado papeleo, no pagas, te llevas tus datos y borramos los nuestros. Y después, la cuota es mes a mes, sin permanencia.",
+    q: "¿Cuánto cuesta?",
+    a: "Depende de cómo trabajas y de lo que necesitas. Te lo explicamos en una llamada de 15 minutos, con números claros y sin letra pequeña. Y si vemos que no te encaja, te lo decimos.",
   },
   {
-    q: "«¿Lo puedo usar desde el móvil?»",
-    a: "Sí. Lo llevas en el móvil, en la obra, y en el ordenador si lo prefieres.",
+    q: "¿Para quién es?",
+    a: "Para autónomos y pequeñas empresas de la construcción y los oficios de reformas, desde el que va solo hasta equipos de unas 8 personas, que hoy llevan los papeles a mano. Si ya tienes un programa de gestión que te funciona, seguramente no nos necesitas.",
+  },
+  {
+    q: "¿Mis datos están seguros?",
+    a: "Sí. Cumplimos el RGPD, tus datos están en servidores europeos y solo tú accedes a ellos. Si nos pides borrarlos, los borramos.",
   },
 ];
-const words = "Preguntas que seguro te haces".split(" ");
+const { faqs = defaultFaqs, title = "Lo que nos preguntan antes de empezar" } = Astro.props;
+const words = title.split(" ");
 ---
 
 <section class="faq" id="preguntas">

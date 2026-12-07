@@ -1,0 +1,99 @@
+---
+/**
+ * oferta.astro — Sales page de KonquerAI (oferta v2, beta de 5 fundadores, 2026-12-07).
+ * Página aparte de la home (landing de marca). El enlace se manda por WhatsApp: móvil primero.
+ * Texto aprobado palabra por palabra: iAmasters OS › konquerai/01-estrategia/oferta/
+ *   oferta-konquerai-beta-fundadores-whatsapp.md (y oferta-konquerai-v2-resumen-sesion.html).
+ * Recorrido (orden No-Phone): outcome → cita de las horas → 3 pasos → cita de delegar →
+ * cómo trabajamos juntos → todo lo que hace → bonus → precio y urgencia → quién está detrás →
+ * preguntas → cierre («dentro» por WhatsApp).
+ * Reutiliza el sistema visual de la home (Hero, Preguntas, Contacto, Header y Footer con props).
+ */
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Hero from "../components/home/Hero.astro";
+import Cita from "../components/oferta/Cita.astro";
+import Pasos from "../components/oferta/Pasos.astro";
+import Entrega from "../components/oferta/Entrega.astro";
+import Funciones from "../components/oferta/Funciones.astro";
+import Bonus from "../components/oferta/Bonus.astro";
+import Precio from "../components/oferta/Precio.astro";
+import QuienEstaDetras from "../components/oferta/QuienEstaDetras.astro";
+import Preguntas from "../components/home/Preguntas.astro";
+import Contacto from "../components/home/Contacto.astro";
+import Footer from "../components/Footer.astro";
+import { plazaUrl } from "../lib/contact";
+
+const faqs = [
+  {
+    q: "«Esto ya me lo lleva el gestor.»",
+    a: "Y te lo va a seguir llevando. Tu gestor presenta tus impuestos cada tres meses con lo que le das. Esto es tu gestor del día a día: te dice hoy cómo vas, cuánto IVA llevas y lo que ganas en cada obra. Y cuando te pida los papeles, se los mandas en un clic. No dejas de tener gestor: dejas de ir detrás de él.",
+  },
+  {
+    q: "«No tengo tiempo de aprender nada nuevo.»",
+    a: "No tienes que aprender nada. Una hora con nosotros y lo demás está montado. Está hecho para gente del gremio: si sabes mandar un audio por WhatsApp, sabes usarlo. Y si algo se te atasca, nos escribes.",
+  },
+  {
+    q: "«¿Qué pasa con mis datos?»",
+    a: "Tu información se guarda en servidores de la Unión Europea, y no la vendemos ni se la cedemos a nadie. Para leer tus facturas y preparar tus presupuestos usamos servicios de grandes empresas, como Google y OpenAI, que no usan tus datos para entrenar sus sistemas y cumplen las garantías legales europeas. Si un día te vas, te llevas tus datos y borramos los nuestros. (Antes, descarga tus facturas: como autónomo tienes que guardarlas 4 años.)",
+  },
+  {
+    q: "«¿Y si no me sirve?»",
+    a: "Durante el primer mes no pagas nada. Si al acabar no ves que te ha quitado papeleo, no pagas, te llevas tus datos y borramos los nuestros. Y después, la cuota es mes a mes, sin permanencia.",
+  },
+  {
+    q: "«¿Lo puedo usar desde el móvil?»",
+    a: "Sí. Lo llevas en el móvil, en la obra, y en el ordenador si lo prefieres.",
+  },
+];
+---
+
+<Base
+  title="La mitad de tu papeleo, fuera en tu primer mes · KonquerAI"
+  description="Presupuestos el mismo día, cada factura en su sitio y tu caja controlada con semanas de margen. Sin aprender nada: lo montamos nosotros. Solo 5 plazas de fundador."
+  ogTitle="La mitad de tu papeleo, fuera en tu primer mes. Y tu negocio, por fin en orden."
+  ogDescription="5 plazas de fundador: montaje y primer mes gratis, después 97 €/mes para siempre."
+>
+  <Header variant="oferta" />
+  <main>
+    <Hero
+      title="La mitad de tu papeleo, fuera en tu primer mes."
+      turn="Y tu negocio, por fin en orden."
+      sub="Presupuestos el mismo día, cada factura en su sitio y tu caja controlada con semanas de margen. Sin aprender nada: lo montamos nosotros."
+      cta={{ href: "#precio", label: "Quiero una de las 5 plazas" }}
+      link={{ href: "#pasos", label: "Mira cómo lo hacemos" }}
+      proof={["Montaje y primer mes, gratis", "Solo 5 plazas de fundador", "Sin permanencia"]}
+      proofLabel="La oferta de fundadores"
+    />
+    <Cita
+      label="Tus horas"
+      lead="No necesitas más horas."
+      turn="Necesitas dejar de utilizar tus horas en cosas que otros, o la tecnología, pueden"
+      end="hacer por ti"
+    />
+    <Pasos />
+    <Cita
+      label="Delegar"
+      lead="Delegar no es perder el control."
+      turn="Es dejar de controlar cada movimiento para empezar a controlar"
+      end="el resultado"
+    />
+    <Entrega />
+    <Funciones />
+    <Bonus />
+    <Precio />
+    <QuienEstaDetras />
+    <Preguntas faqs={faqs} title="Preguntas que seguro te haces" />
+    <Contacto
+      title="¿Te guardo una de las 5 plazas?"
+      mainHref={plazaUrl()}
+      mainLabel="Dentro: quiero mi plaza"
+      emailSubject="Quiero una de las 5 plazas de fundador"
+      smallLead="Solo hay 5 plazas. Si prefieres el correo:"
+    >
+      Contéstame con un <strong>«dentro»</strong> y buscamos la hora para montarlo. Al otro lado no
+      hay un comercial: hablas conmigo.
+    </Contacto>
+  </main>
+  <Footer />
+</Base>
