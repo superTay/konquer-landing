@@ -4,42 +4,36 @@
  * Texto aprobado palabra por palabra: iAmasters OS › konquerai/01-estrategia/oferta/
  * oferta-konquerai-beta-fundadores-whatsapp.md. Gancho = frase que hace sentir el beneficio;
  * descripción = qué hacemos y qué consigues.
- * Cada paso lleva una foto de src/assets/equipo/ con una etiqueta genérica del asistente.
- * Sin nombres propios de asistentes (decisión de Christian, 2026-12-07).
+ * Cada paso lleva una ilustración propia (PasoIlustracion.astro) que evoca lo que hace:
+ * presupuesto dictado, papeles del correo emparejados, previsión de caja.
+ * Sin fotos ni nombres de asistentes (decisión de Christian, 2026-12-07).
  */
-import { Image } from "astro:assets";
+import PasoIlustracion from "./PasoIlustracion.astro";
 
-const fotos = import.meta.glob<{ default: ImageMetadata }>(
-  "../../assets/equipo/{sofia,matias,maria}.{jpg,jpeg,png,webp}",
-  { eager: true },
-);
-const foto = (slug: string) => {
-  const key = Object.keys(fotos).find((k) => k.split("/").pop()?.startsWith(slug + "."));
-  return key ? fotos[key].default : null;
-};
-
-const pasos = [
+const pasos: {
+  n: number;
+  nombre: string;
+  gancho: string;
+  texto: string;
+  nota?: string;
+  tone: string;
+  ilu: "presupuesto" | "papeles" | "caja";
+}[] = [
   {
     n: 1,
     nombre: "Presupuesto en el día",
     gancho: "Lo que antes te costaba una tarde entera, ahora son unos minutos. Y cuantos más presupuestos mandas, más obras cierras…",
     texto: "Preparamos a tu asistente de presupuestos con tu logo, tus datos, tus partidas y tus precios, a partir de los presupuestos que ya has hecho. Desde la obra le dices lo que hay que hacer, por escrito o con un audio, y te devuelve el presupuesto con tu formato, listo para enviar. Se acabó pasar las noches delante del ordenador.",
-    slug: "sofia",
-    asistente: "Tu asistente de presupuestos",
-    chips: ["Por escrito", "Con un audio"],
-    alt: "Tu asistente de presupuestos, trabajando con el portátil",
     tone: "orange",
+    ilu: "presupuesto",
   },
   {
     n: 2,
     nombre: "Todo cuadra",
     gancho: "Se acabó buscar el albarán en la guantera o pelearte con la carpeta de facturas cada trimestre…",
     texto: "Conectamos tu correo: las facturas y albaranes de tus proveedores entran solos, se ordenan y se emparejan entre ellos. Ves en todo momento cuánto llevas gastado, cuánto IVA llevas acumulado y qué papel falta. Cuando el gestor te pida los papeles, los tienes todos ahí, a un clic.",
-    slug: "matias",
-    asistente: "Tus facturas y albaranes",
-    chips: ["Facturas", "Albaranes", "IVA"],
-    alt: "Tu asistente de facturas, revisando un albarán",
     tone: "teal",
+    ilu: "papeles",
   },
   {
     n: 3,
@@ -47,11 +41,8 @@ const pasos = [
     gancho: "Que nunca más te pille por sorpresa cuándo vas a quedarte justo de caja, con semanas de margen para reaccionar…",
     texto: "Subes el extracto del banco (te enseñamos, es un minuto) y cada movimiento se empareja solo con su factura: se acabó puntear el extracto línea a línea, tú solo revisas y confirmas. Tus gastos fijos (nóminas, Seguridad Social, tu cuota de autónomo) quedan apuntados una vez y se tienen en cuenta solos cada mes. Con todo eso ves quién te debe y cuánto, qué pagos vienen, cuándo va a ir justa la caja y cuánto te tocará más o menos de impuestos.",
     nota: "Es tu gestor personal del día a día. No sustituye a tu gestor de siempre.",
-    slug: "maria",
-    asistente: "Tu caja",
-    chips: ["Banco", "Cobros", "Previsión"],
-    alt: "Tu asistente de caja, con la previsión en pantalla",
     tone: "ink",
+    ilu: "caja",
   },
 ];
 ---
@@ -64,21 +55,11 @@ const pasos = [
     </h2>
 
     <ol class="pasos-list" data-pasos>
-      {pasos.map((p) => ({ ...p, img: foto(p.slug) })).map((p, i) => (
+      {pasos.map((p, i) => (
         <li class={`paso tone-${p.tone}${i === 0 ? " is-active" : ""}`} data-paso>
-          <figure class="paso-photo reveal">
-            {p.img ? (
-              <Image src={p.img} alt={p.alt} widths={[360, 540, 720]} sizes="(min-width: 960px) 320px, 92vw" loading="lazy" class="paso-img" />
-            ) : (
-              <span class="paso-ph" aria-hidden="true"></span>
-            )}
-            <figcaption class="paso-label">
-              <strong>{p.asistente}</strong>
-              <span class="paso-chips">
-                {p.chips.map((c) => <span class="paso-chip">{c}</span>)}
-              </span>
-            </figcaption>
-          </figure>
+          <div class="paso-ilu reveal">
+            <PasoIlustracion tipo={p.ilu} />
+          </div>
 
           <div class="paso-body">
             <p class="paso-n reveal"><span class="paso-dot" aria-hidden="true">{p.n}</span>Paso {p.n}</p>
@@ -109,6 +90,17 @@ const pasos = [
       });
     }, { rootMargin: '-45% 0px -45% 0px' });
     items.forEach((el) => io.observe(el));
+
+    // La ilustración hace su gesto una sola vez, cuando se ve casi entera
+    // (umbral amplio a propósito: un scroll rápido no la deja a medias).
+    const seen = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.closest('[data-paso]')?.classList.add('is-seen');
+        seen.unobserve(e.target);
+      });
+    }, { threshold: 0.6 });
+    list.querySelectorAll('.paso-ilu').forEach((el) => seen.observe(el));
   }
 </script>
 
@@ -171,68 +163,26 @@ const pasos = [
 
   @media (min-width: 960px) {
     .paso {
-      grid-template-columns: 320px minmax(0, 1fr);
+      grid-template-columns: 380px minmax(0, 1fr);
       gap: clamp(3rem, 6vw, 5.5rem);
       align-items: start;
     }
   }
 
-  /* ── Foto del asistente ── */
-  .paso-photo {
+  /* ── Ilustración del paso ── */
+  .paso-ilu {
     position: relative;
-    aspect-ratio: 16 / 11;
+    aspect-ratio: 6 / 5;
+    width: 100%;
+    max-width: 560px;
     border-radius: 18px;
     overflow: hidden;
     background: var(--tone);
     box-shadow: 0 24px 50px -30px rgba(11, 31, 36, 0.55);
   }
 
-  @media (min-width: 600px) and (max-width: 959px) {
-    .paso-photo { aspect-ratio: 16 / 9; }
-  }
-
   @media (min-width: 960px) {
-    .paso-photo { aspect-ratio: 4 / 5; position: sticky; top: 7rem; }
-  }
-
-  .paso-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 50% 18%;
-  }
-
-  .paso-ph { position: absolute; inset: 0; }
-
-  .paso-label {
-    position: absolute;
-    inset: auto 0.6rem 0.6rem 0.6rem;
-    display: grid;
-    gap: 0.35rem;
-    padding: 0.7rem 0.8rem;
-    border-radius: 12px;
-    background: rgba(11, 31, 36, 0.58);
-    backdrop-filter: blur(10px) saturate(1.3);
-    -webkit-backdrop-filter: blur(10px) saturate(1.3);
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    color: #fff;
-  }
-
-  .paso-label strong {
-    font-family: var(--font-heading);
-    font-size: 1.125rem;
-    line-height: 1.1;
-  }
-
-  .paso-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }
-
-  .paso-chip {
-    padding: 0.12rem 0.55rem;
-    border-radius: 999px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    color: var(--color-ink);
-    background: var(--color-teal);
+    .paso-ilu { position: sticky; top: 7rem; }
   }
 
   /* ── Texto del paso ── */
