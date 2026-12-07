@@ -1,16 +1,15 @@
 ---
 /**
- * index.astro — Home de KonquerAI (borrador de copy, posicionamiento de octubre 2026).
- * Fuente del mensaje: iAmasters OS › konquerai/01-estrategia y 02-venta, y posts de LinkedIn.
- * Recorrido: equipo → dolor → qué vendemos → tu equipo en 21 días → caso real →
- * tres caminos → preguntas → historia → contacto. Sin precios: se dan en la llamada.
+ * index.astro — Home de KonquerAI (landing de marca), alineada con la oferta v2 (2026-12-07).
+ * Fuente del mensaje: iAmasters OS › konquerai/01-estrategia (oferta v2) y 02-venta.
+ * Recorrido: equipo → cómo funciona (el otro turno, los 3 pasos, cómo trabajamos, pantallas) →
+ * caso real → tres caminos → preguntas → historia → contacto.
+ * Sin nombres de asistentes ni precio de fundador: ese vive solo en /oferta (oculta a buscadores).
  */
 import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Hero from "../components/home/Hero.astro";
-import Problema from "../components/home/Problema.astro";
-import LoQueVendemos from "../components/home/LoQueVendemos.astro";
-import Equipo from "../components/home/Equipo.astro";
+import ComoFunciona from "../components/home/ComoFunciona.astro";
 import CasoReal from "../components/home/CasoReal.astro";
 import TresCaminos from "../components/home/TresCaminos.astro";
 import Preguntas from "../components/home/Preguntas.astro";
@@ -23,9 +22,7 @@ import Footer from "../components/Footer.astro";
   <Header />
   <main>
     <Hero />
-    <Problema />
-    <LoQueVendemos />
-    <Equipo />
+    <ComoFunciona />
     <CasoReal />
     <TresCaminos />
     <Preguntas />

@@ -1,7 +1,7 @@
 ---
 /**
  * Hero — titular "El equipo" (elegido por Christian, 2026-10-16).
- * Texto a la izquierda y el pintor de fondo. Las fotos de los empleados viven en la sección del equipo.
+ * Texto a la izquierda y el pintor de fondo. Subtítulo y marcas alineados con la oferta v2 (2026-12-07).
  * Fondo: src/assets/equipo/hero-fondo.jpg (si falta, se muestra la variante clara).
  * Los textos son props: sin props se ve la home; /oferta pasa el outcome de la oferta v2.
  */
@@ -20,10 +20,10 @@ interface Props {
 const {
   title = "Un equipo administrativo trabajando para ti.",
   turn = "Sin contratar a nadie.",
-  sub = "Presupuestos, facturas, cobros y tus números, ordenados y al día, sin que tengas que ocuparte tú de todo. Te montamos tu oficina digital y te acompañamos. Tú sigues a lo tuyo.",
+  sub = "Presupuestos el mismo día, cada factura en su sitio y tu caja controlada con semanas de margen. Nosotros te lo montamos todo y tú sigues a lo tuyo.",
   cta = { href: "#contacto", label: "Cuéntanos tu caso" },
-  link = { href: "#equipo", label: "Conoce a tu equipo" },
-  proof = ["Para la construcción y los oficios de reformas", "Te lo dejamos montado", "Te acompañamos el primer mes"],
+  link = { href: "#como-funciona", label: "Mira cómo funciona" },
+  proof = ["Para la construcción y las reformas", "Tú pones una hora, el resto lo montamos nosotros", "Sin permanencia"],
   proofLabel = "Cómo trabajamos",
 } = Astro.props;
 const long = title.length > 46;

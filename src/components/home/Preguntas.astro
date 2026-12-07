@@ -1,7 +1,7 @@
 ---
 /**
  * Preguntas — acordeón de dos columnas (etiqueta a la izquierda; título y preguntas a la derecha).
- * Sin precios: el coste se explica en la llamada. Se abre una pregunta cada vez.
+ * Sin cifras de precio en la home: se dan en la llamada (el precio de fundador vive solo en /oferta). Se abre una pregunta cada vez.
  * Props opcionales (faqs, title): /oferta pasa las 5 preguntas aprobadas de la oferta v2.
  */
 interface Props {
@@ -16,15 +16,15 @@ const defaultFaqs = [
   },
   {
     q: "¿Tengo que saber de tecnología?",
-    a: "No. Si sabes mandar un audio por WhatsApp, sabes usarlo. Te lo dejamos todo montado y durante el primer mes te acompañamos semana a semana.",
+    a: "No. Si sabes mandar un audio por WhatsApp, sabes usarlo. Una hora con nosotros y lo demás está montado. Y durante el primer mes nos tienes por WhatsApp, de lunes a viernes.",
   },
   {
     q: "¿Sustituye a mi gestor?",
-    a: "No. Tu gestor sigue con los impuestos, los modelos y la contabilidad oficial. Tú dejas de depender de él para saber cómo va tu negocio.",
+    a: "No. Tu gestor sigue con los impuestos, los modelos y la contabilidad oficial. Tú dejas de depender de él para saber cómo va tu negocio. No dejas de tener gestor: dejas de ir detrás de él.",
   },
   {
     q: "¿Cuánto cuesta?",
-    a: "Depende de cómo trabajas y de lo que necesitas. Te lo explicamos en una llamada de 15 minutos, con números claros y sin letra pequeña. Y si vemos que no te encaja, te lo decimos.",
+    a: "Es un precio cerrado, igual para todos y sin permanencia. Te lo contamos en una llamada de 15 minutos, con números claros y sin letra pequeña. Y si vemos que no te encaja, te lo decimos.",
   },
   {
     q: "¿Para quién es?",
@@ -32,7 +32,7 @@ const defaultFaqs = [
   },
   {
     q: "¿Mis datos están seguros?",
-    a: "Sí. Cumplimos el RGPD, tus datos están en servidores europeos y solo tú accedes a ellos. Si nos pides borrarlos, los borramos.",
+    a: "Sí. Tu información se guarda en servidores de la Unión Europea y no la vendemos ni se la cedemos a nadie. Para leer tus facturas y preparar tus presupuestos usamos servicios de grandes empresas, como Google y OpenAI, que no usan tus datos para entrenar sus sistemas y cumplen las garantías legales europeas. Si un día te vas, te llevas tus datos y borramos los nuestros.",
   },
 ];
 const { faqs = defaultFaqs, title = "Lo que nos preguntan antes de empezar" } = Astro.props;
