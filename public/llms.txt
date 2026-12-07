@@ -1,17 +1,17 @@
 # KonquerAI
 
-> KonquerAI es un servicio español que monta y acompaña la oficina administrativa digital de autónomos y pequeñas empresas de la construcción y los oficios de reformas (desde quien trabaja solo hasta equipos de unas 8 personas). Un equipo de asistentes digitales hace los presupuestos, ordena facturas y albaranes, controla cobros y pagos y mantiene los números del negocio al día; durante el primer mes, una persona acompaña la puesta en marcha. Complementa a la gestoría, no la sustituye. No es una app ni un programa de gestión: es un servicio.
+> KonquerAI es un servicio español que monta y acompaña la oficina administrativa digital de autónomos y pequeñas empresas de la construcción y los oficios de reformas (desde quien trabaja solo hasta equipos de unas 8 personas). Un equipo de asistentes digitales hace los presupuestos, ordena facturas y albaranes, controla cobros y pagos y mantiene los números del negocio al día. El cliente dedica una hora a la puesta en marcha; el resto lo monta KonquerAI, y durante el primer mes le acompaña por WhatsApp, de lunes a viernes. Complementa a la gestoría, no la sustituye. No es una app ni un programa de gestión: es un servicio.
 
 ## Datos clave
 - Categoría: servicio de implantación de oficina administrativa digital para la construcción y los oficios de reformas (España).
 - Público: autónomos y pequeñas empresas de reformas, pintura, electricidad, fontanería, albañilería, climatización y carpintería.
-- Qué hace el equipo: presupuestos por voz desde la obra, facturas de proveedor contabilizadas y cuadradas con los albaranes, facturas emitidas listas para Verifactu, control de cobros, pagos y previsión de caja.
-- Precio: cerrado y a medida. Depende de cómo trabaja el negocio, de su tamaño y de lo que necesita; se define tras una llamada de 15 minutos y una fase de descubrimiento. No hay tarifas publicadas.
-- Datos: servidores europeos, cumplimiento del RGPD.
+- Cómo funciona, en 3 pasos: presupuesto en el día (por voz o por escrito desde la obra); todo cuadra (las facturas y albaranes de proveedor entran solos desde el correo y se emparejan; las de papel, con una foto); caja sin sustos (con el extracto del banco: quién te debe, qué pagos vienen y previsión de caja).
+- Precio: cerrado, igual para todos, mes a mes y sin permanencia. Se explica en una llamada de 15 minutos.
+- Datos: servidores de la Unión Europea, cumplimiento del RGPD; no se venden ni se ceden.
 - Contacto: WhatsApp, info@konquerai.com y LinkedIn. Fundador: Christian Marzal Della-Rovere.
 
 ## Páginas principales
-- [Inicio](https://www.konquerai.com/): qué es el servicio, el equipo, un caso real y preguntas frecuentes.
+- [Inicio](https://www.konquerai.com/): qué es el servicio, cómo funciona, un caso real y preguntas frecuentes.
 - [Sobre nosotros](https://www.konquerai.com/sobre-nosotros/): quién está detrás de KonquerAI y por qué lo montó.
 - [Guías para autónomos de reformas](https://www.konquerai.com/blog/): Verifactu, IVA, facturas, presupuestos y cobros, explicados oficio por oficio.
 - [Verifactu e IVA en reformas](https://www.konquerai.com/guias/verifactu-e-iva-reformas/): índice de todas las guías sobre Verifactu y sobre el IVA del 10 % y el 21 %.

@@ -3,7 +3,8 @@
 <!-- impeccable:product-schema 1 -->
 
 > Fuente: material comercial de iAmasters OS (`konquerai/01-estrategia/`, `02-venta/`), posicionamiento del 2026-10-12.
-> Confirmado con Christian el 2026-10-16 (titular, identidad visual, caso de éxito). Lo marcado como *pendiente* no está validado.
+> Confirmado con Christian el 2026-10-16 (titular, identidad visual, caso de éxito). Actualizado el 2026-12-07 con la oferta v2
+> (`konquerai/01-estrategia/oferta/oferta-konquerai-beta-fundadores-whatsapp.md`). Lo marcado como *pendiente* no está validado.
 
 ## Platform
 
@@ -35,20 +36,27 @@ detrás.").
 
 ## Operating Context
 
-Se vende con llamada de 15-20 min (descubrimiento) y una segunda reunión con presentación y precio.
-La web no muestra precios: se dan en la llamada. El canal natural del cliente es WhatsApp. La
+Oferta v2 (2026-12-07): el sistema KonquerAI en 3 pasos (Presupuesto en el día · Todo cuadra · Caja sin
+sustos). El cliente pone una hora y tres cosas (sus presupuestos de siempre, su correo y el extracto del
+banco); el resto lo montamos nosotros, y el primer mes hay acompañamiento por WhatsApp, de lunes a viernes.
+Precio normal: 750 € de montaje y 120 €/mes, mes a mes y sin permanencia. Beta de 5 plazas de fundador:
+montaje y primer mes gratis, después 97 €/mes para siempre. Esa oferta vive solo en /oferta (noindex, fuera
+del sitemap, se reparte por WhatsApp). La home no da cifras: «precio cerrado, igual para todos, te lo
+contamos en 15 minutos». El canal natural del cliente es WhatsApp. La
 herramienta tiene app móvil (tiendas) y versión web (app.konquerai.com) para clientes existentes.
 
 ## Capabilities and Constraints
 
-- Equipo (analogía de venta): SofIA (clientes y presupuestos), MatIAs (compras, ventas, facturas,
-  albaranes), MarIA (tesorería y previsión), LucIA (se le pregunta todo por chat). *Pendiente:*
-  confirmar que los nombres son definitivos en el producto y qué avisos proactivos da LucIA hoy.
-- Presupuesto por voz, chat o foto de notas, desde la obra.
+- Sin asistentes con nombre en el mensaje comercial (SofIA, MatIAs, MarIA y LucIA quedan fuera desde el
+  2026-12-07, decisión de Christian). Se habla de «tu asistente de presupuestos», «tu oficina digital» o
+  «nosotros».
+- Presupuesto por voz, chat o foto de notas, desde la obra o la furgoneta.
+- Facturas y albaranes de proveedor: entran solos desde el correo y se emparejan; si son en papel, se les
+  hace una foto y se suben.
 - Tesorería: hoy por subida de extracto bancario; la conexión directa con el banco no se promete.
 - IVA: "cuánto vas acumulando", estimación de gestión, nunca cifra fiscal oficial.
 - Verifactu: *pendiente* confirmar si la factura cumple hoy; no usar como gancho hasta entonces.
-- Precio de lanzamiento existe, pero no se publica en la web.
+- El precio de fundador solo aparece en /oferta, oculta a buscadores mientras dure la beta.
 
 ## Brand Commitments
 
