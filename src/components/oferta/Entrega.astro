@@ -1,9 +1,8 @@
 ---
 /**
  * Entrega — "Cómo trabajamos juntos": tres cosas y una hora (oferta v2, cerrada el 2026-12-07).
- * La hoja de la derecha imita un parte de trabajo: las tres cosas que pedimos y la medición de
- * horas de papeleo (al empezar y al final del mes). Los huecos van en blanco a propósito:
- * no hay cifras de la beta todavía.
+ * La hoja de la derecha imita un parte de trabajo con las tres cosas que pedimos.
+ * Sin la medición de horas de papeleo (la quitó Christian el 2026-12-07: no aporta).
  */
 const cosas = [
   {
@@ -51,23 +50,6 @@ const cosas = [
           </li>
         ))}
       </ol>
-
-      <footer class="parte-medida">
-        <p class="parte-medida-text">
-          En esa misma hora apuntamos cuántas horas dedicas hoy al papeleo. Al final del mes lo
-          volvemos a mirar, para que veas con tus propios números lo que has recuperado.
-        </p>
-        <dl class="parte-fields">
-          <div class="parte-field">
-            <dt>Hoy</dt>
-            <dd><span class="parte-blank" aria-label="por apuntar"></span> h de papeleo al mes</dd>
-          </div>
-          <div class="parte-field">
-            <dt>Al final del mes</dt>
-            <dd><span class="parte-blank" aria-label="por apuntar"></span> h de papeleo al mes</dd>
-          </div>
-        </dl>
-      </footer>
     </article>
   </div>
 </section>
@@ -171,6 +153,11 @@ const cosas = [
     border-bottom: 1px dashed var(--color-border);
   }
 
+  .parte-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 0.25rem;
+  }
+
   .parte-n {
     width: 2.25rem;
     height: 2.25rem;
@@ -194,51 +181,6 @@ const cosas = [
     margin-top: 0.35rem;
     line-height: 1.6;
     color: var(--color-slate);
-  }
-
-  .parte-medida {
-    margin-top: 1.5rem;
-    padding: clamp(1.1rem, 2.4vw, 1.5rem);
-    border-radius: 6px;
-    background: var(--color-ink);
-    color: rgba(255, 255, 255, 0.82);
-    display: grid;
-    gap: 1.25rem;
-  }
-
-  .parte-medida-text {
-    line-height: 1.6;
-  }
-
-  .parte-fields {
-    display: grid;
-    gap: 0.75rem 2rem;
-  }
-
-  @media (min-width: 600px) {
-    .parte-fields { grid-template-columns: 1fr 1fr; }
-  }
-
-  .parte-field dt {
-    font-size: 0.8125rem;
-    font-weight: 600;
-    color: var(--color-teal);
-  }
-
-  .parte-field dd {
-    display: flex;
-    align-items: baseline;
-    gap: 0.5rem;
-    margin-top: 0.25rem;
-    font-size: 0.9375rem;
-    color: rgba(255, 255, 255, 0.7);
-  }
-
-  .parte-blank {
-    display: inline-block;
-    width: 3.5rem;
-    border-bottom: 2px dashed rgba(0, 209, 178, 0.7);
-    height: 1.25rem;
   }
 
   @media (max-width: 599px) {

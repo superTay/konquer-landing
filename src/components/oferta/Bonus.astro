@@ -47,6 +47,11 @@ const bonus = [
     padding-block: clamp(4.5rem, 9vw, 8rem);
   }
 
+  /* Va justo después de "Cómo trabajamos juntos", también en blanco: sin doble hueco. */
+  :global(.entrega) + .bonus {
+    padding-top: clamp(1rem, 3vw, 2.5rem);
+  }
+
   .bonus-inner {
     max-width: 1180px;
   }
