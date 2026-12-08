@@ -2,12 +2,18 @@
 /**
  * Bonus — "Y además, para los 5 fundadores" (oferta v2, §4b, cerrada el 2026-12-07).
  * Naranja = lo que es solo de fundadores (mismo acento que en Precio).
+ * Bonus de facturas desde el móvil + Verifactu: añadido por Christian el 2026-12-08.
  */
 const bonus = [
   {
     titulo: "Lo que ganas en cada obra.",
     texto: "Ves el margen real de cada trabajo: lo que presupuestaste, lo que llevas gastado y lo que te queda. Para que sepas qué obras te compensan y cuáles no.",
     sello: "Incluido en tu cuota",
+  },
+  {
+    titulo: "Tus facturas, desde el móvil y en un clic.",
+    texto: "Igual que con los presupuestos: tu asistente ya conoce tus datos, tus clientes y tus obras en marcha. Generas la factura con un clic desde el móvil y se la mandas al cliente desde la obra, sin esperar a llegar a casa y sentarte al ordenador. Y ya está preparada para Verifactu: cuando entre en vigor, tus facturas cumplirán la nueva normativa sin que tengas que cambiar nada.",
+    sello: "Lista para Verifactu",
   },
   {
     titulo: "Te pasamos nosotros tus partidas y tus clientes.",
@@ -76,7 +82,7 @@ const bonus = [
   }
 
   @media (min-width: 900px) {
-    .bonus-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem; }
+    .bonus-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 4rem; }
   }
 
   .bonus-item {
