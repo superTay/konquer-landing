@@ -3,7 +3,7 @@
  * index.astro — Home de KonquerAI (landing de marca), alineada con la oferta v2 (2026-12-07).
  * Fuente del mensaje: iAmasters OS › konquerai/01-estrategia (oferta v2) y 02-venta.
  * Recorrido: equipo → cómo funciona (el otro turno, los 3 pasos, cómo trabajamos, pantallas) →
- * caso real → tres caminos → preguntas → historia → contacto.
+ * caso real → tres caminos → preguntas → historia → contacto → guías (enlaces a las guías con tráfico).
  * Sin nombres de asistentes ni precio de fundador: ese vive solo en /oferta (oculta a buscadores).
  */
 import Base from "../layouts/Base.astro";
@@ -15,6 +15,7 @@ import TresCaminos from "../components/home/TresCaminos.astro";
 import Preguntas from "../components/home/Preguntas.astro";
 import Historia from "../components/home/Historia.astro";
 import Contacto from "../components/home/Contacto.astro";
+import Guias from "../components/home/Guias.astro";
 import Footer from "../components/Footer.astro";
 ---
 
@@ -28,6 +29,7 @@ import Footer from "../components/Footer.astro";
     <Preguntas />
     <Historia />
     <Contacto />
+    <Guias />
   </main>
   <Footer />
 </Base>

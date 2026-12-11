@@ -1,6 +1,7 @@
 ---
 /**
- * Caso real — empresa de pintura (confirmado por Christian 2026-10-16).
+ * Caso real — SM Deco, empresa de pintura de Benicarló; dueño, Stephane (confirmado por Christian 2026-10-16;
+ * nombre y cita autorizados el 2026-12-11).
  * Cifras de su caso: ~500 presupuestos/año, 25-30 min → 5 min, ~4 semanas/año, cierre 5 % → 10 %.
  * Se presenta como un presupuesto: partidas antes / ahora.
  */
@@ -16,13 +17,13 @@ const partidas = [
 <section class="caso" id="caso">
   <div class="container-narrow caso-inner">
     <div class="caso-story">
-      <p class="caso-badge reveal"><span class="caso-badge-dot" aria-hidden="true"></span>Caso de éxito · Empresa de pintura</p>
+      <p class="caso-badge reveal"><span class="caso-badge-dot" aria-hidden="true"></span>Caso de éxito · SM Deco, Benicarló</p>
       <h2 class="caso-h2 reveal">500 presupuestos al año. Media hora cada uno.</h2>
       <div class="caso-text reveal">
         <p>
-          Una empresa de pintura con la que trabajamos hacía unos 500 presupuestos al año. Su dueño
-          iba a ver la obra, apuntaba las medidas en una libreta y por la noche, o a las cuatro de la
-          mañana, se sentaba a pasarlo todo a limpio.
+          SM Deco, una empresa de pintura de Benicarló, hacía unos 500 presupuestos al año. Stephane,
+          su dueño, iba a ver la obra, apuntaba las medidas en una libreta y por la noche, o a las cinco
+          de la mañana, se sentaba a pasarlo todo a limpio.
         </p>
         <p>
           Al cliente le decía «te lo mando en cuanto pueda». Y «en cuanto pueda» era una semana.
@@ -32,12 +33,18 @@ const partidas = [
           presupuesto listo para enviar.
         </p>
       </div>
+      <figure class="caso-quote reveal">
+        <blockquote>
+          <p>«Antes me levantaba a las 5 de la mañana para hacer los presupuestos; ahora los tengo listos en minutos y los mando desde el móvil.»</p>
+        </blockquote>
+        <figcaption><strong>Stephane</strong>, dueño de SM Deco (Benicarló)</figcaption>
+      </figure>
     </div>
 
     <article class="sheet reveal" aria-label="Resultado del caso">
       <header class="sheet-head">
         <span class="sheet-title">Caso de éxito</span>
-        <span class="sheet-ref">Empresa de pintura · 500 presupuestos al año</span>
+        <span class="sheet-ref">SM Deco · 500 presupuestos al año</span>
       </header>
 
       <table class="sheet-table">
@@ -77,7 +84,7 @@ const partidas = [
     <div class="caso-cta reveal">
       <p class="caso-cta-text">¿Tu día a día se parece al suyo? Cuéntanos cómo trabajas y estudiamos tu caso.</p>
       <a
-        href={whatsappUrl("Hola Christian, he visto el caso de la empresa de pintura y quiero que estudiemos mi caso")}
+        href={whatsappUrl("Hola Christian, he visto el caso de SM Deco y quiero que estudiemos mi caso")}
         target="_blank"
         rel="noopener noreferrer"
         class="btn caso-cta-btn"
@@ -172,6 +179,26 @@ const partidas = [
     line-height: 1.05;
     letter-spacing: -0.03em;
     text-wrap: balance;
+  }
+
+  .caso-quote {
+    margin-top: 1.75rem;
+    padding-left: 1.25rem;
+    border-left: 3px solid var(--color-teal);
+  }
+
+  .caso-quote p {
+    font-family: var(--font-heading);
+    font-size: clamp(1.125rem, 1.6vw, 1.3125rem);
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--color-ink);
+  }
+
+  .caso-quote figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.9375rem;
+    color: var(--color-slate);
   }
 
   .caso-text {
