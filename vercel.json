@@ -4,6 +4,10 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "installCommand": "npm install",
+  "redirects": [
+    { "source": "/precios", "destination": "/#contacto", "permanent": true },
+    { "source": "/precios/", "destination": "/#contacto", "permanent": true }
+  ],
   "crons": [
     {
       "path": "/api/keepalive",
