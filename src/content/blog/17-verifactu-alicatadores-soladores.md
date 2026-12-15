@@ -8,7 +8,7 @@ type: "escalable"
 plan_row: 17
 target_keyword: "Verifactu alicatadores soladores"
 allintitle_revalidado: "0 (revalidado 2026-06-23, sin resultados con el título exacto)"
-meta_description: "¿Te afecta Verifactu si alicatas o solas? Sí, desde julio de 2027 si facturas con un programa. Y casi siempre puedes facturar al 10% de IVA."
+meta_description: "¿Te afecta Verifactu si alicatas o solas? Sí, desde octubre de 2028 si facturas con un programa. Y casi siempre puedes facturar al 10% de IVA."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Solador colocando baldosas de gres en el suelo de una vivienda, con la llana dentada y los crucetas. Plano cercano, rodilleras, luz de obra."
@@ -16,7 +16,7 @@ imagen_alt: "Alicatador colocando azulejos en una reforma de vivienda"
 imagen: "images/verifactu-alicatadores-soladores.webp"
 ---
 
-> **TL;DR** — Si alicatas o solas y haces tus facturas con un programa, Verifactu te obliga **desde el 1 de julio de 2027**. Como tu trabajo es sobre todo **mano de obra** (el cliente suele comprar él los azulejos), en reformas de vivienda lo normal es que factures al **10% de IVA**. Aquí lo tienes claro.
+> **TL;DR** — Si alicatas o solas y haces tus facturas con un programa, Verifactu te obliga **desde el 6 de octubre de 2028**. Como tu trabajo es sobre todo **mano de obra** (el cliente suele comprar él los azulejos), en reformas de vivienda lo normal es que factures al **10% de IVA**. Aquí lo tienes claro.
 
 Alicatar y solar es de los oficios donde el IVA suele jugar a tu favor, porque casi siempre pones tú las manos y el cliente compra el material. Vamos al grano.
 
@@ -24,7 +24,7 @@ Alicatar y solar es de los oficios donde el IVA suele jugar a tu favor, porque c
 
 Sí, si emites las facturas con cualquier programa, incluidos Word y Excel. No depende del oficio, sino de que uses un sistema informático para facturar. Solo quedas fuera si facturas a mano en papel.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es prueba voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: va por TicketBAI.
 
 ## ¿Puedo facturar al 10% de IVA?
@@ -68,14 +68,14 @@ Después de un día de rodillas colocando, lo último que apetece es liarte con 
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [Verifactu para albañiles: qué te obliga y cómo adaptarte](/verifactu-albaniles) *(fila #5)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -89,7 +89,7 @@ Después de un día de rodillas colocando, lo último que apetece es liarte con 
       "name": "¿Verifactu es obligatorio para alicatadores y soladores?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, desde el 1 de julio de 2027 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
+        "text": "Sí, desde el 6 de octubre de 2028 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
       }
     },
     {
@@ -106,7 +106,7 @@ Después de un día de rodillas colocando, lo último que apetece es liarte con 
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 43/2026.
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: enlace real del CTA.
 -->

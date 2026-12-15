@@ -8,7 +8,7 @@ type: "escalable"
 plan_row: 22
 target_keyword: "multa Verifactu autónomos reformas a quién afecta desde cuándo"
 allintitle_revalidado: "medio-alto (revisado 2026-06-30; tema saturado, ángulo estrechado a reformas + 'desde cuándo')"
-meta_description: "¿La multa de 50.000 € de Verifactu te afecta si haces reformas? A quién aplica de verdad, desde cuándo (julio 2027) y cómo no arriesgarte."
+meta_description: "¿La multa de 50.000 € de Verifactu te afecta si haces reformas? A quién aplica de verdad, desde cuándo (octubre 2028) y cómo no arriesgarte."
 ymyl: true
 schema: "FAQ"
 imagen_sugerida: "Reformista leyendo con cara seria una carta de aspecto oficial sentado en la furgoneta. Luz de mañana, gesto de 'esto hay que mirarlo'."
@@ -34,7 +34,7 @@ Eso es otra cosa y se corrige de otra manera (con una factura rectificativa, por
 
 Es más fácil de lo que parece:
 
-- [ ] Deja de usar Word y Excel para facturar antes de julio de 2027.
+- [ ] Deja de usar Word y Excel para facturar antes de octubre de 2028.
 - [ ] Usa un programa que cumpla Verifactu (declarado o certificado por la AEAT).
 - [ ] No toques ni "apaños" raros para saltarte el sistema: ahí es donde está el riesgo de verdad.
 
@@ -42,7 +42,7 @@ Con eso, la multa de 50.000 € deja de ser tu problema.
 
 ## ¿Esto va a pasar de un día para otro?
 
-No. 2026 es un año de transición y la obligación para autónomos empieza el 1 de julio de 2027. Tienes tiempo de sobra para cambiar con calma. El error sería dejarlo para el último mes.
+No. Hasta el 6 de octubre de 2028 la adaptación es voluntaria y la obligación para autónomos empieza ese día. Tienes tiempo de sobra para cambiar con calma. El error sería dejarlo para el último mes.
 
 ---
 
@@ -60,13 +60,13 @@ No hace falta que entiendas la norma al detalle: solo que factures con algo que 
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Qué pasa si en 2027 sigues haciendo las facturas de tus reformas en Word o Excel](/verifactu-word-excel-reformas) *(fila #14)*
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo A — fila #1)*
+- → [Qué pasa si sigues haciendo las facturas de tus reformas en Word o Excel](/verifactu-word-excel-reformas) *(fila #14)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo A — fila #1)*
 - → [Guía de facturación para autónomos de reformas 2026: IVA, Verifactu e IRPF](/guia-facturacion-reformas-2026) *(pilar del silo B — fila #18)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
-2. Real Decreto 1007/2023 (régimen sancionador, art. 201 bis LGT), actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+2. Real Decreto 1007/2023 (régimen sancionador, art. 201 bis LGT), actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 

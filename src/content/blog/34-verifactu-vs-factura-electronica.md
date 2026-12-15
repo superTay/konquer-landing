@@ -8,7 +8,7 @@ type: "escalable"
 plan_row: 34
 target_keyword: "Verifactu o factura electrónica cuál obliga autónomo reformas"
 allintitle_revalidado: "alto (revisado 2026-06-30; comparativa genérica saturada, ángulo estrechado a 'cuál te obliga a ti')"
-meta_description: "Verifactu y factura electrónica no son lo mismo. Cuál te obliga primero como autónomo de reformas, desde cuándo (julio 2027) y qué hacer, explicado fácil."
+meta_description: "Verifactu y factura electrónica no son lo mismo. Cuál te obliga primero como autónomo de reformas, desde cuándo (octubre 2028) y qué hacer, explicado fácil."
 ymyl: true
 schema: "FAQ"
 imagen_sugerida: "Reformista en la furgoneta comparando dos facturas en el móvil, una con QR, cara de estar entendiéndolo por fin. Luz de mañana."
@@ -22,7 +22,7 @@ Dos nombres parecidos, dos cosas distintas, y un montón de gente hecha un lío.
 
 ## Verifactu: que tu programa sea legal
 
-**Verifactu** es el sistema que obliga a que el programa con el que haces facturas **cumpla unos requisitos**: que cada factura quede registrada, no se pueda manipular ni borrar, y lleve un **código QR** con la leyenda "VERI*FACTU". Para autónomos **es obligatorio desde el 1 de julio de 2027** (2026 es año de transición), así que es lo primero que conviene tener listo: que tu programa de facturas lo cumpla.
+**Verifactu** es el sistema que obliga a que el programa con el que haces facturas **cumpla unos requisitos**: que cada factura quede registrada, no se pueda manipular ni borrar, y lleve un **código QR** con la leyenda "VERI*FACTU". Para autónomos **es obligatorio desde el 6 de octubre de 2028** (hasta entonces es voluntario), así que es lo primero que conviene tener listo: que tu programa de facturas lo cumpla.
 
 En cristiano: Verifactu no cambia *cómo* mandas la factura al cliente (le puedes seguir dando un PDF o el papel), cambia *con qué* la haces.
 
@@ -60,7 +60,7 @@ Verifactu hoy, factura electrónica mañana: lo que no quieres es estar pendient
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía sencilla (2027)](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía sencilla](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [El mejor programa para hacer facturas Verifactu si te dedicas a las reformas](/mejor-programa-verifactu-reformas) *(fila #7)*
 

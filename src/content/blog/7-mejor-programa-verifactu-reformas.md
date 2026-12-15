@@ -17,7 +17,7 @@ imagen_alt: "Autónomo de reformas usando un programa de facturación sencillo e
 imagen: "images/mejor-programa-verifactu-reformas.webp"
 ---
 
-> **TL;DR** — Para cumplir con Verifactu (obligatorio para autónomos el **1 de julio de 2027**) necesitas un programa de facturación que cumpla la norma. Si no eres de ordenadores, no busques el más completo: busca el más **fácil**, que funcione en el **móvil a pie de obra**, que te haga el **presupuesto rápido** y que te lo dejen **montado** sin pelearte tú. Aquí tienes los puntos que de verdad importan para decidir.
+> **TL;DR** — Para cumplir con Verifactu (obligatorio para autónomos el **6 de octubre de 2028**) necesitas un programa de facturación que cumpla la norma. Si no eres de ordenadores, no busques el más completo: busca el más **fácil**, que funcione en el **móvil a pie de obra**, que te haga el **presupuesto rápido** y que te lo dejen **montado** sin pelearte tú. Aquí tienes los puntos que de verdad importan para decidir.
 
 Hay decenas de programas con Verifactu y casi todas las comparativas están escritas para oficinas y gestorías, no para alguien que pasa el día en una obra. Vamos a darle la vuelta: qué mirar si tú lo que quieres es facturar bien y olvidarte.
 
@@ -55,7 +55,7 @@ Los hay buenos. Unos están pensados para gestorías y empresas (mucha contabili
 - [ ] Haz la prueba del móvil: una factura y un presupuesto, tú solo.
 - [ ] Mira si te dan **alta acompañada** (que alguien te lo deje listo).
 - [ ] Confirma el precio y qué incluye.
-- [ ] No firmes nada con prisas de última hora: tienes hasta julio de 2027 para probar con calma.
+- [ ] No firmes nada con prisas de última hora: tienes hasta octubre de 2028 para probar con calma.
 
 ---
 
@@ -73,14 +73,14 @@ KonquerAI nació justo para esto: para el autónomo de reformas que quiere factu
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
-- → [Qué pasa si en 2027 sigues facturando tus reformas en Word o Excel](/verifactu-word-excel-reformas) *(fila #14, planificado)*
+- → [Qué pasa si sigues facturando tus reformas en Word o Excel](/verifactu-word-excel-reformas) *(fila #14, planificado)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Orden HAC/1177/2024 (requisitos técnicos, QR y leyenda) — https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-22138
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 

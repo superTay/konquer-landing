@@ -8,7 +8,7 @@ type: "escalable"
 plan_row: 11
 target_keyword: "Verifactu fontaneros autónomos"
 allintitle_revalidado: "1-2 (revalidado en sesión 2026-06-23; existen landings de producto)"
-meta_description: "¿Te afecta Verifactu si eres fontanero? Sí, desde julio de 2027 si facturas con un programa. Y en reparaciones de vivienda puedes ir al 10% de IVA."
+meta_description: "¿Te afecta Verifactu si eres fontanero? Sí, desde octubre de 2028 si facturas con un programa. Y en reparaciones de vivienda puedes ir al 10% de IVA."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Fontanero ajustando una llave bajo un lavabo en una vivienda, caja de herramientas abierta al lado. Plano real, luz de baño, manos en faena."
@@ -16,7 +16,7 @@ imagen_alt: "Fontanero autónomo en una reparación dentro de una vivienda"
 imagen: "images/verifactu-fontaneros.webp"
 ---
 
-> **TL;DR** — Si eres fontanero y haces tus facturas con un programa, Verifactu te obliga **desde el 1 de julio de 2027**, igual en reparaciones que en reformas. En trabajos de vivienda puedes facturar al **10% de IVA** cuando el material que pones (tuberías, sanitarios) no pasa del 40% de la factura. Ojo cuando colocas una caldera o sanitarios caros, ahí la cuenta puede cambiar. Aquí lo tienes claro.
+> **TL;DR** — Si eres fontanero y haces tus facturas con un programa, Verifactu te obliga **desde el 6 de octubre de 2028**, igual en reparaciones que en reformas. En trabajos de vivienda puedes facturar al **10% de IVA** cuando el material que pones (tuberías, sanitarios) no pasa del 40% de la factura. Ojo cuando colocas una caldera o sanitarios caros, ahí la cuenta puede cambiar. Aquí lo tienes claro.
 
 El fontanero hace de todo: una fuga a las nueve de la noche, cambiar un grifo, o la fontanería entera de una reforma. A efectos de Verifactu, da lo mismo: si facturas con un programa, te toca.
 
@@ -24,7 +24,7 @@ El fontanero hace de todo: una fuga a las nueve de la noche, cambiar un grifo, o
 
 Sí, siempre que emitas las facturas con un programa (incluidos Word y Excel). No mira el oficio ni el tamaño del trabajo, mira que uses un sistema informático para facturar. Solo quedas fuera si facturas a mano en papel.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es prueba voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: va por TicketBAI.
 
 ## ¿Puedo facturar al 10% de IVA?
@@ -41,7 +41,7 @@ En una reparación normal (mano de obra y poco material) te quedas de sobra por 
 
 ## ¿Y si sigo con Excel?
 
-Deja de ser legal. Word y Excel permiten cambiar facturas, y eso es justo lo que corta Verifactu. Un programa que no cumpla puede costarte hasta **50.000 € de sanción al año**. Mejor cambiarlo con calma antes de 2027.
+Deja de ser legal. Word y Excel permiten cambiar facturas, y eso es justo lo que corta Verifactu. Un programa que no cumpla puede costarte hasta **50.000 € de sanción al año**. Mejor cambiarlo con calma antes de 2028.
 
 ## Qué hacer ya
 
@@ -66,14 +66,14 @@ Vas de una urgencia a otra y lo último que quieres es liarte con facturas. Konq
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [Factura con materiales y mano de obra: cómo desglosarla para el IVA del 10%](/factura-materiales-mano-obra-iva-10) *(fila #23, planificado)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -87,7 +87,7 @@ Vas de una urgencia a otra y lo último que quieres es liarte con facturas. Konq
       "name": "¿Verifactu es obligatorio para fontaneros autónomos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, desde el 1 de julio de 2027 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
+        "text": "Sí, desde el 6 de octubre de 2028 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
       }
     },
     {
@@ -104,7 +104,7 @@ Vas de una urgencia a otra y lo último que quieres es liarte con facturas. Konq
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 43/2026.
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: enlace real del CTA.
 -->

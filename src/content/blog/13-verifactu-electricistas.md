@@ -8,7 +8,7 @@ type: "escalable"
 plan_row: 13
 target_keyword: "Verifactu electricistas autónomos"
 allintitle_revalidado: "1-2 (revalidado en sesión 2026-06-23; existen landings de producto)"
-meta_description: "¿Te afecta Verifactu si eres electricista? Sí, desde julio de 2027 si facturas con un programa. Y en reformas de vivienda puedes ir al 10% de IVA."
+meta_description: "¿Te afecta Verifactu si eres electricista? Sí, desde octubre de 2028 si facturas con un programa. Y en reformas de vivienda puedes ir al 10% de IVA."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Electricista conectando mecanismos en una caja de empalmes de una vivienda en obra, comprobador en la mano. Plano real, cables, luz de obra."
@@ -16,7 +16,7 @@ imagen_alt: "Electricista autónomo trabajando en la instalación de una reforma
 imagen: "images/verifactu-electricistas.webp"
 ---
 
-> **TL;DR** — Si eres electricista y haces tus facturas con un programa, Verifactu te obliga **desde el 1 de julio de 2027**. En reformas de vivienda puedes facturar al **10% de IVA** cuando el material (cable, mecanismos, cuadro) no pasa del 40% de la factura. Aquí tienes qué cambia y qué hacer. (El boletín eléctrico es otra cosa, no tiene que ver con Verifactu.)
+> **TL;DR** — Si eres electricista y haces tus facturas con un programa, Verifactu te obliga **desde el 6 de octubre de 2028**. En reformas de vivienda puedes facturar al **10% de IVA** cuando el material (cable, mecanismos, cuadro) no pasa del 40% de la factura. Aquí tienes qué cambia y qué hacer. (El boletín eléctrico es otra cosa, no tiene que ver con Verifactu.)
 
 Para el electricista cambia poco en el día a día: sigues haciendo tu trabajo igual. Lo que cambia es **con qué** emites la factura. Vamos al grano.
 
@@ -24,7 +24,7 @@ Para el electricista cambia poco en el día a día: sigues haciendo tu trabajo i
 
 Sí, si facturas con cualquier programa, incluidos Word y Excel. No depende del oficio, sino de que uses un sistema informático para facturar. Solo quedas fuera si facturas a mano en papel.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es prueba voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: va por TicketBAI.
 
 Un apunte para que no te líes: el **boletín eléctrico** (el certificado de la instalación) no tiene nada que ver con Verifactu. Son cosas distintas. Verifactu va solo de cómo haces las facturas.
@@ -68,14 +68,14 @@ Después de un día de obra no apetece pelearse con facturas. KonquerAI las hace
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [Qué programa elegir para cumplir con Verifactu si haces reformas y no eres de ordenadores](/mejor-programa-verifactu-reformas) *(fila #7)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -89,7 +89,7 @@ Después de un día de obra no apetece pelearse con facturas. KonquerAI las hace
       "name": "¿Verifactu es obligatorio para electricistas autónomos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, desde el 1 de julio de 2027 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel. El boletín eléctrico es un trámite distinto y no tiene relación con Verifactu."
+        "text": "Sí, desde el 6 de octubre de 2028 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel. El boletín eléctrico es un trámite distinto y no tiene relación con Verifactu."
       }
     },
     {
@@ -106,7 +106,7 @@ Después de un día de obra no apetece pelearse con facturas. KonquerAI las hace
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 43/2026.
 - [x] Aclarado que el boletín eléctrico no tiene que ver con Verifactu (evita confusión típica del gremio).
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: enlace real del CTA.

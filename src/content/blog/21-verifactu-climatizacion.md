@@ -8,7 +8,7 @@ type: "escalable"
 plan_row: 21
 target_keyword: "Verifactu instaladores climatización"
 allintitle_revalidado: "est.0 (revalidar antes de publicar)"
-meta_description: "¿Te afecta Verifactu si instalas aire o calderas? Sí, desde julio de 2027 si facturas con un programa. Y ojo al IVA cuando pones tú el equipo."
+meta_description: "¿Te afecta Verifactu si instalas aire o calderas? Sí, desde octubre de 2028 si facturas con un programa. Y ojo al IVA cuando pones tú el equipo."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Instalador fijando una unidad de aire acondicionado en la pared de un salón, con el taladro y el nivel. Plano real, vivienda habitada, luz de día."
@@ -16,7 +16,7 @@ imagen_alt: "Instalador de climatización montando un aire acondicionado en una 
 imagen: "images/verifactu-climatizacion.webp"
 ---
 
-> **TL;DR** — Si instalas aire acondicionado o calderas y haces tus facturas con un programa, Verifactu te obliga **desde el 1 de julio de 2027**. Y como pones equipos que cuestan dinero, el IVA depende: si **vendes tú el equipo**, suele irse al **21%**; si solo haces la **instalación** de un aparato que compró el cliente, puedes ir al **10%**. Aquí lo tienes claro.
+> **TL;DR** — Si instalas aire acondicionado o calderas y haces tus facturas con un programa, Verifactu te obliga **desde el 6 de octubre de 2028**. Y como pones equipos que cuestan dinero, el IVA depende: si **vendes tú el equipo**, suele irse al **21%**; si solo haces la **instalación** de un aparato que compró el cliente, puedes ir al **10%**. Aquí lo tienes claro.
 
 El instalador de clima tiene el mismo caso que el de cocinas: el aparato pesa mucho en la factura, y eso decide el IVA. Vamos punto por punto.
 
@@ -24,7 +24,7 @@ El instalador de clima tiene el mismo caso que el de cocinas: el aparato pesa mu
 
 Sí, si emites las facturas con cualquier programa, incluidos Word y Excel. No mira el oficio, mira que uses un sistema informático para facturar. Solo quedas fuera si facturas a mano en papel.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es prueba voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: va por TicketBAI.
 
 ## El IVA: cuidado con el equipo
@@ -65,14 +65,14 @@ Acertar con el 10% o el 21% en cada equipo es fácil de fallar. KonquerAI lo cal
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [Factura con materiales y mano de obra: cómo desglosarla para el IVA del 10%](/factura-materiales-mano-obra-iva-10) *(fila #23)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º (regla del 40% de materiales) — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -86,7 +86,7 @@ Acertar con el 10% o el 21% en cada equipo es fácil de fallar. KonquerAI lo cal
       "name": "¿Verifactu es obligatorio para instaladores de climatización?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, desde el 1 de julio de 2027 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
+        "text": "Sí, desde el 6 de octubre de 2028 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
       }
     },
     {
@@ -103,7 +103,7 @@ Acertar con el 10% o el 21% en cada equipo es fácil de fallar. KonquerAI lo cal
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91 (regla 40%), RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91 (regla 40%), RD 1007/2023 + RD-ley 43/2026.
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: revalidar allintitle del título; enlace real del CTA.
 -->

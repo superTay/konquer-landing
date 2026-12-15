@@ -43,9 +43,9 @@ Las fechas que te importan:
 
 | Quién | Desde cuándo es obligatorio | Fuente |
 |---|---|---|
-| Autónomos y personas físicas | **1 de julio de 2027** | RD 1007/2023, actualizado por RD-ley 15/2025 |
-| Sociedades (Impuesto de Sociedades) | 1 de enero de 2027 | RD 1007/2023, actualizado por RD-ley 15/2025 |
-| 2026 | Año de transición (puedes adaptarte ya, voluntario) | AEAT, nota informativa de ampliación de plazos |
+| Autónomos y personas físicas | **6 de octubre de 2028** | RD 1007/2023, actualizado por RD-ley 43/2026 |
+| Sociedades (Impuesto de Sociedades) | **6 de octubre de 2028** | RD 1007/2023, actualizado por RD-ley 43/2026 |
+| Hasta entonces | Adaptación voluntaria (puedes adaptarte ya) | AEAT, nota informativa de ampliación de plazos |
 
 Y el aviso serio: usar un programa de facturación que **no cumpla** los requisitos de Verifactu puede costarte hasta **50.000 € por año**. Facturar en Word o en Excel deja de ser legal, porque permiten cambiar o borrar facturas. (Eso lo vemos a fondo en otro artículo.)
 
@@ -96,13 +96,13 @@ Saber esto está bien, pero estar pendiente de cada requisito factura a factura 
 - → [Guía de facturación para autónomos de reformas 2026: IVA, Verifactu e IRPF](/guia-facturacion-reformas-2026) *(pilar del silo — fila #18, planificado)*
 - → [Factura con materiales y mano de obra: cómo desglosarla para el IVA del 10%](/factura-materiales-mano-obra-iva-10) *(fila #23, planificado)*
 - → [IVA del 10% o del 21% en una reforma: cómo saber cuál poner](/iva-10-21-reformas) *(fila #26, planificado)*
-- → [Verifactu para autónomos de reformas: guía 2027 oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(fila #1, planificado)*
+- → [Verifactu para autónomos de reformas: guía actualizada oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(fila #1, planificado)*
 
 ## Fuentes citadas
 1. Ley 37/1992 del IVA, art. 91.Uno.2.10º (tipo reducido del 10% en reformas de vivienda) — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
 2. Dirección General de Tributos, consulta vinculante V0860-24 (requisitos y regla del 40%) — https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0860-24
 3. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
-4. Real Decreto 1007/2023 (Reglamento de sistemas de facturación), actualizado por el RD-ley 15/2025 (aplazamiento de plazos) — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+4. Real Decreto 1007/2023 (Reglamento de sistemas de facturación), actualizado por el RD-ley 43/2026 (aplazamiento de plazos) — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -124,7 +124,7 @@ Saber esto está bien, pero estar pendiente de cada requisito factura a factura 
       "name": "¿Verifactu cambia el IVA que aplico en mis reformas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No cambia cuándo se aplica el 10%, pero hace que Hacienda pueda verificar cada factura casi en tiempo real. Un tipo de IVA mal aplicado se detecta antes, así que el 10% debe quedar bien justificado en la factura. Verifactu es obligatorio para autónomos desde el 1 de julio de 2027."
+        "text": "No cambia cuándo se aplica el 10%, pero hace que Hacienda pueda verificar cada factura casi en tiempo real. Un tipo de IVA mal aplicado se detecta antes, así que el 10% debe quedar bien justificado en la factura. Verifactu es obligatorio para autónomos desde el 6 de octubre de 2028."
       }
     },
     {
@@ -149,7 +149,7 @@ Saber esto está bien, pero estar pendiente de cada requisito factura a factura 
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados contra fuente oficial (YMYL): Ley 37/1992 art. 91, DGT V0860-24, AEAT Verifactu, RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados contra fuente oficial (YMYL): Ley 37/1992 art. 91, DGT V0860-24, AEAT Verifactu, RD 1007/2023 + RD-ley 43/2026.
 - [x] Voz del ICP (registro B + vocabulario de Manuel) + IA invisible (no aparece "IA/software/plataforma" en titular ni CTA).
 - [x] Pasada anti-IA hecha (sin "no solo X sino Y", sin "en la era de", sin cierres vacíos).
 - [x] allintitle revalidado 2026-06-23 → 0 (océano azul).

@@ -9,7 +9,7 @@ type: "escalable"
 plan_row: 15
 target_keyword: "Verifactu carpinteros autónomos"
 allintitle_revalidado: "0 (revalidado 2026-06-23, sin resultados con el título exacto)"
-meta_description: "¿Te afecta Verifactu si eres carpintero? Sí, desde julio de 2027 si facturas con un programa. Y ojo al IVA: el material puede llevarte al 21%."
+meta_description: "¿Te afecta Verifactu si eres carpintero? Sí, desde octubre de 2028 si facturas con un programa. Y ojo al IVA: el material puede llevarte al 21%."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Carpintero ajustando una puerta de madera en una vivienda, con el formón y las bisagras a la vista. Plano real, virutas, luz de obra."
@@ -17,7 +17,7 @@ imagen_alt: "Carpintero autónomo instalando una puerta en una reforma"
 imagen: "images/verifactu-carpinteros.webp"
 ---
 
-> **TL;DR** — Si eres carpintero y haces tus facturas con un programa, Verifactu te obliga **desde el 1 de julio de 2027**. Y aquí hay un punto que te interesa más que a otros oficios: como muchas veces pones **mucho material** (puertas, armarios, tarima), el IVA puede irse al **21%** en vez del 10%. Te explico cuándo es uno y cuándo es otro.
+> **TL;DR** — Si eres carpintero y haces tus facturas con un programa, Verifactu te obliga **desde el 6 de octubre de 2028**. Y aquí hay un punto que te interesa más que a otros oficios: como muchas veces pones **mucho material** (puertas, armarios, tarima), el IVA puede irse al **21%** en vez del 10%. Te explico cuándo es uno y cuándo es otro.
 
 El carpintero tiene una particularidad: a veces solo instalas (mano de obra) y a veces suministras la madera entera (puertas, frentes de armario, tarima). Eso cambia el IVA. Vamos por partes.
 
@@ -25,7 +25,7 @@ El carpintero tiene una particularidad: a veces solo instalas (mano de obra) y a
 
 Sí, si emites las facturas con cualquier programa, incluidos Word y Excel. No mira el oficio, mira que uses un sistema informático para facturar. Solo quedas fuera si facturas a mano en papel.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es prueba voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: va por TicketBAI.
 
 ## El IVA en tu caso: cuidado con el material
@@ -70,14 +70,14 @@ Calcular en cada factura si va al 10% o al 21% cansa y se presta a errores. Konq
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Factura con materiales y mano de obra: cómo desglosarla para el IVA del 10%](/factura-materiales-mano-obra-iva-10) *(fila #23, planificado)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º (regla del 40% de materiales) — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -91,7 +91,7 @@ Calcular en cada factura si va al 10% o al 21% cansa y se presta a errores. Konq
       "name": "¿Verifactu es obligatorio para carpinteros autónomos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, desde el 1 de julio de 2027 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
+        "text": "Sí, desde el 6 de octubre de 2028 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
       }
     },
     {
@@ -108,7 +108,7 @@ Calcular en cada factura si va al 10% o al 21% cansa y se presta a errores. Konq
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91 (regla 40%), RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91 (regla 40%), RD 1007/2023 + RD-ley 43/2026.
 - [x] Matiz propio del oficio bien tratado: carpintero suele superar el 40% de material → 21%.
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: enlace real del CTA.

@@ -1,14 +1,14 @@
 ---
-title: "Qué pasa si en 2027 sigues facturando tus reformas en Word o Excel"
+title: "Qué pasa si sigues facturando tus reformas en Word o Excel"
 slug: "verifactu-word-excel-reformas"
 date: "2026-08-03"
 status: published
 silo: "B"
 type: "escalable"
 plan_row: 14
-target_keyword: "facturar reformas Word Excel Verifactu 2027"
+target_keyword: "facturar reformas Word Excel Verifactu 2028"
 allintitle_revalidado: "0-1 (revalidado en sesión 2026-06-23)"
-meta_description: "Hacer facturas en Word o Excel deja de ser legal en 2027 con Verifactu. Qué riesgo corres y cómo cambiar a tiempo, sin agobios."
+meta_description: "Hacer facturas en Word o Excel deja de ser legal en 2028 con Verifactu. Qué riesgo corres y cómo cambiar a tiempo, sin agobios."
 ymyl: true
 schema: "FAQ"
 imagen_sugerida: "Pantalla de un portátil viejo con una factura en Excel a medio hacer, sobre una mesa de obra con polvo. Sensación de 'esto se acaba'."
@@ -16,9 +16,9 @@ imagen_alt: "Factura de reforma hecha en Excel, un método que deja de ser váli
 imagen: "images/verifactu-word-excel-reformas.webp"
 ---
 
-> **TL;DR** — A partir del **1 de julio de 2027**, hacer las facturas de tus reformas en **Word o Excel deja de ser legal**. ¿El motivo? Esos programas dejan cambiar o borrar una factura ya hecha, y Verifactu existe justo para impedirlo. El riesgo de seguir así puede llegar a **50.000 € de sanción al año**. La buena noticia: tienes tiempo para cambiar con calma. Aquí te explico qué hacer.
+> **TL;DR** — A partir del **6 de octubre de 2028**, hacer las facturas de tus reformas en **Word o Excel deja de ser legal**. ¿El motivo? Esos programas dejan cambiar o borrar una factura ya hecha, y Verifactu existe justo para impedirlo. El riesgo de seguir así puede llegar a **50.000 € de sanción al año**. La buena noticia: tienes tiempo para cambiar con calma. Aquí te explico qué hacer.
 
-Llevas años haciéndote las facturas en una plantilla de Excel y te va bien. Lo entiendo. Pero esto cambia, y conviene que lo sepas con tiempo, no de un susto en 2027.
+Llevas años haciéndote las facturas en una plantilla de Excel y te va bien. Lo entiendo. Pero esto cambia, y conviene que lo sepas con tiempo, no de un susto en 2028.
 
 ## ¿Por qué Word y Excel dejan de valer?
 
@@ -33,7 +33,7 @@ Dos cosas:
 - **Sanción.** Usar un sistema que no cumpla los requisitos de Verifactu puede costar hasta **50.000 € por ejercicio**. La multa es por usar la herramienta que permite manipular, aunque tú no manipules nada.
 - **Más papeletas de inspección.** Facturar fuera del sistema te pone más a tiro de que Hacienda venga a mirar.
 
-No es para que te agobies hoy. Es para que no te pille el toro en junio de 2027.
+No es para que te agobies hoy. Es para que no te pille el toro en septiembre de 2028.
 
 ## ¿Y la factura en papel a mano? ¿Esa sí vale?
 
@@ -43,7 +43,7 @@ Sí, facturar a mano en papel queda fuera de Verifactu. Pero seamos sinceros: pa
 
 Un plan tranquilo:
 
-- [ ] Asume que tu Excel tiene fecha de caducidad: julio de 2027.
+- [ ] Asume que tu Excel tiene fecha de caducidad: octubre de 2028.
 - [ ] Elige un programa de facturación que ya cumpla Verifactu.
 - [ ] Pruébalo durante 2026, sin prisas, hasta que le cojas el aire.
 - [ ] Pasa tus datos (clientes, conceptos habituales) con calma.
@@ -66,13 +66,13 @@ El miedo a cambiar suele ser a "otro programa difícil". KonquerAI va al revés:
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo A — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo A — fila #1)*
 - → [Qué programa elegir para cumplir con Verifactu si haces reformas y no eres de ordenadores](/mejor-programa-verifactu-reformas) *(fila #7)*
 - → [Guía de facturación para autónomos de reformas 2026: IVA, Verifactu e IRPF](/guia-facturacion-reformas-2026) *(pilar del silo B — fila #18, planificado)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
-2. Real Decreto 1007/2023 (requisitos de integridad e inalterabilidad), actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+2. Real Decreto 1007/2023 (requisitos de integridad e inalterabilidad), actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -83,10 +83,10 @@ El miedo a cambiar suele ser a "otro programa difícil". KonquerAI va al revés:
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿Puedo seguir facturando mis reformas en Word o Excel en 2027?",
+      "name": "¿Puedo seguir facturando mis reformas en Word o Excel en 2028?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Desde el 1 de julio de 2027, Word y Excel dejan de ser válidos para facturar porque permiten modificar o borrar facturas. Hay que usar un programa que cumpla Verifactu."
+        "text": "No. Desde el 6 de octubre de 2028, Word y Excel dejan de ser válidos para facturar porque permiten modificar o borrar facturas. Hay que usar un programa que cumpla Verifactu."
       }
     },
     {
@@ -103,7 +103,7 @@ El miedo a cambiar suele ser a "otro programa difícil". KonquerAI va al revés:
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, RD 1007/2023 + RD-ley 15/2025, sanción 50.000 €/ejercicio.
+- [x] Datos verificados (YMYL): AEAT Verifactu, RD 1007/2023 + RD-ley 43/2026, sanción 50.000 €/ejercicio.
 - [x] Angle de aversión a la pérdida, pero sin alarmismo falso (se aclara que hay tiempo y que el papel sigue exento).
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: enlace real del CTA.

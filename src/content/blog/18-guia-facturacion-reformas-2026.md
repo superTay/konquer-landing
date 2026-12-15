@@ -16,7 +16,7 @@ imagen_alt: "Autónomo de reformas organizando su facturación: IVA, Verifactu e
 imagen: "images/guia-facturacion-reformas-2026.webp"
 ---
 
-> **TL;DR** — Facturar tus reformas sin sustos se resume en tres cosas: el **IVA** (10% en viviendas de particular cuando el material no pasa del 40%, si no, 21%), **Verifactu** (obligatorio para autónomos el 1 de julio de 2027, con QR en cada factura) y el **IRPF** (tus facturas de reformas normalmente **no llevan retención**, porque es actividad empresarial). Aquí lo tienes todo junto y explicado claro.
+> **TL;DR** — Facturar tus reformas sin sustos se resume en tres cosas: el **IVA** (10% en viviendas de particular cuando el material no pasa del 40%, si no, 21%), **Verifactu** (obligatorio para autónomos el 6 de octubre de 2028, con QR en cada factura) y el **IRPF** (tus facturas de reformas normalmente **no llevan retención**, porque es actividad empresarial). Aquí lo tienes todo junto y explicado claro.
 
 Esta es la guía madre: si la entiendes, tienes la facturación de tu negocio bajo control. Vamos punto por punto, sin tecnicismos. (Para tu caso concreto, lo mejor siempre es confirmarlo con tu asesor.)
 
@@ -36,7 +36,7 @@ Verifactu es el sistema de la Agencia Tributaria para que las facturas no se pue
 
 | Punto | Detalle |
 |---|---|
-| Obligatorio para autónomos | Desde el **1 de julio de 2027** (2026 es transición voluntaria) |
+| Obligatorio para autónomos | Desde el **6 de octubre de 2028** (hasta entonces es voluntario) |
 | Cómo facturas | Con un programa que cumpla; Word y Excel dejan de valer |
 | La factura | Lleva un **código QR** y la leyenda "VERI*FACTU" |
 | Sanción | Hasta **50.000 €** por usar software que no cumpla |
@@ -92,14 +92,14 @@ Toda esta guía se resume en una idea: facturar bien sin tener que estudiar fisc
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [¿Estás en módulos y haces reformas? Así te afecta Verifactu](/verifactu-modulos-reformas) *(fila #6)*
 - → [Cómo hacer una factura de reforma a un particular con Verifactu (datos obligatorios)](/factura-reforma-particular-verifactu) *(fila #10)*
-- → [Qué pasa si en 2027 sigues haciendo las facturas de tus reformas en Word o Excel](/verifactu-word-excel-reformas) *(fila #14)*
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo A — fila #1)*
+- → [Qué pasa si sigues haciendo las facturas de tus reformas en Word o Excel](/verifactu-word-excel-reformas) *(fila #14)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo A — fila #1)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º (tipo reducido del 10%) — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
 3. Infoautónomos — Retenciones de IRPF y actividades empresariales (sección primera del IAE) — https://www.infoautonomos.com/fiscalidad/las-retenciones-y-los-autonomos/
-4. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+4. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -129,7 +129,7 @@ Toda esta guía se resume en una idea: facturar bien sin tener que estudiar fisc
       "name": "¿Desde cuándo es obligatorio Verifactu para un autónomo de reformas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde el 1 de julio de 2027 si emites facturas con un programa informático. 2026 es un año de transición voluntaria."
+        "text": "Desde el 6 de octubre de 2028 si emites facturas con un programa informático. Hasta entonces la adaptación es voluntaria."
       }
     }
   ]
@@ -138,7 +138,7 @@ Toda esta guía se resume en una idea: facturar bien sin tener que estudiar fisc
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, Infoautónomos/AEAT (IRPF: empresarial no retiene; módulos 1%; particular nunca), RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, Infoautónomos/AEAT (IRPF: empresarial no retiene; módulos 1%; particular nunca), RD 1007/2023 + RD-ley 43/2026.
 - [x] IRPF tratado con cuidado (reformas = empresarial, NO el 7%/15% de profesionales). Modelos 130/131/303 citados. Se remite al asesor.
 - [x] Pilar Resource: enlaza a todos los escalables del silo B. Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: enlace real del CTA; validación de un fiscalista del bloque IRPF/calendario.

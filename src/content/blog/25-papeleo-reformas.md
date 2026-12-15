@@ -30,7 +30,7 @@ Mientras haces la obra, apunta horas, material y alguna foto. No para complicart
 
 ## 3. La factura: sin repetir lo que ya tienes
 
-Aquí se pierde mucho tiempo: volver a escribir los datos del cliente, las partidas, el IVA. Si el presupuesto ya estaba hecho, la factura debería salir de ahí **sin teclear todo otra vez**. Y con el IVA correcto (10% o 21%) y en regla con Verifactu, que es obligatorio para autónomos desde julio de 2027.
+Aquí se pierde mucho tiempo: volver a escribir los datos del cliente, las partidas, el IVA. Si el presupuesto ya estaba hecho, la factura debería salir de ahí **sin teclear todo otra vez**. Y con el IVA correcto (10% o 21%) y en regla con Verifactu, que es obligatorio para autónomos desde octubre de 2028.
 
 ## 4. El cobro: saber quién te debe qué
 
@@ -82,7 +82,7 @@ Esto que parece mucho cabe en una sola herramienta pensada para el de a pie de o
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] No YMYL (menciona Verifactu/IVA de pasada, con dato correcto: obligatorio autónomos jul-2027).
+- [x] No YMYL (menciona Verifactu/IVA de pasada, con dato correcto: obligatorio autónomos oct-2028).
 - [x] Pilar Resource del silo C: enlaza a los escalables. Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen.
 - [x] Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: revalidar allintitle; enlace real del CTA.

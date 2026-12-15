@@ -8,7 +8,7 @@ type: "escalable"
 plan_row: 6
 target_keyword: "Verifactu módulos reformas"
 allintitle_revalidado: "0 (revalidado 2026-06-23)"
-meta_description: "Estar en módulos no te libra de Verifactu de forma automática. Si facturas con un programa, te afecta desde julio de 2027. Te lo explico claro."
+meta_description: "Estar en módulos no te libra de Verifactu de forma automática. Si facturas con un programa, te afecta desde octubre de 2028. Te lo explico claro."
 ymyl: true
 schema: "FAQ"
 imagen_sugerida: "Reformista sentado a la mesa de la cocina por la noche con papeles, una calculadora y el móvil, repasando sus facturas. Luz cálida, gesto de duda."
@@ -16,7 +16,7 @@ imagen_alt: "Autónomo de reformas en módulos revisando sus facturas y Verifact
 imagen: "images/verifactu-modulos-reformas.webp"
 ---
 
-> **TL;DR** — Estar en **módulos** no te libra de Verifactu de forma automática. La idea de "como tributo en módulos, esto no va conmigo" es un error que puede salir caro. Si emites facturas con un programa (por ejemplo a empresas, o cuando un cliente te la pide), te afecta **desde el 1 de julio de 2027**. Aquí tienes qué ha aclarado Hacienda y qué conviene que mires con tu asesor.
+> **TL;DR** — Estar en **módulos** no te libra de Verifactu de forma automática. La idea de "como tributo en módulos, esto no va conmigo" es un error que puede salir caro. Si emites facturas con un programa (por ejemplo a empresas, o cuando un cliente te la pide), te afecta **desde el 6 de octubre de 2028**. Aquí tienes qué ha aclarado Hacienda y qué conviene que mires con tu asesor.
 
 En las conversaciones del gremio se ha colado la idea de que los de módulos se libran. Conviene aclararlo, porque equivocarse aquí es jugártela con Hacienda.
 
@@ -35,7 +35,7 @@ Igual. La obligación no va por cuántas facturas haces, sino por **cómo** las 
 Un plan sencillo:
 
 - [ ] Mira cómo emites tus facturas hoy (¿programa, Word, papel?).
-- [ ] Si usas cualquier programa, asegúrate de que cumple Verifactu antes de julio de 2027.
+- [ ] Si usas cualquier programa, asegúrate de que cumple Verifactu antes de octubre de 2028.
 - [ ] **Habla con tu asesor** sobre tu caso concreto. Los módulos tienen letra pequeña y tu situación puede tener matices que aquí no podemos cubrir.
 
 Esto último va en serio: en temas de Hacienda, una respuesta a medida de tu asesor vale más que cualquier guía general, esta incluida.
@@ -56,14 +56,14 @@ Estés en módulos o no, lo importante es que tus facturas salgan en regla sin q
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo A — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo A — fila #1)*
 - → [Guía de facturación para autónomos de reformas 2026: IVA, Verifactu e IRPF](/guia-facturacion-reformas-2026) *(pilar del silo B — fila #18, planificado)*
-- → [Qué pasa si en 2027 sigues facturando tus reformas en Word o Excel](/verifactu-word-excel-reformas) *(fila #14, planificado)*
+- → [Qué pasa si sigues facturando tus reformas en Word o Excel](/verifactu-word-excel-reformas) *(fila #14, planificado)*
 
 ## Fuentes citadas
 1. Tributos aclara que los autónomos en módulos también deberán usar Verifactu — autonomosyemprendedor.es — https://www.autonomosyemprendedor.es/articulo/hacienda/tributos-aclara-que-autonomos-pocas-facturas-que-tributan-modulos-tambien-deberan-usar-verifactu/20260309104826052426.html
 2. Agencia Tributaria — Preguntas frecuentes VERI*FACTU (ámbitos de aplicación) — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/sistemas-verifactu.html
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -77,7 +77,7 @@ Estés en módulos o no, lo importante es que tus facturas salgan en regla sin q
       "name": "¿Un autónomo en módulos está obligado a Verifactu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, si emite facturas mediante un programa informático. La Dirección General de Tributos ha aclarado que los autónomos en módulos que facturan con software también quedan sujetos a Verifactu desde el 1 de julio de 2027. Lo determinante es la forma de facturar, no el régimen."
+        "text": "Sí, si emite facturas mediante un programa informático. La Dirección General de Tributos ha aclarado que los autónomos en módulos que facturan con software también quedan sujetos a Verifactu desde el 6 de octubre de 2028. Lo determinante es la forma de facturar, no el régimen."
       }
     },
     {
@@ -94,7 +94,7 @@ Estés en módulos o no, lo importante es que tus facturas salgan en regla sin q
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT FAQ Verifactu, nota de Tributos (autonomosyemprendedor), RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT FAQ Verifactu, nota de Tributos (autonomosyemprendedor), RD 1007/2023 + RD-ley 43/2026.
 - [x] MÓDULOS es tema delicado y con fuentes que han ido cambiando: el post NO afirma de más y remite expresamente al asesor. Validar con asesoría antes de publicar.
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen.
 - [x] Humanizer aplicado. Score estimado 8.5/10: tuteo, 0 muletillas IA, 0 em-dashes, ritmo variado.

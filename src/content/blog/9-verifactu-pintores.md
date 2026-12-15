@@ -1,5 +1,5 @@
 ---
-title: "Verifactu para pintores autónomos: cómo facturar legal en 2027"
+title: "Verifactu para pintores autónomos: cómo facturar legal en 2028"
 slug: "verifactu-pintores"
 date: "2026-07-24"
 status: published
@@ -9,7 +9,7 @@ type: "escalable"
 plan_row: 9
 target_keyword: "Verifactu pintores autónomos"
 allintitle_revalidado: "1-2 (revalidado 2026-06-23; hay landings de producto, el ángulo guía no)"
-meta_description: "¿Te afecta Verifactu si eres pintor? Sí, desde julio de 2027 si facturas con un programa. Y casi siempre puedes facturar al 10% de IVA."
+meta_description: "¿Te afecta Verifactu si eres pintor? Sí, desde octubre de 2028 si facturas con un programa. Y casi siempre puedes facturar al 10% de IVA."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Pintor con rodillo terminando una pared en una vivienda, cubo y cinta de carrocero a la vista. Plano real, luz de ventana, nada de stock."
@@ -17,7 +17,7 @@ imagen_alt: "Pintor autónomo pintando una vivienda en una reforma"
 imagen: "images/verifactu-pintores.webp"
 ---
 
-> **TL;DR** — Si eres pintor y haces tus facturas con un programa, Verifactu te obliga **desde el 1 de julio de 2027**. La parte buena: como pintar es **casi todo mano de obra**, en viviendas de particulares lo normal es que puedas facturar al **10% de IVA** en lugar del 21%. Aquí tienes qué hacer.
+> **TL;DR** — Si eres pintor y haces tus facturas con un programa, Verifactu te obliga **desde el 6 de octubre de 2028**. La parte buena: como pintar es **casi todo mano de obra**, en viviendas de particulares lo normal es que puedas facturar al **10% de IVA** en lugar del 21%. Aquí tienes qué hacer.
 
 Pintar un piso es, sobre todo, tu trabajo: el material (pintura, cinta, plásticos) pesa poco en la factura. Eso te coloca en buena posición con el IVA. Y con Verifactu, el truco está en facturar con un programa que cumpla. Vamos al grano.
 
@@ -25,7 +25,7 @@ Pintar un piso es, sobre todo, tu trabajo: el material (pintura, cinta, plástic
 
 Sí, si emites las facturas con cualquier programa, incluidos Word y Excel. No depende del oficio ni de cuánto factures, sino de que uses un sistema informático para facturar. Solo quedas fuera si facturas a mano en papel.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es prueba voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: va por TicketBAI.
 
 ## ¿Puedo cobrar al 10% de IVA?
@@ -69,14 +69,14 @@ Después de un día pintando, lo último que apetece es liarte con facturas. Kon
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [Epígrafe del IAE para reformas: cuál te toca según tu oficio](/epigrafe-iae-reformas) *(fila #33, planificado)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -90,7 +90,7 @@ Después de un día pintando, lo último que apetece es liarte con facturas. Kon
       "name": "¿Verifactu es obligatorio para pintores autónomos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, desde el 1 de julio de 2027 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
+        "text": "Sí, desde el 6 de octubre de 2028 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
       }
     },
     {
@@ -107,7 +107,7 @@ Después de un día pintando, lo último que apetece es liarte con facturas. Kon
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 43/2026.
 - [x] NO se afirma un epígrafe IAE concreto para pintor (el 861 que aparece en búsquedas es para pintores ARTÍSTICOS, no de brocha; se remite a la guía del IAE para evitar error).
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: enlace real del CTA.

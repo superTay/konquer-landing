@@ -9,7 +9,7 @@ type: "escalable"
 plan_row: 5
 target_keyword: "Verifactu albañiles autónomos"
 allintitle_revalidado: "0 (revalidado 2026-06-23)"
-meta_description: "¿Te afecta Verifactu si eres albañil? Sí, desde julio de 2027 si facturas con un programa. Y en reformas de vivienda puedes facturar al 10% de IVA."
+meta_description: "¿Te afecta Verifactu si eres albañil? Sí, desde octubre de 2028 si facturas con un programa. Y en reformas de vivienda puedes facturar al 10% de IVA."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Albañil de mediana edad levantando un tabique de ladrillo en una reforma, con el nivel y la llana. Plano real de obra, ropa de trabajo con polvo."
@@ -17,7 +17,7 @@ imagen_alt: "Albañil autónomo trabajando en una reforma de vivienda"
 imagen: "images/verifactu-albaniles.webp"
 ---
 
-> **TL;DR** — Si eres albañil y haces tus facturas con un programa, Verifactu te obliga **desde el 1 de julio de 2027**, lo mismo si haces obra que si haces reformas. En reformas de vivienda de un particular puedes facturar al **10% de IVA** cuando el material que pones tú no pasa del 40% de la factura. Aquí tienes qué hacer y dónde mirar.
+> **TL;DR** — Si eres albañil y haces tus facturas con un programa, Verifactu te obliga **desde el 6 de octubre de 2028**, lo mismo si haces obra que si haces reformas. En reformas de vivienda de un particular puedes facturar al **10% de IVA** cuando el material que pones tú no pasa del 40% de la factura. Aquí tienes qué hacer y dónde mirar.
 
 Albañil hay para todo: el que hace reformas de pisos, el que pica y alicata, el que levanta tabiques. A todos os llega Verifactu igual. Te lo cuento claro y sin enredos.
 
@@ -25,7 +25,7 @@ Albañil hay para todo: el que hace reformas de pisos, el que pica y alicata, el
 
 Sí, si emites las facturas con cualquier programa, incluidos Word y Excel. La norma no distingue por oficio: mira si usas un sistema informático para facturar. Si facturas solo a mano en papel, quedas fuera, pero hoy eso es raro.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es transición voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: va por TicketBAI.
 
 ## ¿Puedo facturar mis reformas al 10%?
@@ -49,7 +49,7 @@ Que dejan de valer. Permiten modificar o borrar facturas, y eso es lo que Verifa
 - [ ] Revisa con qué facturas hoy.
 - [ ] Si es Word o Excel, busca un programa que cumpla Verifactu.
 - [ ] Comprueba que aplica bien el 10% y el 21% según el reparto material/mano de obra.
-- [ ] Pruébalo durante 2026, sin esperar a junio de 2027.
+- [ ] Pruébalo con tiempo, sin esperar a septiembre de 2028.
 
 ---
 
@@ -67,14 +67,14 @@ Lo último que quieres después de un día picando es pelearte con la facturaci�
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [Factura con materiales y mano de obra: cómo desglosarla para el IVA del 10%](/factura-materiales-mano-obra-iva-10) *(fila #23, planificado)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -88,7 +88,7 @@ Lo último que quieres después de un día picando es pelearte con la facturaci�
       "name": "¿Verifactu es obligatorio para los albañiles autónomos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, desde el 1 de julio de 2027 para todos los autónomos que emitan facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
+        "text": "Sí, desde el 6 de octubre de 2028 para todos los autónomos que emitan facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
       }
     },
     {
@@ -105,7 +105,7 @@ Lo último que quieres después de un día picando es pelearte con la facturaci�
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 43/2026.
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen.
 - [x] Humanizer aplicado. Score estimado 8.5/10: tuteo, números concretos, 0 muletillas IA, 0 em-dashes.
 - [ ] PENDIENTE HUMANO: enlace real del CTA (#) y publicar hermanos antes de activar interlinks.

@@ -52,7 +52,7 @@ Lo que parece gratis te está costando obras, material y noches. Con KonquerAI l
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
 - → [Cómo llevar los presupuestos y las facturas de tus reformas sin pelearte con el ordenador](/papeleo-reformas) *(pilar del silo — fila #25)*
 - → [Las 7 partidas que los reformistas olvidan presupuestar (y que se comen el margen)](/partidas-olvidadas-presupuesto) *(fila #24)*
-- → [Verifactu para autónomos de reformas: la guía sencilla (2027)](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía sencilla](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 
 ---
 

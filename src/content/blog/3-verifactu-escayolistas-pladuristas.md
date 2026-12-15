@@ -1,5 +1,5 @@
 ---
-title: "Verifactu para escayolistas y pladuristas: cómo cumplir en 2027"
+title: "Verifactu para escayolistas y pladuristas: cómo cumplir en 2028"
 slug: "verifactu-escayolistas-pladuristas"
 date: "2026-07-14"
 status: published
@@ -9,7 +9,7 @@ type: "escalable"
 plan_row: 3
 target_keyword: "Verifactu escayolistas pladuristas"
 allintitle_revalidado: "0 (revalidado 2026-06-23)"
-meta_description: "¿Te afecta Verifactu si pones pladur o escayola? Sí, desde julio de 2027 si facturas con un programa. Y casi siempre puedes facturar al 10% de IVA."
+meta_description: "¿Te afecta Verifactu si pones pladur o escayola? Sí, desde octubre de 2028 si facturas con un programa. Y casi siempre puedes facturar al 10% de IVA."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Pladurista colocando una placa en un falso techo, con el nivel y la pantalla de trabajo. Plano real de obra, polvo de yeso, luz de foco de obra."
@@ -17,7 +17,7 @@ imagen_alt: "Escayolista trabajando un falso techo de pladur en una reforma"
 imagen: "images/verifactu-escayolistas-pladuristas.webp"
 ---
 
-> **TL;DR** — Si pones falsos techos, tabiques de pladur o molduras de escayola y haces tus facturas con cualquier programa, Verifactu te obliga **desde el 1 de julio de 2027**. La buena noticia: como en tu trabajo pesa más la mano de obra que el material, en reformas de vivienda **casi siempre puedes facturar al 10% de IVA** en vez del 21%. Aquí tienes qué hacer y qué mirar.
+> **TL;DR** — Si pones falsos techos, tabiques de pladur o molduras de escayola y haces tus facturas con cualquier programa, Verifactu te obliga **desde el 6 de octubre de 2028**. La buena noticia: como en tu trabajo pesa más la mano de obra que el material, en reformas de vivienda **casi siempre puedes facturar al 10% de IVA** en vez del 21%. Aquí tienes qué hacer y qué mirar.
 
 Eres escayolista o pladurista, no asesor fiscal, así que vamos al grano. Verifactu te toca igual que a cualquier autónomo de reformas. Lo que cambia en tu caso es un detalle que te conviene a favor: el tipo de IVA.
 
@@ -25,7 +25,7 @@ Eres escayolista o pladurista, no asesor fiscal, así que vamos al grano. Verifa
 
 Sí, si haces las facturas con un programa (el que sea, incluido Word o Excel). La norma no mira tu oficio: mira si usas un sistema informático para facturar. Solo quedas fuera si facturas a mano, en papel, algo hoy poco práctico.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es año de prueba voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: allí va por TicketBAI, no por Verifactu.
 
 ## ¿Puedo facturar mis trabajos al 10% de IVA?
@@ -46,7 +46,7 @@ Ojo a la excepción: si en un trabajo concreto te limitas a **suministrar mucho 
 
 Que dejará de ser legal. Word y Excel permiten cambiar o borrar una factura ya hecha, y eso es justo lo que Verifactu viene a cortar. Usar un programa que no cumpla la norma puede salirte por una sanción de hasta **50.000 € al año**. No es para asustarte, es para que lo cambies con tiempo y te olvides.
 
-## Qué hacer ya (aunque sea para 2027)
+## Qué hacer ya (aunque falte tiempo)
 
 - [ ] Mira con qué haces hoy tus facturas.
 - [ ] Si es Word o Excel, ve buscando un programa que ya cumpla Verifactu.
@@ -69,14 +69,14 @@ Tú a lo tuyo, que es dejar el techo perfecto. De que la factura salga en regla,
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [Guía de facturación para autónomos de reformas 2026: IVA, Verifactu e IRPF](/guia-facturacion-reformas-2026) *(fila #18, planificado)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º (tipo reducido del 10% en reformas de vivienda) — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 (plazos) — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 (plazos) — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -90,7 +90,7 @@ Tú a lo tuyo, que es dejar el techo perfecto. De que la factura salga en regla,
       "name": "¿Verifactu afecta a escayolistas y pladuristas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Verifactu afecta a cualquier autónomo que emita facturas con un programa informático, independientemente del oficio. Para escayolistas y pladuristas es obligatorio desde el 1 de julio de 2027. Solo quedan exentos quienes facturan exclusivamente en papel."
+        "text": "Sí. Verifactu afecta a cualquier autónomo que emita facturas con un programa informático, independientemente del oficio. Para escayolistas y pladuristas es obligatorio desde el 6 de octubre de 2028. Solo quedan exentos quienes facturan exclusivamente en papel."
       }
     },
     {
@@ -107,7 +107,7 @@ Tú a lo tuyo, que es dejar el techo perfecto. De que la factura salga en regla,
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91, RD 1007/2023 + RD-ley 43/2026.
 - [x] Voz del ICP + IA invisible (sin "IA/software/plataforma" en titular ni CTA).
 - [x] TL;DR destacado arriba. CTA evergreen (sin "beta").
 - [x] Humanizer (tool-humanizer) aplicado. Score estimado 8.5/10: sin muletillas IA, 0 em-dashes problemáticos, números concretos, tuteo. Residual menor: alguna lista; aceptable.

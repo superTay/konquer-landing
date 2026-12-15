@@ -1,5 +1,5 @@
 ---
-title: "Verifactu para montadores de cocinas: cómo adaptarte antes de 2027"
+title: "Verifactu para montadores de cocinas: cómo adaptarte antes de 2028"
 slug: "verifactu-montadores-cocinas"
 date: "2026-08-13"
 status: published
@@ -8,7 +8,7 @@ type: "escalable"
 plan_row: 19
 target_keyword: "Verifactu montadores de cocinas"
 allintitle_revalidado: "0 (revalidado en sesión 2026-06-23)"
-meta_description: "¿Te afecta Verifactu si montas cocinas? Sí, desde julio de 2027 si facturas con un programa. Y ojo al IVA: si vendes la cocina, suele ser el 21%."
+meta_description: "¿Te afecta Verifactu si montas cocinas? Sí, desde octubre de 2028 si facturas con un programa. Y ojo al IVA: si vendes la cocina, suele ser el 21%."
 ymyl: true
 schema: "FAQ+HowTo"
 imagen_sugerida: "Montador atornillando un módulo alto de cocina, con el nivel y la atornilladora, muebles a medio montar alrededor. Plano real de instalación."
@@ -16,7 +16,7 @@ imagen_alt: "Montador de cocinas instalando los muebles en una vivienda"
 imagen: "images/verifactu-montadores-cocinas.webp"
 ---
 
-> **TL;DR** — Si montas cocinas y haces tus facturas con un programa, Verifactu te obliga **desde el 1 de julio de 2027**. Y atención al IVA, porque en tu oficio cambia: si **vendes tú la cocina** (muebles y electrodomésticos), el material casi siempre pasa del 40%, así que vas al **21%**. Si solo **montas** la cocina que compró el cliente, es mano de obra y puedes ir al **10%**. Aquí lo tienes claro.
+> **TL;DR** — Si montas cocinas y haces tus facturas con un programa, Verifactu te obliga **desde el 6 de octubre de 2028**. Y atención al IVA, porque en tu oficio cambia: si **vendes tú la cocina** (muebles y electrodomésticos), el material casi siempre pasa del 40%, así que vas al **21%**. Si solo **montas** la cocina que compró el cliente, es mano de obra y puedes ir al **10%**. Aquí lo tienes claro.
 
 El montador de cocinas tiene un caso especial con el IVA, más que casi cualquier otro oficio. Por eso conviene que lo entiendas bien y no te lleves un susto.
 
@@ -24,7 +24,7 @@ El montador de cocinas tiene un caso especial con el IVA, más que casi cualquie
 
 Sí, si emites las facturas con cualquier programa, incluidos Word y Excel. No depende del oficio, sino de que uses un sistema informático para facturar. Solo quedas fuera si facturas a mano en papel.
 
-- **Desde cuándo**: 1 de julio de 2027 para autónomos. 2026 es prueba voluntaria.
+- **Desde cuándo**: 6 de octubre de 2028 para autónomos y sociedades. Hasta entonces es voluntario.
 - **País Vasco y Navarra**: va por TicketBAI.
 
 ## El IVA en cocinas: aquí está el detalle
@@ -65,14 +65,14 @@ Acertar con el 10% o el 21% en cada cocina es fácil de fallar. KonquerAI lo cal
 
 ## Enlaces internos (interlinks)
 <!-- Solo enlaces planificados en content-plan.md. No inventar URLs. -->
-- → [Verifactu para autónomos de reformas: la guía 2027, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
+- → [Verifactu para autónomos de reformas: la guía actualizada, oficio por oficio](/verifactu-autonomos-reformas-guia-2027) *(pilar del silo — fila #1)*
 - → [Verifactu y el IVA del 10% en reformas: cómo hacer la factura para que no te la tumben](/verifactu-iva-10-reformas) *(fila #2)*
 - → [Factura con materiales y mano de obra: cómo desglosarla para el IVA del 10%](/factura-materiales-mano-obra-iva-10) *(fila #23, planificado)*
 
 ## Fuentes citadas
 1. Agencia Tributaria — Sistemas Informáticos de Facturación (SIF) y VERI*FACTU — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html
 2. Ley 37/1992 del IVA, art. 91.Uno.2.10º (regla del 40% de materiales) — https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740
-3. Real Decreto 1007/2023, actualizado por el RD-ley 15/2025 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
+3. Real Decreto 1007/2023, actualizado por el RD-ley 43/2026 — https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840
 
 ---
 
@@ -86,7 +86,7 @@ Acertar con el 10% o el 21% en cada cocina es fácil de fallar. KonquerAI lo cal
       "name": "¿Verifactu es obligatorio para montadores de cocinas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, desde el 1 de julio de 2027 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
+        "text": "Sí, desde el 6 de octubre de 2028 para todo autónomo que emita facturas con un programa informático, incluido Word o Excel. Solo quedan exentos quienes facturan exclusivamente en papel."
       }
     },
     {
@@ -103,7 +103,7 @@ Acertar con el 10% o el 21% en cada cocina es fácil de fallar. KonquerAI lo cal
 
 <!--
 NOTAS PARA EL REVISOR (borrar antes de publicar):
-- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91 (regla 40%), RD 1007/2023 + RD-ley 15/2025.
+- [x] Datos verificados (YMYL): AEAT Verifactu, Ley 37/1992 art. 91 (regla 40%), RD 1007/2023 + RD-ley 43/2026.
 - [x] Caso especial del oficio bien explicado: vender cocina (21%) vs solo montar (10%).
 - [x] Voz del ICP + IA invisible. TL;DR destacado. CTA evergreen. Humanizer aplicado, score ~8.5/10.
 - [ ] PENDIENTE HUMANO: enlace real del CTA.
