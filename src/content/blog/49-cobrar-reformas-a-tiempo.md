@@ -4,6 +4,7 @@ slug: "cobrar-reformas-a-tiempo"
 date: "2026-10-05"
 status: published
 silo: "D"
+pilar: "caja"
 type: "pilar"
 plan_row: 49
 target_keyword: "cobrar reformas a tiempo presupuesto al cobro"
@@ -62,12 +63,6 @@ Recordatorio, burofax y, si hace falta, proceso monitorio. Con presupuesto y fac
 - [ ] Imprevistos siempre aprobados por escrito.
 - [ ] Factura final cuadrada al entregar.
 - [ ] Si no pagan: recordatorio, burofax, monitorio.
-
----
-
-### Del presupuesto al cobro, todo en orden y a tiempo
-
-Cobrar bien empieza en el presupuesto y acaba en la factura final. Con KonquerAI llevas presupuestos, anticipos, fases y facturas de cada obra en un sitio, así el dinero entra cuando toca y no se te escapa ni un cobro. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

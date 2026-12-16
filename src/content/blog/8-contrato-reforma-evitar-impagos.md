@@ -4,6 +4,7 @@ slug: "contrato-reforma-evitar-impagos"
 date: "2026-07-23"
 status: published
 silo: "D"
+pilar: "caja"
 type: "escalable"
 plan_row: 8
 target_keyword: "modelo contrato reforma evitar impagos"
@@ -46,12 +47,6 @@ Para empezar a protegerte, no: con un modelo serio (hay plantillas de portales l
 - [ ] Reparte el cobro en fases.
 - [ ] Deja por escrito qué incluye y qué no.
 - [ ] Cobra por transferencia.
-
----
-
-### Que cobrar deje de ser un dolor de cabeza
-
-Tener contrato, presupuesto y facturas en orden, y saber quién te debe qué, no debería costarte horas. Con KonquerAI lo llevas todo en un sitio: presupuestas, facturas y ves de un vistazo lo que tienes por cobrar. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "alta-autonomo-reformas"
 date: "2026-09-14"
 status: published
 silo: "E"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 37
 target_keyword: "darse de alta autónomo reformas paso a paso"
@@ -43,12 +44,6 @@ En cuanto estés de alta, ya puedes emitir facturas. Y aquí entra una novedad i
 - [ ] Pide la tarifa plana si te corresponde (≈80 €/mes el primer año).
 - [ ] Ten listo un programa de facturas que cumpla Verifactu.
 - [ ] Si puedes, hazlo con una gestoría: te quitas líos.
-
----
-
-### Recién dado de alta y facturando en regla desde el día uno
-
-Lo último que quieres nada más empezar es liarte con la primera factura. Con KonquerAI emites desde el primer día cumpliendo Verifactu, con tu QR y sin sustos. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

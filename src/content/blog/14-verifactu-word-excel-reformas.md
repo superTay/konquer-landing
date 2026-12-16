@@ -4,6 +4,7 @@ slug: "verifactu-word-excel-reformas"
 date: "2026-08-03"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 14
 target_keyword: "facturar reformas Word Excel Verifactu 2028"
@@ -49,12 +50,6 @@ Un plan tranquilo:
 - [ ] Pasa tus datos (clientes, conceptos habituales) con calma.
 
 Cuanto antes lo cambies, menos te cuesta. Dejarlo para el final es lo que convierte un cambio sencillo en un agobio.
-
----
-
-### Cambiar el Excel por algo que no te complique
-
-El miedo a cambiar suele ser a "otro programa difícil". KonquerAI va al revés: facturas casi como en tu Excel de siempre, pero ya en regla con Verifactu y con el IVA correcto, y el primer día te lo dejamos montado. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "verifactu-electricistas"
 date: "2026-07-31"
 status: published
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 13
 target_keyword: "Verifactu electricistas autónomos"
@@ -51,12 +52,6 @@ Deja de ser legal. Word y Excel permiten modificar facturas y eso es lo que Veri
 - [ ] Si es Word o Excel, busca un programa que cumpla Verifactu.
 - [ ] Vigila el reparto material/mano de obra para el 10% o el 21%.
 - [ ] Pruébalo durante 2026.
-
----
-
-### Tú a la instalación, el papeleo que se cumpla solo
-
-Después de un día de obra no apetece pelearse con facturas. KonquerAI las hace en regla con Verifactu y con el IVA correcto, sin que tengas que entender la letra pequeña. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "anticipos-facturar-verifactu"
 date: "2026-08-31"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 29
 target_keyword: "facturar anticipo reforma Verifactu IVA"
@@ -40,12 +41,6 @@ En la **factura final** facturas el total de la obra y **restas el anticipo** qu
 - [ ] Aplica el mismo tipo (10% o 21%) que la obra.
 - [ ] Asegúrate de que sale con QR y leyenda "VERI*FACTU".
 - [ ] En la factura final, descuenta el anticipo ya facturado.
-
----
-
-### El anticipo, facturado bien sin que tengas que pensarlo
-
-Acordarte de facturar cada anticipo con su IVA y cuadrarlo al final es justo de lo que no quieres estar pendiente. Con KonquerAI el anticipo sale facturado en regla con Verifactu y se descuenta solo en la factura final. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

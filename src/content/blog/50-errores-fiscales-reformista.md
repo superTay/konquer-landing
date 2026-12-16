@@ -4,6 +4,7 @@ slug: "errores-fiscales-reformista"
 date: "2026-10-06"
 status: published
 silo: "E"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 50
 target_keyword: "errores fiscales autónomo reformas evitar"
@@ -47,12 +48,6 @@ Cuando Hacienda pide una factura de hace dos años y no la encuentras, el proble
 - [ ] Factura los anticipos en el momento de cobrarlos.
 - [ ] Lleva los números al día, no "para el trimestre".
 - [ ] Guarda las facturas y tenlas localizadas.
-
----
-
-### La mayoría de estos errores se evitan con orden, no con un máster en Hacienda
-
-Casi todos los fallos fiscales del reformista vienen de la prisa y el papeleo suelto. Con KonquerAI el IVA va bien puesto, los anticipos se facturan solos y nada se pierde, así que no caes en lo que les cuesta dinero a otros. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

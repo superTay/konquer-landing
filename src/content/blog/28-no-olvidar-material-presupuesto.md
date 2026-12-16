@@ -4,6 +4,7 @@ slug: "no-olvidar-material-presupuesto"
 date: "2026-08-28"
 status: published
 silo: "C"
+pilar: "presupuesto"
 type: "escalable"
 plan_row: 28
 target_keyword: "no olvidar material presupuesto reforma"
@@ -46,12 +47,6 @@ Lo mejor es tener una lista para cada tipo de reforma que sueles hacer (baño, c
 - [ ] Ten una lista por tipo de reforma.
 - [ ] Incluye siempre consumibles y remates.
 - [ ] Cada olvido, súmalo a la plantilla para la próxima.
-
----
-
-### Que la lista de material la lleve la herramienta, no tu cabeza
-
-Repasar el material en cada presupuesto es fácil de saltarse con prisa. Con KonquerAI partes de tus plantillas por tipo de reforma y no se te queda nada fuera: presupuestas completo y sin sorpresas a mitad de obra. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

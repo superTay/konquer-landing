@@ -4,6 +4,7 @@ slug: "precio-por-hora-real"
 date: "2026-09-17"
 status: published
 silo: "D"
+pilar: "caja"
 type: "escalable"
 plan_row: 39
 target_keyword: "precio por hora real reformas cuota furgoneta horas no cobras"
@@ -49,12 +50,6 @@ Por cada hora en la obra hay ratos que no cobras: el presupuesto que no salió, 
 - [ ] Cuenta solo las horas que de verdad facturas.
 - [ ] Decide lo que quieres ganar limpio.
 - [ ] Saca tu precio/hora mínimo y compáralo con lo que cobras.
-
----
-
-### Para saber tu precio por hora, primero tienes que saber tus números
-
-No puedes calcular lo que vale tu hora si no tienes claros tus gastos y lo que ganas en cada obra. Con KonquerAI llevas los números ordenados y ves de verdad lo que entra y lo que sale, así pones precios que te dejan ganar. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "montar-cuadrilla-reformas"
 date: "2026-10-09"
 status: published
 silo: "E"
+pilar: "sistema"
 type: "escalable"
 plan_row: 52
 target_keyword: "montar cuadrilla reformas pasar de empleado a autónomo"
@@ -58,12 +59,6 @@ Cuanto antes montes este orden, menos te pesará cuando tengas cinco obras a la 
 - [ ] Asume que la gestión es parte del trabajo, no un extra.
 - [ ] Lleva presupuestos y facturas ordenados desde el día uno.
 - [ ] Sabe lo que ganas por obra, no solo lo que facturas.
-
----
-
-### El oficio ya lo dominas; que la gestión no te frene
-
-Montar tu cuadrilla es ganar libertad, no ganar papeleo. Con KonquerAI llevas presupuestos, facturas y números de todas tus obras ordenados, así te dedicas a la obra y al equipo, no a pelearte con hojas de Excel por la noche. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

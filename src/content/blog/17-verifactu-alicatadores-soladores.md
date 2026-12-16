@@ -4,6 +4,7 @@ slug: "verifactu-alicatadores-soladores"
 date: "2026-08-10"
 status: published
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 17
 target_keyword: "Verifactu alicatadores soladores"
@@ -51,12 +52,6 @@ Deja de ser legal. Word y Excel permiten cambiar facturas y eso es lo que Verifa
 - [ ] Si es Word o Excel, busca un programa que cumpla Verifactu.
 - [ ] Comprueba que aplica bien el 10% cuando el material es del cliente.
 - [ ] Pruébalo durante 2026.
-
----
-
-### Tú con la llana, el papeleo que se cumpla solo
-
-Después de un día de rodillas colocando, lo último que apetece es liarte con facturas. KonquerAI las hace en regla con Verifactu y con el 10% bien puesto, sin que tengas que entender la norma. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

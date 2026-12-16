@@ -4,6 +4,7 @@ slug: "presupuesto-hablando"
 date: "2026-09-10"
 status: published
 silo: "C"
+pilar: "presupuesto"
 type: "escalable"
 plan_row: 35
 target_keyword: "hacer presupuesto reforma rápido antes de salir obra"
@@ -45,12 +46,6 @@ Nada más salir, mientras lo tienes fresco, remata las partidas que faltan y los
 - [ ] Apunta lo que pide el cliente con sus palabras.
 - [ ] Deja las partidas claras anotadas en el momento.
 - [ ] Remata y envía el presupuesto en caliente, no días después.
-
----
-
-### Sal de cada visita con el presupuesto casi hecho
-
-Lo que cierra obra es responder rápido, y eso solo pasa si no dejas el presupuesto para la noche. Con KonquerAI vas tomando mediciones, fotos y partidas en la propia visita y sales con el presupuesto casi montado, listo para enviar. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "pagos-por-fases-reforma"
 date: "2026-08-27"
 status: published
 silo: "D"
+pilar: "caja"
 type: "escalable"
 plan_row: 27
 target_keyword: "pagos por fases reforma cobros"
@@ -47,12 +48,6 @@ Porque le da tranquilidad al cliente (sabe que vas a rematar bien para cobrar es
 - [ ] Cobra anticipo antes de empezar.
 - [ ] Liga cada pago a una fase terminada.
 - [ ] Deja una retención pequeña para los remates.
-
----
-
-### Que el dinero entre a la vez que avanza la obra
-
-Llevar los pagos por fases de cada obra y saber cuál toca cobrar no debería darte trabajo extra. Con KonquerAI dejas el calendario de cobros desde el presupuesto y ves en todo momento qué te han pagado y qué falta. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

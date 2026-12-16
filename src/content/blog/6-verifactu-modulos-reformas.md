@@ -4,6 +4,7 @@ slug: "verifactu-modulos-reformas"
 date: "2026-07-20"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 6
 target_keyword: "Verifactu módulos reformas"
@@ -39,12 +40,6 @@ Un plan sencillo:
 - [ ] **Habla con tu asesor** sobre tu caso concreto. Los módulos tienen letra pequeña y tu situación puede tener matices que aquí no podemos cubrir.
 
 Esto último va en serio: en temas de Hacienda, una respuesta a medida de tu asesor vale más que cualquier guía general, esta incluida.
-
----
-
-### Que Verifactu no te quite el sueño
-
-Estés en módulos o no, lo importante es que tus facturas salgan en regla sin que tengas que entender el reglamento. De eso se encarga KonquerAI: tú facturas como siempre y el cumplimiento va por detrás. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "guia-facturacion-reformas-2026"
 date: "2026-08-11"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "pilar-resource"
 plan_row: 18
 target_keyword: "facturación autónomos reformas IVA Verifactu IRPF"
@@ -72,12 +73,6 @@ Sin agobios, lo esencial cada trimestre:
 - **Resúmenes anuales** en enero.
 
 No tienes que dominar esto de memoria. Tienes que tenerlo ordenado y, si puedes, que tu asesor y tu programa de facturación te lo den medio hecho.
-
----
-
-### Ten la facturación bajo control sin ser un experto
-
-Toda esta guía se resume en una idea: facturar bien sin tener que estudiar fiscalidad. Eso es lo que hace KonquerAI por ti: aplica el IVA que toca, saca la factura en regla con Verifactu y te deja los números ordenados para ti y para tu asesor. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

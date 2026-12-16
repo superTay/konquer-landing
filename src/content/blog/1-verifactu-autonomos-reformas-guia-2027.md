@@ -5,6 +5,7 @@ date: "2026-07-10"
 status: published
 review: approved 2026-07-10T15:16:55.033Z
 silo: "A"
+pilar: "cuadra"
 type: "pilar-resource"
 plan_row: 1
 target_keyword: "Verifactu autónomos reformas 2028"
@@ -91,12 +92,6 @@ Un plan sencillo, sin agobios:
 - [ ] Elige un programa de facturación que **ya cumpla Verifactu** y pruébalo con calma durante 2026.
 - [ ] Asegúrate de que aplica bien el **IVA del 10%** en las reformas que lo permiten (te lo contamos en [Verifactu y el IVA del 10% en reformas](/verifactu-iva-10-reformas)).
 - [ ] No lo dejes para septiembre de 2028.
-
----
-
-### Que la norma no te quite tiempo de la obra
-
-Verifactu suena a lío, pero para ti debería ser invisible. Tú haces la factura como siempre y lo demás se cumple solo por detrás. Eso es justo lo que hace KonquerAI: facturas igual que hasta ahora y sale todo en regla, con el IVA correcto y sin que tengas que entender la letra pequeña. Te lo deja hecho. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

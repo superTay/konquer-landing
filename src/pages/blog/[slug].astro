@@ -5,6 +5,7 @@ import Base from "../../layouts/Base.astro";
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 import { temasDeGuia, HUB_URL } from "../../lib/guias";
+import { pilarDe, pilarWhatsappUrl } from "../../lib/pilares";
 
 export async function getStaticPaths() {
   // Solo se generan páginas de los posts publicados (status: published)
@@ -46,6 +47,18 @@ if (relatedPosts.length < 3) {
     .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
   relatedPosts.push(...fill.slice(0, 3 - relatedPosts.length));
 }
+
+// CTA del pilar: recurso gratis + WhatsApp con mensaje propio (sin pilar → el del sistema).
+const pilar = pilarDe(post.data.pilar);
+const pilarWaUrl = pilarWhatsappUrl(post.data.pilar);
+
+// Pieza madre (type: pilar): lista los satélites ya publicados de su mismo pilar.
+const satelites =
+  post.data.type === "pilar" && post.data.pilar
+    ? publishedPosts
+        .filter((p) => p.data.pilar === post.data.pilar && p.data.slug !== post.data.slug)
+        .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+    : [];
 
 // JSON-LD del propio post: viene como bloque ```json al final del markdown.
 // El plugin remark lo quita del cuerpo visible; aquí lo extraemos del
@@ -159,6 +172,31 @@ const blogPostingLd = JSON.stringify({
         <div class="post-body">
           <Content />
         </div>
+
+        {satelites.length > 0 && (
+          <nav class="post-satelites" aria-labelledby="post-satelites-title">
+            <h2 id="post-satelites-title" class="post-satelites-title">{pilar.listaTitulo}</h2>
+            <ul class="post-satelites-list">
+              {satelites.map((s) => (
+                <li>
+                  <a href={`/blog/${s.data.slug}/`}>{s.data.title}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+
+        <aside class="post-cta" aria-labelledby="post-cta-title">
+          <p class="post-cta-paso">{pilar.paso}</p>
+          <h2 id="post-cta-title" class="post-cta-title">{pilar.titular}</h2>
+          <p class="post-cta-text">{pilar.texto}</p>
+          <div class="post-cta-actions">
+            <a href={pilar.recursoUrl} class="btn btn-white post-cta-recurso">{pilar.recursoLabel}</a>
+            <a href={pilarWaUrl} target="_blank" rel="noopener noreferrer" class="btn post-cta-wa">
+              Escríbenos por WhatsApp
+            </a>
+          </div>
+        </aside>
       </div>
 
       {relatedPosts.length > 0 && (
@@ -243,7 +281,7 @@ const blogPostingLd = JSON.stringify({
 
   /* ── Cuerpo del artículo (markdown renderizado) ── */
   .post-body {
-    padding-block: 2.5rem 4rem;
+    padding-block: 2.5rem;
     font-size: 1.0625rem;
     line-height: 1.75;
     color: var(--color-ink);
@@ -353,6 +391,99 @@ const blogPostingLd = JSON.stringify({
     background: var(--color-mist);
     padding: 0.125rem 0.375rem;
     border-radius: var(--radius-sm);
+  }
+
+  /* ── Pieza madre: satélites publicados de su pilar ── */
+  .post-satelites {
+    margin-bottom: 2.5rem;
+    padding: 1.5rem 1.625rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    background: var(--color-white);
+  }
+  .post-satelites-title {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+  .post-satelites-list {
+    margin: 0 0 0 1.25rem;
+    display: grid;
+    gap: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .post-satelites-list li::marker {
+    color: var(--color-teal-dark);
+  }
+  .post-satelites-list a {
+    color: var(--color-teal-dark);
+    font-weight: 600;
+  }
+  .post-satelites-list a:hover {
+    color: var(--color-teal);
+  }
+
+  /* ── CTA del pilar (recurso gratis + WhatsApp) ── */
+  .post-cta {
+    margin-bottom: 4rem;
+    padding: 2rem 1.75rem;
+    border-radius: var(--radius-xl);
+    background: var(--color-ink);
+    color: var(--color-white);
+  }
+  @media (min-width: 768px) {
+    .post-cta { padding: 2.5rem 2.75rem; }
+  }
+  .post-cta-paso {
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-teal);
+  }
+  .post-cta-title {
+    margin-top: 0.625rem;
+    max-width: 26ch;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    color: var(--color-white);
+  }
+  @media (min-width: 768px) {
+    .post-cta-title { font-size: 1.75rem; }
+  }
+  .post-cta-text {
+    margin-top: 0.875rem;
+    max-width: 58ch;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.82);
+  }
+  .post-cta-actions {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.875rem;
+  }
+  @media (min-width: 768px) {
+    .post-cta-actions {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+  /* Texto oscuro: el teal sobre blanco de .btn-white no da contraste suficiente. */
+  .post-cta-recurso {
+    color: var(--color-ink);
+  }
+  .post-cta-wa {
+    background: transparent;
+    color: var(--color-white);
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
+  }
+  .post-cta-wa:hover {
+    border-color: var(--color-teal);
+    color: var(--color-teal);
+    transform: translateY(-2px);
   }
 
   /* ── Guías relacionadas ── */

@@ -18,6 +18,7 @@ El frontmatter es la única fuente de verdad (no hay fichero de cola aparte):
 | `status: hold` | Suspendido (por el botón del email o a mano). No se publica hasta devolverlo a `draft`. |
 | `review:` | Auditoría: `approved <fecha>` o `suspended <fecha>` según el botón pulsado. |
 | `plan_row` | Orden de la cola (ascendente). |
+| `pilar` | `sistema`, `presupuesto`, `cuadra` o `caja`. Decide el CTA del final del post (recurso gratis del pilar + WhatsApp, en `src/lib/pilares.ts`). En una pieza madre (`type: pilar`) decide también qué satélites publicados se listan. Sin pilar, sale el CTA general del sistema. |
 
 ```
 draft ──(víspera 18:00, email de revisión)──► pending ──(mañana 9:00)──► published
@@ -33,8 +34,8 @@ mañana siguiente.
 
 ### 1. Víspera — [`prepare-review.yml`](../.github/workflows/prepare-review.yml)
 
-Corre **domingo, lunes, miércoles y jueves a las 16:00 UTC** (18:00 Madrid en
-verano) — la tarde antes de cada día de publicación. En cada ejecución:
+Corre **domingo y miércoles a las 16:00 UTC** (18:00 Madrid en verano, 17:00 en
+invierno) — la tarde antes de cada día de publicación. En cada ejecución:
 
 1. `scripts/prepare-review.mjs` marca el siguiente `draft` como `pending`
    (si ya hay un `pending`, no hace nada: idempotente).
@@ -49,8 +50,9 @@ verano) — la tarde antes de cada día de publicación. En cada ejecución:
 
 ### 2. Publicación — [`publish-blog-posts.yml`](../.github/workflows/publish-blog-posts.yml)
 
-Corre **lunes, martes, jueves y viernes a las 07:00 UTC** (09:00 Madrid en
-verano) → 4 posts/semana, ~13 semanas de cola:
+Corre **lunes y jueves a las 07:00 UTC** (09:00 Madrid en verano, 08:00 en
+invierno) → 2 posts/semana (cadencia del plan de contenido por pilares, desde
+el 16-dic-2026):
 
 1. `scripts/publish-next-posts.mjs` publica el post en `pending` (`status:
    published` + fecha de hoy). Si el revisor lo suspendió (`hold`), ese día
@@ -107,8 +109,10 @@ En local: `node scripts/prepare-review.mjs --dry-run` y
   `mode = draft`, o editar a mano su frontmatter (`status: published` +
   fecha) y hacer push.
 - **Añadir posts nuevos**: dejar el `.md` en `src/content/blog/` con el
-  mismo frontmatter (con `status: draft` y el siguiente `plan_row` libre)
-  y su imagen en `images/` (webp ≤ 1600 px). Entra al final de la cola.
+  mismo frontmatter (con `status: draft`, el siguiente `plan_row` libre y su
+  `pilar`) y su imagen en `images/` (webp ≤ 1600 px). Entra al final de la
+  cola. El CTA lo pone la plantilla según el pilar: no escribas enlaces de
+  venta en el cuerpo.
 
 ## Detalles que la automatización debe respetar
 

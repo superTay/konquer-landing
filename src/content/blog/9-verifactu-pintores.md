@@ -5,6 +5,7 @@ date: "2026-07-24"
 status: published
 review: approved 2026-07-23T18:30:54.546Z
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 9
 target_keyword: "Verifactu pintores autónomos"
@@ -52,12 +53,6 @@ Deja de ser legal. Word y Excel permiten cambiar facturas y eso es lo que Verifa
 - [ ] Pruébalo durante 2026.
 
 > Si acabas de empezar y dudas con el alta o el epígrafe que te toca, lo vemos en la guía del IAE por oficio (enlace abajo).
-
----
-
-### Tú con el rodillo, el papeleo que se cumpla solo
-
-Después de un día pintando, lo último que apetece es liarte con facturas. KonquerAI las hace en regla con Verifactu y con el 10% bien puesto, sin que tengas que entender nada de la norma. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 
