@@ -1,9 +1,11 @@
 // Pilares del plan de contenido (16-dic-2026): el sistema KonquerAI en 3 pasos.
 // Cada post del blog lleva `pilar` en el frontmatter y termina con el CTA de su pilar:
 // el recurso gratis del pilar + WhatsApp con un mensaje propio.
+// Las URL de los recursos salen de ./recursos.ts (fuente única de los recursos).
 // Copy: sin precios, sin nombres de asistentes y sin hablar de IA, app, software ni plataforma
 // (fuente: iamasters-os/konquerai/01-estrategia/oferta/oferta-konquerai.md).
 import { whatsappUrl } from "./contact";
+import { recursoPorPilar } from "./recursos";
 
 export type Pilar = "sistema" | "presupuesto" | "cuadra" | "caja";
 
@@ -36,7 +38,7 @@ export const PILARES: Record<Pilar, PilarInfo> = {
     titular: "Que el presupuesto salga el mismo día, no a las tantas de la noche",
     texto:
       "Llévate gratis la plantilla de presupuesto por partidas: ordena cada trabajo para que el cliente entienda el precio y a ti no se te quede nada fuera.",
-    recursoUrl: "/recursos/plantilla-presupuesto-por-partidas/",
+    recursoUrl: recursoPorPilar("presupuesto").href,
     recursoLabel: "Descargar la plantilla gratis",
     whatsappMessage:
       "Hola Christian, vengo del blog. Quiero sacar mis presupuestos en el día. ¿Me cuentas cómo?",
@@ -47,7 +49,7 @@ export const PILARES: Record<Pilar, PilarInfo> = {
     titular: "Facturas y albaranes en su sitio, sin pelearte con la carpeta cada trimestre",
     texto:
       "Llévate gratis el checklist de papeles para el gestor: lo que tienes que tener a mano cada trimestre para mandárselo todo de una vez.",
-    recursoUrl: "/recursos/checklist-papeles-gestor/",
+    recursoUrl: recursoPorPilar("cuadra").href,
     recursoLabel: "Descargar el checklist gratis",
     whatsappMessage:
       "Hola Christian, vengo del blog. Quiero tener mis facturas y albaranes en orden sin ir detrás del gestor. ¿Me cuentas cómo?",
@@ -58,7 +60,7 @@ export const PILARES: Record<Pilar, PilarInfo> = {
     titular: "Que no te pille por sorpresa quedarte justo de caja",
     texto:
       "Llévate gratis la hoja de previsión de caja: apunta lo que te deben y lo que tienes que pagar, y verás con semanas de margen cuándo va a ir justa.",
-    recursoUrl: "/recursos/prevision-de-caja/",
+    recursoUrl: recursoPorPilar("caja").href,
     recursoLabel: "Descargar la hoja de caja gratis",
     whatsappMessage:
       "Hola Christian, vengo del blog. Quiero saber con semanas de margen cuándo voy a ir justo de caja. ¿Me cuentas cómo?",
