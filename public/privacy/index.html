@@ -243,7 +243,7 @@
 
   <h1 class="title">Política de privacidad</h1>
   <p class="subtitle">KonquerAI: web y aplicación móvil</p>
-  <p class="updated">Última actualización: 5 de diciembre de 2026</p>
+  <p class="updated">Última actualización: 16 de diciembre de 2026</p>
 
   <article>
 
@@ -251,6 +251,11 @@
     <p><strong>Responsable:</strong> Christian Marzal Della-Rovere.<br>
        <strong>Contacto:</strong> <a href="mailto:info@konquerai.com">info@konquerai.com</a>.</p>
     <p>Si tienes dudas o quieres ejercer tus derechos, escríbenos a esa dirección.</p>
+    <h3>1.1. Dos papeles distintos</h3>
+    <ul>
+      <li><strong>Tus datos como usuario</strong> (tu cuenta, tu NIF, tu facturación con nosotros): aquí KonquerAI es el <strong>responsable</strong> y esta política explica cómo los tratamos.</li>
+      <li><strong>Los datos de tus clientes y proveedores</strong> que guardas en KonquerAI: el responsable eres <strong>tú</strong>, y KonquerAI es tu <strong>encargado del tratamiento</strong> (artículo 28 del RGPD). Solo los tratamos para darte el servicio y según el contrato de encargado que firmamos contigo, que puedes pedir en <a href="mailto:info@konquerai.com">info@konquerai.com</a>.</li>
+    </ul>
 
 
     <h2><span class="num">§ 02</span>Qué datos recogemos y por qué</h2>
@@ -273,6 +278,8 @@
       <li>Fotografías de obras o trabajos que tú decides adjuntar.</li>
       <li>PDFs y documentos generados.</li>
       <li>Datos del negocio (oficio, tarifas, condiciones).</li>
+      <li>Movimientos bancarios, si subes el extracto de tu banco (ver 2.5).</li>
+      <li>Grabaciones de voz, fotos y mensajes que envías a los asistentes.</li>
     </ul>
     <p class="legal-base"><strong>Base legal:</strong> ejecución del contrato. Estos datos son tuyos y solo se usan dentro de tu cuenta.</p>
 
@@ -289,7 +296,8 @@
       <li><strong>Con la contraseña de tu correo</strong> (correo de tu empresa o de tu hosting). Se cifra en tu propio dispositivo antes de enviarse y se guarda cifrada. Solo la descifra, de forma automática, el servidor que entra en tu buzón.</li>
       <li><strong>Con «Entrar con Microsoft»</strong> (Outlook.com, Hotmail, Live y Microsoft 365). No nos das tu contraseña: la escribes solo en la página de Microsoft y allí das un <strong>permiso de solo lectura</strong> (leer tu correo y tus datos básicos de cuenta). Microsoft nos entrega una llave de ese permiso, que guardamos cifrada y que solo abre el servidor que lee tu buzón. Puedes retirar el permiso cuando quieras, también desde tu cuenta de Microsoft (<em>account.live.com/consent/Manage</em>, o <em>myapps.microsoft.com</em> si es un correo de empresa). Si lo retiras, el servidor deja de poder entrar, te lo decimos en la app y las facturas que ya están en tu cuenta se quedan. Hasta una hora después de retirarlo puede seguir funcionando el último acceso que Microsoft dio.</li>
     </ul>
-    <p>En ambos casos:</p>
+    <p>También puedes no conectar nada: con un filtro en tu correo (Gmail incluido) nos <strong>reenvías solo los correos de facturas</strong>, y no entramos en tu buzón.</p>
+    <p>Si conectas tu buzón, en ambos casos:</p>
     <ul>
       <li><strong>Qué miramos:</strong> el remitente, el asunto, la fecha y el tipo de contenido de tus correos recibidos, incluida la papelera, para encontrar facturas y albaranes. No miramos los enviados, los borradores ni el correo no deseado.</li>
       <li><strong>Qué guardamos:</strong> solo los correos que parecen una factura o un albarán, con sus adjuntos. Puede colarse alguno que no lo sea. Del resto no guardamos nada.</li>
@@ -309,11 +317,15 @@
     </ul>
     <p>El uso y la transferencia de KonquerAI a cualquier otra aplicación de la información recibida de las API de Google respetará la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de datos de usuario de los servicios de API de Google</a>, incluidos sus requisitos de Uso Limitado (<em>Limited Use</em>).</p>
 
-    <h3>2.5. Lo que NO recogemos</h3>
+    <h3>2.5. Tu banco</h3>
+    <p>Para conciliar cobros y pagos puedes subir el extracto que te descargas de la web de tu banco (Norma 43 o CSV de Revolut). <strong>No nos conectamos a tu banco</strong> ni te pedimos sus claves: el fichero lo lee tu navegador y solo nos llegan los movimientos (fecha, importe, concepto y contraparte) y el saldo. Los movimientos <strong>no pasan por ninguna inteligencia artificial</strong>.</p>
+    <p class="legal-base"><strong>Base legal:</strong> ejecución del contrato, solo si decides usar esta función.</p>
+
+    <h3>2.6. Lo que NO recogemos</h3>
     <ul>
       <li>No utilizamos cookies de seguimiento publicitario.</li>
       <li>No recopilamos tu ubicación GPS.</li>
-      <li>No accedemos a tu agenda, a tus contactos ni a tus mensajes. A tu correo, solo si tú lo conectas (apartado 2.4).</li>
+      <li>No accedemos a tu agenda, a tus contactos ni a tus mensajes. A tu correo, solo si tú lo conectas (apartado 2.4). A tu banca online, nunca.</li>
       <li>No compartimos tus datos con redes publicitarias.</li>
       <li>No usamos identificadores de seguimiento entre apps (IDFA / Apple Tracking Transparency no aplica).</li>
     </ul>
@@ -329,19 +341,27 @@
 
 
     <h2><span class="num">§ 04</span>Con quién compartimos tus datos</h2>
-    <p>Tus datos se almacenan y procesan en los siguientes proveedores (“encargados del tratamiento”) con los que tenemos firmado un contrato conforme al artículo 28 del RGPD:</p>
+    <p>Para prestar el servicio usamos los siguientes proveedores (<strong>encargados o subencargados del tratamiento</strong>). Con todos tenemos un contrato que les obliga a proteger los datos y a usarlos solo para darnos el servicio:</p>
     <ul>
-      <li><strong>Supabase Inc.</strong> — base de datos, autenticación y almacenamiento de archivos. Servidores ubicados en la Unión Europea (Irlanda, AWS eu-west-1).</li>
-      <li><strong>n8n (servidor propio)</strong> — orquestación de procesos de negocio. Servidores propios alojados en la Unión Europea.</li>
+      <li><strong>Supabase Inc.</strong>: base de datos, acceso a tu cuenta, documentos y caja fuerte de secretos. Irlanda (UE), sobre Amazon Web Services.</li>
+      <li><strong>Contabo GmbH</strong>: nuestro servidor de automatizaciones, el que lee el correo y prepara los PDF. Alemania (UE).</li>
+      <li><strong>Backblaze Inc.</strong>: copias de seguridad, cifradas antes de salir de nuestro servidor. Ámsterdam, Países Bajos (UE).</li>
+      <li><strong>Cloudflare Inc.</strong>: recepción de los correos que nos reenvías y DNS. Red global.</li>
+      <li><strong>Resend Inc.</strong>: envío por correo de los presupuestos, facturas y documentos que tú mandas a tus clientes o a tu gestor. EE. UU.</li>
+      <li><strong>Proveedores de inteligencia artificial</strong>: ver el apartado 5.</li>
+      <li><strong>Microsoft</strong>: solo si conectas un buzón de Outlook o Microsoft 365.</li>
+      <li><strong>Stripe</strong>: cobro de la suscripción. Trata tus datos de pago como responsable propio; nosotros no vemos tu tarjeta.</li>
     </ul>
-    <p>No vendemos ni cedemos tus datos a terceros con fines comerciales. Solo podemos divulgarlos si lo exige una autoridad judicial o administrativa con competencia para requerirlos.</p>
+    <p>No vendemos ni cedemos tus datos a terceros con fines comerciales, ni los usamos para publicidad. Solo podemos divulgarlos si lo exige una autoridad judicial o administrativa con competencia para requerirlos.</p>
 
 
     <h2><span class="num">§ 05</span>Servicios de IA de terceros</h2>
-    <p>Para ofrecer las funcionalidades de chat asistente, transcripción de notas de voz y extracción automática de datos en facturas escaneadas, KonquerAI utiliza dos proveedores de inteligencia artificial:</p>
+    <p>Para los asistentes, el dictado por voz y la lectura automática de facturas, KonquerAI utiliza estos proveedores de inteligencia artificial, todos con sede en EE. UU.:</p>
     <ul>
-      <li><strong>OpenAI, L.L.C.</strong> (San Francisco, EE.UU.) — modelos <em>Whisper</em> y <em>GPT</em> — para el asistente de <strong>presupuestos</strong> (texto, audio y foto).</li>
-      <li><strong>Google LLC</strong> (vía API Google Gemini) — para el asistente de <strong>facturas</strong> y el escáner OCR de facturas recibidas (texto, audio y foto).</li>
+      <li><strong>Google LLC</strong> (API de Gemini, de pago): lectura de las facturas y albaranes que recibes o fotografías.</li>
+      <li><strong>Anthropic PBC</strong> (modelos Claude), a través de <strong>OpenRouter, Inc.</strong>: asistentes de presupuestos y de facturas, e importación de tus tarifas.</li>
+      <li><strong>OpenAI</strong>, a través de OpenRouter: lectura de respaldo de documentos, solo cuando falla la principal.</li>
+      <li><strong>Groq, Inc.</strong>: pasar a texto los mensajes de voz.</li>
     </ul>
 
     <h3>5.1. Qué datos se comparten con estos proveedores</h3>
@@ -352,33 +372,36 @@
       <li><strong>Texto</strong>: los mensajes que escribes en el chat asistente se envían al modelo de lenguaje para que el asistente entienda tu petición y responda.</li>
     </ul>
 
-    <p><strong>Facturas que llegan por correo.</strong> Si recibes facturas en KonquerAI por correo (reenviándolas o conectando tu buzón), cada documento se lee de forma automática con Google Gemini. Si ese servicio falla, se usa un modelo de OpenAI a través de <strong>OpenRouter, Inc.</strong> (EE.UU.). Se envía solo el documento que se está leyendo.</p>
+    <p><strong>Facturas que llegan por correo.</strong> Si recibes facturas en KonquerAI por correo (reenviándolas o conectando tu buzón), cada documento se lee de forma automática con Google Gemini y, si falla, con OpenAI a través de OpenRouter. Se envía solo el documento que se está leyendo.</p>
+    <p><strong>Importar tus tarifas.</strong> Cuando importas tarifas desde presupuestos antiguos, el programa tapa antes los nombres, NIF, teléfonos, correos, cuentas y direcciones de tus clientes: al modelo solo le llegan las partidas y los precios.</p>
 
     <h3>5.2. Qué NO compartimos</h3>
-    <p>No enviamos a OpenAI ni a Google Gemini tu lista de clientes, tu lista de proveedores, tus presupuestos almacenados, tus facturas almacenadas, tus datos fiscales (NIF, base imponible, IVA) ni ningún otro dato del estado de tu negocio que no sea estrictamente la entrada que estás procesando en ese momento. No enviamos datos identificativos personales (DNI, dirección, teléfono) salvo que tú mismo los incluyas en el contenido enviado.</p>
+    <p>No enviamos a los proveedores de IA tu lista de clientes, tu lista de proveedores, tus presupuestos almacenados, tus facturas almacenadas, tus datos fiscales (NIF, base imponible, IVA) ni ningún otro dato del estado de tu negocio que no sea estrictamente la entrada que estás procesando en ese momento. No enviamos datos identificativos personales (DNI, dirección, teléfono) salvo que tú mismo los incluyas en el contenido enviado.</p>
 
-    <h3>5.3. Retención por parte de los proveedores</h3>
-    <p>Operamos contra las APIs comerciales de OpenAI y Google Gemini bajo los términos comerciales estándar de cada uno:</p>
+    <h3>5.3. No entrenan y no guardan</h3>
     <ul>
-      <li><strong>OpenAI</strong>: las entradas enviadas vía API no se utilizan para entrenar modelos de OpenAI. OpenAI puede retener las entradas hasta 30 días con fines de prevención de abusos y luego las elimina. Detalle en <a href="https://openai.com/policies/api-data-usage-policies" target="_blank" rel="noopener">openai.com/policies/api-data-usage-policies</a>.</li>
-      <li><strong>Google Gemini</strong>: los datos enviados a la API de Gemini no se utilizan para entrenar modelos de Google. Detalle en <a href="https://cloud.google.com/gemini/docs/discover/data-governance" target="_blank" rel="noopener">cloud.google.com/gemini/docs/discover/data-governance</a>.</li>
+      <li><strong>Ningún proveedor entrena con tus datos.</strong> Usamos sus servicios de pago para empresas, que no usan lo que reciben para entrenar sus modelos, y tenemos bloqueados en nuestra cuenta de OpenRouter a los proveedores que sí lo hacen.</li>
+      <li><strong>Retención cero en los asistentes:</strong> los modelos de Anthropic responden y no se quedan con una copia de lo que les mandamos.</li>
+      <li><strong>Lectura de respaldo (OpenAI):</strong> puede conservar el documento hasta 30 días, solo para vigilar abusos, y después lo elimina.</li>
     </ul>
 
     <h3>5.4. Transferencia internacional</h3>
-    <p>Tanto OpenAI como Google son sociedades estadounidenses. La transferencia de datos a EE.UU. está amparada por la adhesión de ambas al <strong>EU-U.S. Data Privacy Framework</strong> y, subsidiariamente, por las cláusulas contractuales tipo (SCC) aprobadas por la Comisión Europea (Decisión 2021/914). Sus políticas de privacidad respectivas están en <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">openai.com/policies/privacy-policy</a> y <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+    <p>Estos proveedores están en EE. UU. Las transferencias se hacen con las garantías del capítulo V del RGPD: la decisión de adecuación del <strong>Marco de Privacidad de Datos UE-EE. UU.</strong> o, en su defecto, las cláusulas contractuales tipo de la Comisión Europea (Decisión 2021/914). Lo mismo se aplica a Cloudflare y Resend.</p>
 
     <h3>5.5. Tu consentimiento</h3>
     <p>La primera vez que usas una función que envía datos a uno de estos proveedores, la app te muestra un aviso explícito describiendo qué datos se van a enviar y a quién. Solo procedemos si aceptas. Puedes <strong>revocar el consentimiento</strong> en cualquier momento desde <strong>Ajustes → Servicios de IA</strong>. Tras la revocación, las funciones de chat asistente, escáner OCR y dictado por voz dejan de estar disponibles hasta que vuelvas a aceptar.</p>
 
     <h3>5.6. Alternativas sin IA</h3>
-    <p>Toda la funcionalidad principal de KonquerAI (crear presupuestos manualmente, emitir facturas, consultar tu cartera de clientes y proveedores, gestionar cobros) está disponible <strong>sin</strong> usar las funciones de IA. Si decides no aceptar el envío de datos a OpenAI o Google Gemini, puedes seguir usando la app con normalidad introduciendo los datos a mano.</p>
+    <p>Toda la funcionalidad principal de KonquerAI (crear presupuestos manualmente, emitir facturas, consultar tu cartera de clientes y proveedores, gestionar cobros) está disponible <strong>sin</strong> usar las funciones de IA. Si decides no aceptar el envío de datos a estos proveedores, puedes seguir usando la app con normalidad introduciendo los datos a mano.</p>
 
 
     <h2 id="eliminacion-de-datos"><span class="num">§ 06</span>Cuánto tiempo conservamos tus datos</h2>
     <ul>
       <li><strong>Mientras tu cuenta esté activa</strong>: conservamos todos tus datos para que puedas usar el servicio.</li>
       <li><strong>Los correos que te llegan, 90 días</strong>: el contenido de los correos recibidos en KonquerAI (texto, formato y adjuntos del correo) se borra automáticamente a los 90 días. Se queda quién lo envió, el asunto, la fecha y el estado, que hacen falta para no repetir facturas y para atender incidencias. Tus facturas y sus PDF no se tocan: siguen en tu cuenta mientras la tengas. La copia de trabajo del servidor que lee tu buzón, si lo conectas, se conserva 90 días como máximo y se borra a los pocos minutos si te desconectas.</li>
-      <li><strong>Cuando cierras tu cuenta</strong>: el borrado es <strong>inmediato y completo</strong>. Eliminamos en segundos tu perfil, presupuestos, facturas, clientes, proveedores, configuración del negocio y sesiones activas. La acción no se puede deshacer. El RGPD nos otorga hasta 30 días como plazo máximo legal de borrado, pero no necesitamos ese margen.</li>
+      <li><strong>Registros técnicos</strong>: los de procesos automáticos, unos 14 días; los de errores, entre 30 días y un año según su gravedad.</li>
+      <li><strong>Cuando cierras tu cuenta</strong> (<strong>Ajustes → Cerrar cuenta y borrar mis datos</strong>, en la app o en la web): borramos al momento tu perfil, presupuestos, facturas, clientes, proveedores, movimientos, correos, conversaciones con los asistentes y configuración, y tus documentos y logos en un máximo de 15 minutos. La acción no se puede deshacer.</li>
+      <li><strong>Copias de seguridad</strong>: son diarias, van cifradas y se renuevan solas. Tras cerrar la cuenta, tus datos desaparecen de ellas en unos 30 días.</li>
       <li><strong>Datos de facturación tras cierre de cuenta</strong>: cuando borras tu cuenta, eliminamos también todas las facturas y presupuestos que hayas creado en KonquerAI. Recuerda que, como autónomo, eres tú quien tiene la obligación legal de conservar tus registros fiscales durante 4 años (Ley 58/2003, art. 70). Antes de cerrar tu cuenta, asegúrate de descargar y guardar localmente los documentos que necesites conservar.</li>
       <li><strong>Nuestros propios registros</strong>: conservaremos durante el plazo legal exigible los datos mínimos necesarios para acreditar nuestra relación contractual contigo (fecha de alta, fecha de baja, facturas que KonquerAI te haya emitido por el servicio). Esto deriva de <strong>nuestras</strong> obligaciones fiscales como prestadores del servicio, no del contenido que tú almacenaste en la app.</li>
     </ul>
@@ -391,7 +414,7 @@
       <li><strong>Rectificación</strong>: corregir datos inexactos.</li>
       <li><strong>Supresión</strong> (“derecho al olvido”): pedir que borremos tus datos. Desde la app puedes hacerlo directamente: <strong>Ajustes → Cerrar cuenta y borrar mis datos</strong>.</li>
       <li><strong>Limitación</strong>: pedir que dejemos de procesar tus datos en determinadas circunstancias.</li>
-      <li><strong>Portabilidad</strong>: recibir tus datos en un formato estructurado y legible (JSON / ZIP) para llevártelos a otro proveedor.</li>
+      <li><strong>Portabilidad</strong>: llevarte tus datos. Desde la app descargas tus facturas en ZIP con sus PDF, el informe para tu gestor en Excel, y tus clientes, proveedores y presupuestos en hoja de cálculo. Si lo quieres todo de una vez, te lo preparamos.</li>
       <li><strong>Oposición</strong>: oponerte a que tratemos tus datos por interés legítimo.</li>
       <li><strong>No ser objeto de decisiones automatizadas</strong>: no aplicamos perfilado ni decisiones automatizadas que produzcan efectos jurídicos sobre ti.</li>
     </ul>
@@ -407,9 +430,15 @@
       <li>Si conectas Outlook, Hotmail o Microsoft 365 con «Entrar con Microsoft», no guardamos ninguna contraseña tuya: el permiso de solo lectura que te da Microsoft se guarda cifrado de la misma manera.</li>
       <li>Los tokens de sesión en el dispositivo se guardan en el almacenamiento seguro del sistema operativo (Keychain en iOS, EncryptedSharedPreferences en Android).</li>
       <li>Aplicamos reglas de seguridad a nivel de fila (Row Level Security) para que cada usuario solo pueda acceder a sus propios datos.</li>
+      <li>El acceso a tu correo es de solo lectura: no puede borrar, mover ni enviar correos.</li>
+      <li>Copias de seguridad diarias, cifradas antes de salir del servidor y guardadas en otro país de la UE.</li>
+      <li>Una sola persona tiene acceso de administración; los servidores solo admiten acceso con llave criptográfica.</li>
     </ul>
 
-    <h3>8.1. Cómo se sirven los documentos PDF</h3>
+    <h3>8.1. Si algo fallara</h3>
+    <p>Si hubiera una brecha de seguridad que afectara a tus datos, te avisaremos sin esperar a que preguntes y, en lo que actuemos como tu encargado, en un máximo de 48 horas desde que lo sepamos. Comunicaremos la brecha a la Agencia Española de Protección de Datos cuando la ley lo exija.</p>
+
+    <h3>8.2. Cómo se sirven los documentos PDF</h3>
     <p>Los PDF de tus facturas y presupuestos se guardan en el almacenamiento privado de Supabase, en la Unión Europea. <strong>Son privados por defecto</strong>: solo se abren con tu sesión o con un enlace que tú compartes.</p>
 
 
@@ -418,7 +447,7 @@
 
 
     <h2><span class="num">§ 10</span>Cambios en esta política</h2>
-    <p>Podemos actualizar esta política para reflejar mejoras del servicio o cambios legislativos. Te notificaremos en la propia app cualquier cambio sustancial. La fecha de la última actualización aparece al principio de este documento.</p>
+    <p>Podemos actualizar esta política para reflejar mejoras del servicio o cambios legislativos. Te notificaremos en la propia app cualquier cambio sustancial, y avisaremos con al menos 30 días antes de añadir un nuevo proveedor que trate los datos de tus clientes. La fecha de la última actualización aparece al principio de este documento.</p>
 
 
     <h2><span class="num">§ 11</span>Contacto</h2>
