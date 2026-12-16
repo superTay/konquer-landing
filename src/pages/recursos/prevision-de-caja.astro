@@ -1,0 +1,411 @@
+---
+/**
+ * Recurso gratis del paso 3 «Caja sin sustos»: hoja de previsión de caja a 8 semanas.
+ * Rellenable en el móvil (hace las cuentas y marca las semanas justas), imprimible en A4 apaisado
+ * y descargable para Excel (CSV con fórmulas sencillas). URL fija: la enlaza el blog.
+ */
+import RecursoPagina from "../../components/recursos/RecursoPagina.astro";
+import { recursoPorSlug } from "../../lib/recursos";
+
+const recurso = recursoPorSlug("prevision-de-caja");
+const SEMANAS = 8;
+const semanas = Array.from({ length: SEMANAS }, (_, i) => i + 1);
+
+const entradas = [
+  { id: "e1", label: "Cobro de obra:", ph: "cliente u obra" },
+  { id: "e2", label: "Cobro de obra:", ph: "cliente u obra" },
+  { id: "e3", label: "Cobro de obra:", ph: "cliente u obra" },
+  { id: "e4", label: "Cobro de obra:", ph: "cliente u obra" },
+  { id: "e5", label: "Otros cobros", ph: "" },
+];
+const salidas = [
+  { id: "s1", label: "Material y proveedores" },
+  { id: "s2", label: "Subcontratas" },
+  { id: "s3", label: "Nóminas y seguros sociales" },
+  { id: "s4", label: "Cuota de autónomo" },
+  { id: "s5", label: "Furgoneta (gasoil, seguro, letra)" },
+  { id: "s6", label: "Alquiler y gastos fijos" },
+  { id: "s7", label: "Préstamos" },
+  { id: "s8", label: "Impuestos del trimestre (IVA, IRPF)" },
+  { id: "s9", label: "Otros pagos" },
+];
+---
+
+<RecursoPagina
+  recurso={recurso}
+  description="Hoja gratis de previsión de caja a 8 semanas para autónomos de reformas: cobros, pagos e impuestos. Te marca la semana en que irás justo. Rellénala, imprímela o bájala a Excel."
+  sub="Apunta lo que vas a cobrar y lo que vas a pagar las próximas 8 semanas. La hoja hace las cuentas y te marca en naranja la semana en que vas a ir justo de caja, con tiempo para reaccionar."
+  uso={[
+    "Pon la fecha del lunes de esta semana y el dinero que tienes hoy en el banco.",
+    "Apunta cada cobro y cada pago en la semana en que de verdad va a entrar o salir.",
+    "Pon tu mínimo y mira la última fila: las semanas en naranja son las que van justas.",
+  ]}
+  orientacion="landscape"
+  ctaTitulo="¿Y si vieras cómo va a ir tu caja sin rellenar nada?"
+  ctaTexto="Esta hoja te enseña a mirar la caja con semanas de margen. Si quieres dejar de apuntarlo a mano, te enseño cómo, con el extracto de tu banco, ves quién te debe, qué pagos vienen y cuándo va a ir justa la caja."
+  pieHoja="Hoja gratis de KonquerAI · konquerai.com/recursos · Los impuestos son una estimación: la cifra exacta te la da tu gestor. ¿Quieres ver tu caja sin sustos? WhatsApp 624 536 640."
+  revisado="2026-12-16"
+>
+  <Fragment slot="acciones">
+    <button type="button" class="btn btn-secondary" data-csv>
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      Descargar para Excel
+    </button>
+  </Fragment>
+
+  <form class="pc" onsubmit="return false" autocomplete="off">
+    <header class="h-cab">
+      <div>
+        <p class="h-titulo">Previsión de caja · 8 semanas</p>
+        <p class="h-titulo-sub">Lo que va a entrar y salir de tu cuenta, semana a semana.</p>
+      </div>
+      <div class="h-campos pc-cab-campos">
+        <label class="h-campo"><span>Lunes de la semana 1</span><input class="h-in pc-inicio-in" type="date" name="inicio" data-inicio /><span class="pc-inicio-print h-in" data-inicio-print aria-hidden="true"></span></label>
+        <label class="h-campo"><span>Tu mínimo en el banco (€)</span><input class="h-in is-num" name="minimo" inputmode="decimal" placeholder="3.000" data-minimo /></label>
+      </div>
+    </header>
+
+    <p class="pc-aviso" data-aviso hidden></p>
+
+    <div class="h-tabla-wrap pc-wrap">
+      <table class="h-tabla pc-tabla">
+        <thead>
+          <tr>
+            <th class="pc-concepto">Concepto</th>
+            {semanas.map((s) => (
+              <th class="h-num"><span class="pc-sem">Semana {s}</span><span class="pc-fecha" data-fecha={s}></span></th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="pc-inicio">
+            <th scope="row" class="pc-concepto">Dinero en el banco al empezar</th>
+            <td><input class="h-in is-num" name="saldo" inputmode="decimal" data-saldo aria-label="Dinero en el banco al empezar la semana 1" /></td>
+            {semanas.slice(1).map((s) => <td class="h-calc" data-ini={s}></td>)}
+          </tr>
+          <tr class="pc-grupo"><th scope="rowgroup" colspan={SEMANAS + 1}>Lo que entra</th></tr>
+          {entradas.map((r) => (
+            <tr class="pc-fila" data-tipo="entra">
+              <th scope="row" class="pc-concepto">
+                {r.ph ? (
+                  <span class="pc-lab"><span>{r.label}</span><input class="h-in" name={`${r.id}_n`} placeholder={r.ph} aria-label={`${r.label} nombre`} /></span>
+                ) : r.label}
+              </th>
+              {semanas.map((s) => <td><input class="h-in is-num" name={`${r.id}_${s}`} inputmode="decimal" aria-label={`${r.label} semana ${s}`} /></td>)}
+            </tr>
+          ))}
+          <tr class="pc-total">
+            <th scope="row" class="pc-concepto">Total que entra</th>
+            {semanas.map((s) => <td class="h-calc" data-entra={s}></td>)}
+          </tr>
+          <tr class="pc-grupo"><th scope="rowgroup" colspan={SEMANAS + 1}>Lo que sale</th></tr>
+          {salidas.map((r) => (
+            <tr class="pc-fila" data-tipo="sale">
+              <th scope="row" class="pc-concepto">{r.label}</th>
+              {semanas.map((s) => <td><input class="h-in is-num" name={`${r.id}_${s}`} inputmode="decimal" aria-label={`${r.label} semana ${s}`} /></td>)}
+            </tr>
+          ))}
+          <tr class="pc-total">
+            <th scope="row" class="pc-concepto">Total que sale</th>
+            {semanas.map((s) => <td class="h-calc" data-sale={s}></td>)}
+          </tr>
+          <tr class="pc-dif">
+            <th scope="row" class="pc-concepto">Diferencia de la semana</th>
+            {semanas.map((s) => <td class="h-calc" data-dif={s}></td>)}
+          </tr>
+          <tr class="pc-fin">
+            <th scope="row" class="pc-concepto">Dinero al final de la semana</th>
+            {semanas.map((s) => <td class="h-calc" data-fin={s}></td>)}
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="h-nota pc-leyenda">
+      <span class="pc-muestra is-justa" aria-hidden="true"></span> Por debajo de tu mínimo
+      <span class="pc-muestra is-roja" aria-hidden="true"></span> En números rojos
+    </p>
+  </form>
+
+  <Fragment slot="guia">
+    <h2>Cómo hacer tu previsión de caja en 20 minutos</h2>
+    <p>
+      Facturar no es cobrar. Puedes tener tres obras en marcha, mucho facturado y la cuenta en cero
+      el día que toca pagar al almacén. La previsión de caja sirve para verlo venir: no te dice cuánto
+      ganas, te dice cuánto dinero vas a tener en el banco cada semana.
+    </p>
+    <ol>
+      <li><strong>Empieza por lo que hay hoy en el banco.</strong> Lo que tienes de verdad, no lo que te deben.</li>
+      <li><strong>Apunta los cobros en la semana en que de verdad entran.</strong> Si ese cliente siempre paga a 30 días, ponlo a 30 días aunque la factura diga otra cosa. Mejor quedarte corto que pasarte.</li>
+      <li><strong>Apunta los pagos que ya sabes.</strong> Facturas de proveedores que vencen, nóminas, la cuota de autónomo, la letra de la furgoneta, el alquiler.</li>
+      <li><strong>No te olvides de los impuestos.</strong> El IVA que cobras en tus facturas no es tuyo: lo guardas para Hacienda hasta que tu gestor presenta el trimestre. El IVA (modelo 303) y el adelanto del IRPF (modelo 130) se pagan del 1 al 20 de abril, julio y octubre, y del 1 al 30 de enero. Pregúntale a tu gestor cuánto te va a salir más o menos y ponlo en su semana.</li>
+      <li><strong>Pon tu mínimo y mira la última fila.</strong> El mínimo es el dinero por debajo del cual no duermes tranquilo. Las semanas que bajan de ahí se marcan en naranja.</li>
+    </ol>
+
+    <h3>Si una semana va justa</h3>
+    <p>Lo bueno de verlo con semanas de margen es que todavía puedes mover cosas:</p>
+    <ul>
+      <li>Llama antes al cliente que te debe, no el día que ya te hace falta. Tienes ideas en <a href="/blog/cobrar-reformas-a-tiempo/">cómo cobrar tus reformas a tiempo</a>.</li>
+      <li>Pide un anticipo en la próxima obra antes de comprar el material. Te lo contamos en <a href="/blog/pedir-anticipo-reforma/">cómo pedir un anticipo sin perder al cliente</a>.</li>
+      <li>Habla con el proveedor para mover un pago antes de que venza, no después.</li>
+      <li>No compres de golpe el material de obras que todavía no han empezado.</li>
+    </ul>
+
+    <h3>Cada lunes, diez minutos</h3>
+    <p>
+      La previsión vale si está al día. Cada lunes, cambia la fecha de la semana 1, pon lo que hay en
+      el banco y mueve los cobros que no han llegado a la semana en que crees que llegarán. Si
+      además quieres saber qué obras te dejan dinero y cuáles no, mira
+      <a href="/blog/lo-que-ganas-cada-obra/">cómo saber lo que ganas en cada obra</a>.
+    </p>
+
+    <p class="rc-nota">
+      Esta hoja no sustituye a tu gestor. La parte de impuestos es una estimación para que no te
+      pille por sorpresa: la cifra exacta te la da él.
+    </p>
+  </Fragment>
+</RecursoPagina>
+
+<script>
+  // Cuentas de la previsión: saldo inicial, totales, diferencia, saldo final y semanas justas.
+  // También descarga la hoja en CSV para Excel (separador «;», coma decimal y fórmulas con «+»).
+  const SEMANAS = 8;
+  const hoja = document.querySelector<HTMLElement>(".hoja");
+  const eur = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  const fechaCorta = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short" });
+
+  const num = (s: string) => {
+    let t = (s || "").replace(/[\s€]/g, "");
+    if (!t) return NaN;
+    if (t.includes(",")) t = t.replace(/\./g, "").replace(",", ".");
+    else if (/^-?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, "");
+    return Number(t);
+  };
+  const val = (name: string) => {
+    const v = num(hoja?.querySelector<HTMLInputElement>(`[name="${name}"]`)?.value ?? "");
+    return Number.isFinite(v) ? v : 0;
+  };
+  const filas = (tipo: "entra" | "sale") =>
+    Array.from(hoja?.querySelectorAll<HTMLTableRowElement>(`.pc-fila[data-tipo="${tipo}"]`) ?? []);
+  const idDe = (fila: HTMLTableRowElement) =>
+    fila.querySelector<HTMLInputElement>("td input")!.name.replace(/_\d+$/, "");
+
+  const lunes = (s: number) => {
+    const v = hoja?.querySelector<HTMLInputElement>("[data-inicio]")?.value;
+    if (!v) return null;
+    const d = new Date(`${v}T12:00:00`);
+    if (Number.isNaN(d.getTime())) return null;
+    d.setDate(d.getDate() + (s - 1) * 7);
+    return d;
+  };
+
+  const calcular = () => {
+    if (!hoja) return;
+    const minimoTxt = hoja.querySelector<HTMLInputElement>("[data-minimo]")!.value;
+    const minimo = num(minimoTxt);
+    const saldoTxt = hoja.querySelector<HTMLInputElement>("[data-saldo]")!.value;
+    const hayDatos = Array.from(hoja.querySelectorAll<HTMLInputElement>(".pc-tabla input.is-num")).some((i) => i.value.trim() !== "");
+    let saldo = val("saldo");
+    let primeraJusta: number | null = null;
+
+    for (let s = 1; s <= SEMANAS; s++) {
+      const entra = filas("entra").reduce((a, f) => a + val(`${idDe(f)}_${s}`), 0);
+      const sale = filas("sale").reduce((a, f) => a + val(`${idDe(f)}_${s}`), 0);
+      const fin = saldo + entra - sale;
+      const set = (attr: string, v: number) => {
+        const el = hoja.querySelector(`[data-${attr}="${s}"]`);
+        if (el) el.textContent = hayDatos ? eur.format(v) : "";
+      };
+      if (s > 1) set("ini", saldo);
+      set("entra", entra);
+      set("sale", sale);
+      set("dif", entra - sale);
+      set("fin", fin);
+
+      const celda = hoja.querySelector<HTMLElement>(`[data-fin="${s}"]`);
+      const roja = hayDatos && fin < 0;
+      const justa = hayDatos && !roja && Number.isFinite(minimo) && fin < minimo;
+      celda?.classList.toggle("is-roja", roja);
+      celda?.classList.toggle("is-justa", justa);
+      if ((roja || justa) && primeraJusta === null) primeraJusta = s;
+
+      const f = lunes(s);
+      if (s === 1) {
+        const p = hoja.querySelector("[data-inicio-print]");
+        if (p) p.textContent = f ? f.toLocaleDateString("es-ES") : "";
+      }
+      const th = hoja.querySelector(`[data-fecha="${s}"]`);
+      if (th) th.textContent = f ? `del ${fechaCorta.format(f)}` : "";
+      saldo = fin;
+    }
+
+    const aviso = hoja.querySelector<HTMLElement>("[data-aviso]")!;
+    if (primeraJusta !== null && (saldoTxt.trim() !== "" || minimoTxt.trim() !== "")) {
+      const f = lunes(primeraJusta);
+      aviso.textContent = `Ojo: la semana ${primeraJusta}${f ? ` (la del ${fechaCorta.format(f)})` : ""} vas justo de caja. Tienes tiempo para mover un cobro o un pago.`;
+      aviso.hidden = false;
+    } else {
+      aviso.hidden = true;
+    }
+  };
+
+  // ── Descarga para Excel ──
+  const COL = "ABCDEFGHI";
+  const celdaCsv = (v: string) => {
+    let t = v.replace(/[;\r\n"]/g, " ").trim();
+    if (/^[=+\-@]/.test(t)) t = `'${t}`; // que Excel no lo tome por una fórmula
+    return t;
+  };
+  const numCsv = (name: string) => {
+    const v = num(hoja?.querySelector<HTMLInputElement>(`[name="${name}"]`)?.value ?? "");
+    return Number.isFinite(v) ? String(v).replace(".", ",") : "";
+  };
+
+  const descargar = () => {
+    if (!hoja) return;
+    const filasCsv: string[][] = [];
+    const cab = ["Concepto"];
+    for (let s = 1; s <= SEMANAS; s++) {
+      const f = lunes(s);
+      cab.push(f ? `Semana ${s} (${f.toLocaleDateString("es-ES")})` : `Semana ${s}`);
+    }
+    filasCsv.push(cab); // fila 1
+    filasCsv.push([]); // fila 2: saldo, se rellena abajo
+    filasCsv.push(["LO QUE ENTRA"]); // fila 3
+    const entraIni = 4;
+    for (const f of filas("entra")) {
+      const id = idDe(f);
+      const nombre = f.querySelector<HTMLInputElement>(`[name="${id}_n"]`)?.value;
+      const etiqueta = f.querySelector("th")!.textContent!.replace(/\s+/g, " ").trim().replace(/:$/, "");
+      const fila = [celdaCsv(nombre ? `Cobro de obra: ${nombre}` : etiqueta)];
+      for (let s = 1; s <= SEMANAS; s++) fila.push(numCsv(`${id}_${s}`));
+      filasCsv.push(fila);
+    }
+    const entraFin = filasCsv.length;
+    const filaEntra = entraFin + 1;
+    filasCsv.push(["Total que entra", ...Array.from({ length: SEMANAS }, (_, i) => {
+      const c = COL[i + 1];
+      return "=" + Array.from({ length: entraFin - entraIni + 1 }, (_, k) => `${c}${entraIni + k}`).join("+");
+    })]);
+    filasCsv.push(["LO QUE SALE"]);
+    const saleIni = filasCsv.length + 1;
+    for (const f of filas("sale")) {
+      const id = idDe(f);
+      const fila = [celdaCsv(f.querySelector("th")!.textContent!.trim())];
+      for (let s = 1; s <= SEMANAS; s++) fila.push(numCsv(`${id}_${s}`));
+      filasCsv.push(fila);
+    }
+    const saleFin = filasCsv.length;
+    const filaSale = saleFin + 1;
+    filasCsv.push(["Total que sale", ...Array.from({ length: SEMANAS }, (_, i) => {
+      const c = COL[i + 1];
+      return "=" + Array.from({ length: saleFin - saleIni + 1 }, (_, k) => `${c}${saleIni + k}`).join("+");
+    })]);
+    const filaDif = filaSale + 1;
+    filasCsv.push(["Diferencia de la semana", ...Array.from({ length: SEMANAS }, (_, i) => `=${COL[i + 1]}${filaEntra}-${COL[i + 1]}${filaSale}`)]);
+    const filaFin = filaDif + 1;
+    filasCsv.push(["Dinero al final de la semana", ...Array.from({ length: SEMANAS }, (_, i) => `=${COL[i + 1]}2+${COL[i + 1]}${filaDif}`)]);
+    filasCsv[1] = ["Dinero en el banco al empezar", numCsv("saldo"), ...Array.from({ length: SEMANAS - 1 }, (_, i) => `=${COL[i + 1]}${filaFin}`)];
+    filasCsv.push([]);
+    filasCsv.push(["Tu mínimo en el banco", numCsv("minimo")]);
+    filasCsv.push(["Hoja gratis de KonquerAI · konquerai.com/recursos"]);
+
+    const csv = "﻿" + filasCsv.map((f) => f.join(";")).join("\r\n");
+    const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "prevision-de-caja-konquerai.csv";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
+  hoja?.addEventListener("input", calcular);
+  hoja?.addEventListener("change", calcular);
+  hoja?.addEventListener("recurso:cargado", calcular);
+  document.querySelector("[data-csv]")?.addEventListener("click", descargar);
+  calcular();
+</script>
+
+<style>
+  .pc-cab-campos { min-width: 16rem; }
+  @media (min-width: 600px) { .pc-cab-campos { grid-template-columns: 1fr 1fr; } }
+
+  .pc-aviso {
+    margin-top: 1rem;
+    background: var(--color-orange-light);
+    border-left: 4px solid var(--color-orange);
+    border-radius: var(--radius-md);
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+  }
+
+  .pc-wrap { margin-top: 1.25rem; }
+  .pc-tabla { min-width: 56rem; table-layout: fixed; }
+  .pc-tabla th, .pc-tabla td { font-size: 0.875rem; }
+  .pc-tabla thead th { vertical-align: bottom; }
+  .pc-inicio-print { display: none; }
+  .pc-tabla tbody th {
+    border-bottom: 1px solid var(--color-border);
+    padding: 0.25rem 0.375rem;
+    white-space: normal;
+  }
+  .pc-concepto {
+    width: 14rem;
+    text-align: left;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--color-ink);
+    position: sticky;
+    left: 0;
+    background: #fff;
+    z-index: 1;
+  }
+  .pc-tabla thead .pc-concepto { font-size: 0.75rem; text-transform: uppercase; color: var(--color-slate); }
+  .pc-sem { display: block; }
+  .pc-fecha { display: block; font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--color-teal-dark); min-height: 1.1em; }
+  .pc-lab { display: flex; align-items: center; gap: 0.25rem; }
+  .pc-lab > span { white-space: nowrap; }
+  .pc-lab .h-in { padding-inline: 0.125rem; font-weight: 500; }
+  .pc-tabla td .h-in { padding-inline: 0.25rem; }
+  .pc-tabla td { padding-inline: 0.25rem; }
+
+  .pc-grupo th {
+    background: var(--color-mist);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-teal-dark);
+    padding-block: 0.5rem;
+    position: sticky;
+    left: 0;
+  }
+  .pc-inicio th, .pc-inicio td { background: var(--color-teal-light); }
+  .pc-total th, .pc-total td { border-top: 1.5px solid var(--color-ink); }
+  .pc-dif td { color: var(--color-slate); }
+  .pc-fin th, .pc-fin td { border-top: 2px solid var(--color-ink); border-bottom: 2px solid var(--color-ink); font-family: var(--font-heading); font-size: 0.9375rem; }
+  .pc-fin td.is-justa, .pc-muestra.is-justa { background: #FFE2BF; }
+  .pc-fin td.is-roja, .pc-muestra.is-roja { background: #FFC9C2; color: #8A1C0F; }
+
+  .pc-leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+  .pc-muestra { display: inline-block; width: 1rem; height: 1rem; border-radius: 3px; border: 1px solid rgba(0, 0, 0, 0.12); }
+  .pc-muestra.is-roja { margin-left: 1rem; }
+
+  @media print {
+    .pc-tabla { min-width: 0; }
+    .pc-tabla th, .pc-tabla td { font-size: 8pt; padding: 0.1rem 0.2rem; }
+    .pc-concepto { width: 11.5rem; position: static; }
+    .pc-grupo th { position: static; padding-block: 0.2rem; }
+    .pc-tabla td .h-in { border-bottom: none; padding-block: 0; min-height: 1.05rem; height: 1.05rem; }
+    .pc-tabla tbody th { padding-block: 0.12rem; }
+    .pc-inicio-in { display: none; }
+    .pc-inicio-print { display: block; min-height: 1.4rem; }
+    .h-titulo { font-size: 17pt; }
+    .h-cab { grid-template-columns: 1fr auto; padding-bottom: 0.5rem; }
+    .pc-cab-campos { grid-template-columns: 1fr 1fr; }
+    .pc-aviso { display: none; }
+    .pc-wrap { margin-top: 0.6rem; }
+  }
+</style>

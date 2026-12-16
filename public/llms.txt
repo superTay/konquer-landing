@@ -15,6 +15,12 @@
 - [Sobre nosotros](https://www.konquerai.com/sobre-nosotros/): quién está detrás de KonquerAI y por qué lo montó.
 - [Guías para autónomos de reformas](https://www.konquerai.com/blog/): Verifactu, IVA, facturas, presupuestos y cobros, explicados oficio por oficio.
 - [Verifactu e IVA en reformas](https://www.konquerai.com/guias/verifactu-e-iva-reformas/): índice de todas las guías sobre Verifactu y sobre el IVA del 10 % y el 21 %.
+- [Recursos gratis](https://www.konquerai.com/recursos/): tres hojas rellenables e imprimibles, una por cada paso del servicio. Sin registro ni correo.
+
+## Recursos gratis
+- [Plantilla de presupuesto de reforma por partidas](https://www.konquerai.com/recursos/plantilla-presupuesto-por-partidas/): presupuesto por capítulos y partidas con unidades, IVA del 10 % o del 21 %, forma de pago y firma del cliente. Hace las cuentas sola. (Paso 1: presupuesto en el día.)
+- [Checklist de papeles que te pide el gestor cada trimestre](https://www.konquerai.com/recursos/checklist-papeles-gestor/): facturas emitidas y recibidas, albaranes, gastos, banco y trabajadores, con los plazos del modelo 303 (IVA) y del modelo 130 (IRPF) según la Agencia Tributaria. (Paso 2: todo cuadra.)
+- [Hoja de previsión de caja a 8 semanas](https://www.konquerai.com/recursos/prevision-de-caja/): cobros, pagos e impuestos semana a semana; marca la semana en que la caja va justa y se descarga para Excel. (Paso 3: caja sin sustos.)
 
 ## Guías clave
 - [Epígrafe del IAE para reformas: cuál te toca según tu oficio](https://www.konquerai.com/blog/epigrafe-iae-reformas/)

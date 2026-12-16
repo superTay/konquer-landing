@@ -1,0 +1,361 @@
+---
+/**
+ * Recurso gratis del paso 1 «Presupuesto en el día»: plantilla de presupuesto por partidas.
+ * Rellenable en el móvil (hace las cuentas sola) e imprimible en A4. URL fija: la enlaza el blog.
+ */
+import RecursoPagina from "../../components/recursos/RecursoPagina.astro";
+import { recursoPorSlug } from "../../lib/recursos";
+
+const recurso = recursoPorSlug("plantilla-presupuesto-por-partidas");
+
+const capitulos = [
+  "Demoliciones y retirada de escombros",
+  "Instalaciones (fontanería y electricidad)",
+  "Albañilería y revestimientos",
+  "Acabados, pintura y limpieza final",
+];
+const LINEAS = 4;
+const unidades = ["m²", "ml", "ud", "h", "kg", "PA"];
+---
+
+<RecursoPagina
+  recurso={recurso}
+  description="Plantilla gratis de presupuesto de reforma por partidas: capítulos, unidades, precios, IVA y forma de pago. Hace las cuentas sola. Rellénala en el móvil o imprímela."
+  sub="Un presupuesto ordenado por capítulos y partidas, como los que cierran obras: el cliente ve qué paga y por qué, y tú no te dejas nada. Hace las cuentas sola y la puedes imprimir o guardar en PDF con tu logo."
+  uso={[
+    "Rellena tus datos y los del cliente. Si la vas a imprimir en blanco, sáltate este paso.",
+    "Apunta cada partida con su unidad, la cantidad y tu precio. La plantilla suma capítulos, IVA y total.",
+    "Pulsa <strong>Imprimir o guardar en PDF</strong> y mándaselo al cliente el mismo día.",
+  ]}
+  ctaTitulo="¿Y si el presupuesto saliera el mismo día, desde la obra?"
+  ctaTexto="Esta plantilla te ordena el presupuesto. Si además quieres dejar de hacerlo por la noche, te enseño cómo lo sacas desde la furgoneta con un audio, con tu logo, tus partidas y tus precios, listo para mandar."
+  pieHoja="Plantilla gratis de KonquerAI · konquerai.com/recursos · ¿Quieres sacar tus presupuestos en el día? Escríbenos por WhatsApp al 624 536 640."
+  revisado="2026-12-16"
+>
+  <form class="pp" onsubmit="return false" autocomplete="off">
+    <header class="h-cab">
+      <div class="pp-empresa">
+        <div class="pp-logo" aria-hidden="true">Tu logo</div>
+        <div class="h-campos">
+          <label class="h-campo is-ancho"><span>Tu empresa o tu nombre</span><input class="h-in" name="emp_nombre" placeholder="Reformas García" /></label>
+          <label class="h-campo"><span>NIF</span><input class="h-in" name="emp_nif" /></label>
+          <label class="h-campo"><span>Teléfono</span><input class="h-in" name="emp_tel" inputmode="tel" /></label>
+          <label class="h-campo is-ancho"><span>Email y dirección</span><input class="h-in" name="emp_dir" /></label>
+        </div>
+      </div>
+      <div class="pp-doc">
+        <p class="h-titulo">Presupuesto</p>
+        <div class="h-campos pp-doc-campos">
+          <label class="h-campo"><span>Nº</span><input class="h-in" name="doc_num" placeholder="2027-001" /></label>
+          <label class="h-campo"><span>Fecha</span><input class="h-in" name="doc_fecha" placeholder="dd/mm/aaaa" /></label>
+          <label class="h-campo is-ancho"><span>Válido hasta</span><input class="h-in" name="doc_validez" placeholder="dd/mm/aaaa" /></label>
+        </div>
+      </div>
+    </header>
+
+    <h2 class="h-seccion">Cliente y obra</h2>
+    <div class="h-campos">
+      <label class="h-campo"><span>Nombre del cliente</span><input class="h-in" name="cli_nombre" /></label>
+      <label class="h-campo"><span>DNI o NIF</span><input class="h-in" name="cli_nif" /></label>
+      <label class="h-campo"><span>Teléfono</span><input class="h-in" name="cli_tel" inputmode="tel" /></label>
+      <label class="h-campo"><span>Dirección de la obra</span><input class="h-in" name="cli_dir" /></label>
+      <label class="h-campo is-ancho"><span>Qué se va a hacer</span><textarea class="h-in" name="obra_desc" rows="2" placeholder="Reforma completa de baño de 5 m²: quitar bañera y poner plato de ducha, alicatado nuevo y sanitarios."></textarea></label>
+    </div>
+
+    <h2 class="h-seccion">Partidas</h2>
+    <div class="h-tabla-wrap">
+      <table class="h-tabla pp-tabla">
+        <thead>
+          <tr>
+            <th class="pp-c-n">Nº</th>
+            <th>Partida: qué se hace y con qué</th>
+            <th class="pp-c-ud">Ud.</th>
+            <th class="pp-c-num h-num">Cantidad</th>
+            <th class="pp-c-num h-num">Precio ud. (€)</th>
+            <th class="pp-c-imp h-num">Importe (€)</th>
+          </tr>
+        </thead>
+        {capitulos.map((cap, c) => (
+          <tbody class="pp-cap" data-cap={c + 1}>
+            <tr class="pp-cap-fila">
+              <td class="pp-c-n"><strong>{c + 1}</strong></td>
+              <td colspan="5"><input class="h-in pp-cap-in" name={`cap${c + 1}`} value={cap} aria-label={`Nombre del capítulo ${c + 1}`} /></td>
+            </tr>
+            {Array.from({ length: LINEAS }, (_, l) => {
+              const id = `p${c + 1}_${l + 1}`;
+              return (
+                <tr class="pp-linea">
+                  <td class="pp-c-n">{c + 1}.{l + 1}</td>
+                  <td><input class="h-in" name={`${id}_desc`} placeholder="Qué se hace y con qué" aria-label={`Partida ${c + 1}.${l + 1}: descripción`} /></td>
+                  <td class="pp-c-ud"><input class="h-in" name={`${id}_ud`} list="pp-unidades" placeholder="Ud." aria-label={`Partida ${c + 1}.${l + 1}: unidad`} /></td>
+                  <td class="pp-c-num"><input class="h-in is-num" name={`${id}_cant`} inputmode="decimal" placeholder="Cantidad" data-cant aria-label={`Partida ${c + 1}.${l + 1}: cantidad`} /></td>
+                  <td class="pp-c-num"><input class="h-in is-num" name={`${id}_precio`} inputmode="decimal" placeholder="Precio €" data-precio aria-label={`Partida ${c + 1}.${l + 1}: precio por unidad`} /></td>
+                  <td class="pp-c-imp h-calc" data-importe></td>
+                </tr>
+              );
+            })}
+            <tr class="pp-sub">
+              <td></td>
+              <td colspan="4" class="h-num">Total capítulo {c + 1}</td>
+              <td class="h-calc" data-subtotal></td>
+            </tr>
+          </tbody>
+        ))}
+      </table>
+      <datalist id="pp-unidades">
+        {unidades.map((u) => <option value={u} />)}
+      </datalist>
+    </div>
+
+    <div class="pp-totales h-bloque">
+      <div class="pp-total-fila"><span>Suma de las partidas (base imponible)</span><strong data-base>—</strong></div>
+      <div class="pp-total-fila">
+        <label class="pp-iva">
+          <span>IVA</span>
+          <select class="h-in" name="iva" data-iva aria-label="Tipo de IVA">
+            <option value="21">21 %</option>
+            <option value="10">10 %</option>
+          </select>
+        </label>
+        <strong data-cuota>—</strong>
+      </div>
+      <div class="pp-total-fila is-total"><span>Total del presupuesto</span><strong data-total>—</strong></div>
+    </div>
+
+    <h2 class="h-seccion">Condiciones</h2>
+    <div class="h-bloque">
+      <p class="h-etiqueta">Forma de pago</p>
+      <div class="pp-pagos">
+        <label class="pp-pago"><input class="h-in is-num" name="pago1" inputmode="numeric" placeholder="30" aria-label="Porcentaje al aceptar" /><span>% al aceptar el presupuesto</span></label>
+        <label class="pp-pago"><input class="h-in is-num" name="pago2" inputmode="numeric" placeholder="40" aria-label="Porcentaje a mitad de obra" /><span>% a mitad de obra o al acabar la fase de</span><input class="h-in" name="pago2_fase" placeholder="instalaciones" aria-label="Fase del segundo pago" /></label>
+        <label class="pp-pago"><input class="h-in is-num" name="pago3" inputmode="numeric" placeholder="30" aria-label="Porcentaje al entregar" /><span>% al entregar la obra</span></label>
+      </div>
+    </div>
+    <div class="h-campos pp-cond">
+      <label class="h-campo"><span>Plazo de la obra</span><input class="h-in" name="plazo" placeholder="10 días laborables" /></label>
+      <label class="h-campo"><span>Inicio previsto</span><input class="h-in" name="inicio" placeholder="dd/mm/aaaa" /></label>
+      <label class="h-campo is-ancho"><span>No incluye</span><textarea class="h-in" name="no_incluye" rows="2" placeholder="Licencias y tasas del ayuntamiento. Material que el cliente elija fuera de este presupuesto."></textarea></label>
+      <label class="h-campo is-ancho"><span>Trabajos que no estén en el presupuesto</span><textarea class="h-in" name="imprevistos" rows="2">Cualquier trabajo que no figure en este presupuesto se valorará aparte y se aprobará por escrito antes de hacerlo.</textarea></label>
+    </div>
+
+    <h2 class="h-seccion">Aceptación del cliente</h2>
+    <p class="h-nota">Acepto este presupuesto, sus partidas y sus condiciones de pago.</p>
+    <div class="h-firma">
+      <div class="h-firma-caja">Firma del cliente</div>
+      <div class="h-firma-caja">Fecha</div>
+    </div>
+  </form>
+
+  <Fragment slot="guia">
+    <h2>Cómo rellenar un presupuesto por partidas</h2>
+    <p>
+      Un presupuesto de «reforma de baño: tanto» obliga al cliente a fiarse. Uno por partidas le
+      enseña qué paga y por qué: cuántos metros de alicatado, cuántos puntos de luz, quién se lleva el
+      escombro. Así se compara con otros presupuestos partida a partida, no solo por el total, y te
+      discute menos el precio.
+    </p>
+    <ol>
+      <li><strong>Ordena por capítulos, en el orden en que se hace la obra.</strong> Primero lo que se quita, luego las instalaciones, después la albañilería y al final los acabados y la limpieza. La plantilla trae cuatro capítulos: cámbiales el nombre si tu obra es otra.</li>
+      <li><strong>Cada partida, con su unidad.</strong> Metro cuadrado (m²) para suelos y paredes, metro lineal (ml) para rodapiés, encimeras o tubería, unidad (ud) para sanitarios, puntos de luz o enchufes, y horas (h) para lo que se cobra por tiempo.</li>
+      <li><strong>Usa la partida alzada (PA) lo menos posible.</strong> Es un precio cerrado para algo que no se puede medir antes. Si la pones, explica en la descripción qué incluye y qué no.</li>
+      <li><strong>Describe con lo que el cliente entiende.</strong> «Alicatado de paredes con azulejo elegido por el cliente, incluido el cemento cola y la junta» se entiende. «Alicatado» a secas, no.</li>
+      <li><strong>Deja escrito cómo se cobra.</strong> Anticipo al aceptar, un pago a mitad de obra y el resto al entregar. Lo explicamos en <a href="/blog/pedir-anticipo-reforma/">cómo pedir un anticipo</a> y en <a href="/blog/pagos-por-fases-reforma/">cómo cobrar por fases</a>.</li>
+    </ol>
+
+    <h3>Un ejemplo: reforma de baño</h3>
+    <p>Así quedaría el primer capítulo. Los precios los pones tú: cada zona y cada oficio tiene los suyos.</p>
+    <div class="pp-ejemplo-wrap">
+      <table class="pp-ejemplo">
+        <thead><tr><th>Nº</th><th>Partida</th><th>Ud.</th><th>Cantidad</th></tr></thead>
+        <tbody>
+          <tr><td>1.1</td><td>Desmontaje de bañera, lavabo e inodoro, con retirada a vertedero</td><td>ud</td><td>3</td></tr>
+          <tr><td>1.2</td><td>Picado del alicatado de paredes hasta dejar la pared lista para alicatar</td><td>m²</td><td>18</td></tr>
+          <tr><td>1.3</td><td>Levantado del suelo existente</td><td>m²</td><td>5</td></tr>
+          <tr><td>1.4</td><td>Saco o contenedor de escombros, carga y transporte</td><td>ud</td><td>1</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Lo que más se olvida</h3>
+    <p>
+      La retirada de escombros, proteger suelos y muebles de la casa, las ayudas de albañilería a
+      otros oficios, la limpieza final y el desplazamiento si la obra está lejos. Si no está en el
+      presupuesto, o lo pagas tú o lo discutes al final. Tenemos una lista más larga en
+      <a href="/blog/partidas-olvidadas-presupuesto/">las partidas que más se olvidan en un presupuesto</a>.
+    </p>
+
+    <h3>¿IVA del 10 % o del 21 %?</h3>
+    <p>
+      La plantilla te deja elegir. El 10 % solo vale cuando se cumplen tres cosas a la vez: el cliente
+      es un particular, la obra es en su vivienda y la vivienda tiene más de 2 años, y el material que
+      pones tú no pasa del 40 % del importe sin IVA. Si falla una, va el 21 %. Te lo explicamos con
+      ejemplos en <a href="/blog/iva-10-21-reformas/">IVA del 10 % o del 21 % en una reforma</a>, y si
+      tienes dudas con una obra concreta, pregúntale a tu gestor antes de mandarlo.
+    </p>
+
+    <h3>Mándalo el mismo día</h3>
+    <p>
+      Un presupuesto que llega una semana después de la visita llega frío: el cliente ya ha recibido
+      otros o se le ha pasado el impulso. Con la plantilla ya hecha, rellenarlo es cosa de un rato.
+      Guárdalo en PDF y mándalo por WhatsApp o por correo antes de que acabe el día. Más ideas en
+      <a href="/blog/presupuestar-por-partidas/">cómo presupuestar por partidas para que no te discutan el precio</a>.
+    </p>
+  </Fragment>
+</RecursoPagina>
+
+<script>
+  // Cuentas del presupuesto: importe por partida, total por capítulo, base, IVA y total.
+  const hoja = document.querySelector<HTMLElement>(".hoja");
+  const eur = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  // Acepta «1.250,50», «1250,5», «1250.5» y «1.250».
+  const num = (s: string) => {
+    let t = s.replace(/[\s€]/g, "");
+    if (!t) return NaN;
+    if (t.includes(",")) t = t.replace(/\./g, "").replace(",", ".");
+    else if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, "");
+    return Number(t);
+  };
+  const pinta = (el: Element | null, v: number | null, conEuro = false) => {
+    if (el) el.textContent = v === null ? (conEuro ? "—" : "") : eur.format(v) + (conEuro ? " €" : "");
+  };
+
+  const calcular = () => {
+    if (!hoja) return;
+    let base = 0;
+    let alguna = false;
+    hoja.querySelectorAll<HTMLElement>(".pp-cap").forEach((cap) => {
+      let sub = 0;
+      let hay = false;
+      cap.querySelectorAll<HTMLElement>(".pp-linea").forEach((fila) => {
+        const c = num(fila.querySelector<HTMLInputElement>("[data-cant]")!.value);
+        const p = num(fila.querySelector<HTMLInputElement>("[data-precio]")!.value);
+        const imp = Number.isFinite(c) && Number.isFinite(p) ? Math.round(c * p * 100) / 100 : null;
+        pinta(fila.querySelector("[data-importe]"), imp);
+        if (imp !== null) { sub += imp; hay = true; }
+      });
+      pinta(cap.querySelector("[data-subtotal]"), hay ? sub : null);
+      if (hay) { base += sub; alguna = true; }
+    });
+    const tipo = Number(hoja.querySelector<HTMLSelectElement>("[data-iva]")!.value);
+    const cuota = Math.round(base * tipo) / 100;
+    pinta(hoja.querySelector("[data-base]"), alguna ? base : null, true);
+    pinta(hoja.querySelector("[data-cuota]"), alguna ? cuota : null, true);
+    pinta(hoja.querySelector("[data-total]"), alguna ? base + cuota : null, true);
+  };
+
+  hoja?.addEventListener("input", calcular);
+  hoja?.addEventListener("change", calcular);
+  hoja?.addEventListener("recurso:cargado", calcular);
+  calcular();
+</script>
+
+<style>
+  .pp-empresa { display: grid; gap: 1rem; align-items: start; }
+  @media (min-width: 600px) { .pp-empresa { grid-template-columns: 7rem 1fr; } }
+  .pp-logo {
+    display: grid;
+    place-items: center;
+    width: 7rem;
+    height: 5rem;
+    border: 1.5px dashed var(--color-border);
+    border-radius: var(--radius-md);
+    font-size: 0.8125rem;
+    color: #A3AFB3;
+  }
+  .pp-doc { min-width: 15rem; }
+  @media (min-width: 700px) { .pp-doc { text-align: right; } .pp-doc .h-in { text-align: right; } }
+  .pp-doc-campos { margin-top: 0.5rem; }
+
+  .pp-tabla { min-width: 0; }
+  .pp-c-n { width: 2.75rem; color: var(--color-slate); font-size: 0.8125rem; white-space: nowrap; }
+  .pp-c-ud { width: 4.25rem; }
+  .pp-c-num { width: 6.5rem; }
+  .pp-c-imp { width: 7rem; }
+  .pp-cap-fila td { padding-top: 0.75rem; border-bottom-color: var(--color-ink); }
+  .pp-cap-in { font-weight: 700; font-family: var(--font-heading); }
+  .pp-sub td { background: var(--color-mist); font-size: 0.8125rem; font-weight: 600; padding-block: 0.375rem; }
+
+  /* En el móvil cada partida se apila: descripción arriba y números debajo. */
+  @media (max-width: 639px) {
+    .pp-tabla thead { display: none; }
+    .pp-tabla, .pp-tabla tbody { display: block; }
+    .pp-cap { margin-bottom: 1rem; }
+    .pp-cap-fila, .pp-sub { display: flex; align-items: center; }
+    .pp-cap-fila td:last-child { flex: 1; }
+    .pp-sub td:nth-child(2) { flex: 1; }
+    .pp-linea {
+      display: grid;
+      grid-template-columns: 2.25rem 4rem 1fr 1fr;
+      grid-template-areas:
+        "n desc desc desc"
+        ". ud cant precio"
+        ". imp imp imp";
+      padding-block: 0.375rem;
+      border-bottom: 1px solid var(--color-border);
+    }
+    .pp-linea td { border: none; padding: 0.125rem 0.25rem; }
+    .pp-linea td:nth-child(1) { grid-area: n; align-self: center; }
+    .pp-linea td:nth-child(2) { grid-area: desc; }
+    .pp-linea td:nth-child(3) { grid-area: ud; }
+    .pp-linea td:nth-child(4) { grid-area: cant; }
+    .pp-linea td:nth-child(5) { grid-area: precio; }
+    .pp-linea td:nth-child(6) { grid-area: imp; font-size: 0.875rem; }
+    .pp-linea td:nth-child(6):not(:empty)::before { content: "Importe: "; font-weight: 400; color: var(--color-slate); }
+    .pp-linea td:nth-child(2) .h-in { border-bottom-color: var(--h-linea); }
+    .pp-linea td .h-in { border-bottom-color: var(--h-linea); }
+    .pp-c-ud, .pp-c-num, .pp-c-imp { width: auto; }
+    .pp-sub td:first-child { display: none; }
+  }
+  /* Con la cabecera de la tabla a la vista, las pistas de cada casilla sobran. */
+  @media (min-width: 640px) {
+    .pp-linea .h-in::placeholder { color: transparent; }
+  }
+
+  .pp-totales {
+    margin-top: 1rem;
+    margin-left: auto;
+    max-width: 24rem;
+    display: grid;
+    gap: 0.25rem;
+  }
+  .pp-total-fila {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.375rem 0;
+    border-bottom: 1px solid var(--color-border);
+    font-variant-numeric: tabular-nums;
+  }
+  .pp-total-fila.is-total {
+    border-bottom: none;
+    border-top: 2px solid var(--color-ink);
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    padding-top: 0.625rem;
+  }
+  .pp-iva { display: flex; align-items: center; gap: 0.5rem; }
+  .pp-iva select { width: auto; min-height: 2rem; padding-block: 0.125rem; }
+
+  .pp-pagos { display: grid; gap: 0.25rem; margin-top: 0.25rem; }
+  .pp-pago { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem; }
+  .pp-pago .is-num { width: 3.5rem; flex: none; }
+  .pp-pago .h-in:not(.is-num) { flex: 1; min-width: 9rem; }
+  .pp-cond { margin-top: 1rem; }
+
+  .pp-ejemplo-wrap { overflow-x: auto; margin-top: 1rem; }
+  .pp-ejemplo { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+  .pp-ejemplo th { text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--color-slate); border-bottom: 2px solid var(--color-ink); padding: 0.5rem; }
+  .pp-ejemplo td { border-bottom: 1px solid var(--color-border); padding: 0.5rem; vertical-align: top; }
+  .pp-ejemplo td:last-child, .pp-ejemplo th:last-child { text-align: right; }
+
+  @media print {
+    .pp-logo { border-color: #C9D3D6; }
+    .pp-doc { text-align: right; }
+    .pp-doc .h-in { text-align: right; }
+    .h-cab { grid-template-columns: 1fr auto; }
+    .pp-empresa { grid-template-columns: 6rem 1fr; }
+    .pp-totales { max-width: 20rem; }
+  }
+</style>
