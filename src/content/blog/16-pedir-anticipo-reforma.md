@@ -4,6 +4,7 @@ slug: "pedir-anticipo-reforma"
 date: "2026-08-06"
 status: published
 silo: "D"
+pilar: "caja"
 type: "escalable"
 plan_row: 16
 target_keyword: "pedir anticipo reforma cliente"
@@ -41,12 +42,6 @@ Lo habitual está entre el **20% y el 30%** del total. Y mejor todavía: reparte
 ## ¿Y si el cliente se resiste?
 
 Ofrécele tranquilidad, no rebajes la condición: enséñale el contrato o el presupuesto firmado donde queda claro qué recibe por ese anticipo y cuándo paga el resto. La mayoría de las dudas se caen cuando el cliente ve que todo está por escrito y atado.
-
----
-
-### Empieza cobrando, no de tu bolsillo
-
-Llevar presupuestos con su anticipo y sus fases, y saber quién te debe qué, no debería darte pereza. Con KonquerAI lo dejas todo claro desde el presupuesto y ves de un vistazo lo que tienes por cobrar. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

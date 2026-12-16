@@ -4,6 +4,7 @@ slug: "seguro-rc-reformistas"
 date: "2026-09-22"
 status: published
 silo: "E"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 42
 target_keyword: "seguro responsabilidad civil reformista qué cubre"
@@ -52,12 +53,6 @@ Porque un solo siniestro (una fuga que arruina el parqué de dos pisos) puede co
 - [ ] Mira bien el capital asegurado y la franquicia.
 - [ ] Tenlo a mano: te lo van a pedir antes de entrar a obras.
 - [ ] Recuerda que es un gasto desgravable.
-
----
-
-### Da confianza desde el primer presupuesto
-
-Enseñar que vas en serio (con seguro, presupuesto claro y facturas en regla) es lo que te diferencia del que va por libre. Con KonquerAI presentas presupuestos y facturas con buena imagen y lo tienes todo a mano cuando un cliente te pide papeles. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

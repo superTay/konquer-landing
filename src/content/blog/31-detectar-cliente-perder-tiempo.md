@@ -4,6 +4,7 @@ slug: "detectar-cliente-perder-tiempo"
 date: "2026-09-03"
 status: published
 silo: "C"
+pilar: "presupuesto"
 type: "escalable"
 plan_row: 31
 target_keyword: "detectar cliente perder tiempo reformas presupuesto"
@@ -45,12 +46,6 @@ Con eso decides si vas, si le pasas un orientativo por teléfono, o si lo dejas 
 ## ¿Y si aun así dudo?
 
 Pasa un **precio orientativo por horquilla** ("una reforma así suele ir entre X e Y") antes de desplazarte. Si el cliente sigue interesado con esa cifra, vas. Si desaparece, te has ahorrado la mañana.
-
----
-
-### Dedica el tiempo a quien va en serio
-
-Filtrar bien y no perder mañanas en obras que no salen es de lo que más rentabiliza tu día. Con KonquerAI llevas las peticiones ordenadas, respondes rápido con un orientativo y vas solo a ver lo que merece la pena. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

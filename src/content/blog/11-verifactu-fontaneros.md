@@ -4,6 +4,7 @@ slug: "verifactu-fontaneros"
 date: "2026-07-28"
 status: published
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 11
 target_keyword: "Verifactu fontaneros autónomos"
@@ -49,12 +50,6 @@ Deja de ser legal. Word y Excel permiten cambiar facturas, y eso es justo lo que
 - [ ] Si es Word o Excel, busca un programa que cumpla Verifactu.
 - [ ] Vigila el reparto material/mano de obra para aplicar bien el 10% o el 21%.
 - [ ] Pruébalo durante 2026.
-
----
-
-### Tú con la llave inglesa, el papeleo que se cumpla solo
-
-Vas de una urgencia a otra y lo último que quieres es liarte con facturas. KonquerAI las hace en regla con Verifactu y con el IVA que toca en cada trabajo, sin que tengas que aprenderte la norma. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

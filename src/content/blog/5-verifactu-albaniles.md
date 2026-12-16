@@ -5,6 +5,7 @@ date: "2026-07-17"
 status: published
 review: approved 2026-07-16T17:48:15.537Z
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 5
 target_keyword: "Verifactu albañiles autónomos"
@@ -50,12 +51,6 @@ Que dejan de valer. Permiten modificar o borrar facturas, y eso es lo que Verifa
 - [ ] Si es Word o Excel, busca un programa que cumpla Verifactu.
 - [ ] Comprueba que aplica bien el 10% y el 21% según el reparto material/mano de obra.
 - [ ] Pruébalo con tiempo, sin esperar a septiembre de 2028.
-
----
-
-### Tú a la obra, el papeleo que se cumpla solo
-
-Lo último que quieres después de un día picando es pelearte con la facturación. KonquerAI hace tus facturas en regla con Verifactu, con el IVA que toca en cada caso, sin que tengas que aprenderte la letra pequeña. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "verifactu-montadores-cocinas"
 date: "2026-08-13"
 status: published
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 19
 target_keyword: "Verifactu montadores de cocinas"
@@ -48,12 +49,6 @@ Deja de ser legal. Word y Excel permiten cambiar facturas y eso es lo que Verifa
 - [ ] Si es Word o Excel, busca un programa que cumpla Verifactu.
 - [ ] Ten claro en cada trabajo si vendes la cocina (21%) o solo la montas (10%).
 - [ ] Pruébalo durante 2026.
-
----
-
-### Tú al montaje, el IVA bien puesto sin pensarlo
-
-Acertar con el 10% o el 21% en cada cocina es fácil de fallar. KonquerAI lo calcula por ti según el material y la mano de obra que metes, y saca la factura en regla con Verifactu. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

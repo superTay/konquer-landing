@@ -4,6 +4,7 @@ slug: "epigrafe-iae-reformas"
 date: "2026-09-07"
 status: published
 silo: "E"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 33
 target_keyword: "epígrafe IAE reformas albañil fontanero electricista"
@@ -49,12 +50,6 @@ Casi seguro que **no**. Están exentos de pagar el IAE las personas físicas (au
 - [ ] Solo una instalación o acabado → grupos **504** / **505**.
 - [ ] Si facturas menos de 1M €, lo declaras pero no lo pagas.
 - [ ] Caso raro o con dudas → que lo confirme tu gestor.
-
----
-
-### Tú elige bien el oficio; del papeleo nos ocupamos
-
-Acertar con el epígrafe es cosa de una vez. Lo que viene cada día es la factura, el presupuesto y los números. Con KonquerAI eso lo llevas ordenado y a mano, sin pelearte con el ordenador. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "factura-materiales-mano-obra-iva-10"
 date: "2026-08-20"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 23
 target_keyword: "desglose factura materiales mano de obra IVA 10 reformas"
@@ -47,12 +48,6 @@ Todo lo que aportas tú y se queda en la obra: azulejos si los compras tú, ceme
 - [ ] El cálculo que demuestre que el material es menos del 40%.
 - [ ] La mención de que aplicas el 10% según el art. 91.Uno.2.10º de la Ley del IVA.
 - [ ] Los datos completos del cliente.
-
----
-
-### El desglose y el IVA, calculados solos
-
-Estar pendiente del 40% en cada factura es un lío. Con KonquerAI metes material y mano de obra y la factura sale ya desglosada, con el IVA que toca y la mención legal puesta. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

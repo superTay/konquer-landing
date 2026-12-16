@@ -4,6 +4,7 @@ slug: "verifactu-climatizacion"
 date: "2026-08-17"
 status: published
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 21
 target_keyword: "Verifactu instaladores climatización"
@@ -48,12 +49,6 @@ Deja de ser legal. Word y Excel permiten cambiar facturas y eso es lo que Verifa
 - [ ] Si es Word o Excel, busca un programa que cumpla Verifactu.
 - [ ] Ten claro en cada trabajo si vendes el equipo (21%) o solo instalas (10%).
 - [ ] Pruébalo durante 2026.
-
----
-
-### Tú a la instalación, el IVA bien puesto sin pensarlo
-
-Acertar con el 10% o el 21% en cada equipo es fácil de fallar. KonquerAI lo calcula por ti según lo que metes de material y de mano de obra, y saca la factura en regla con Verifactu. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

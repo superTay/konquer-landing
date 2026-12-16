@@ -4,6 +4,7 @@ slug: "cuota-autonomo-reformas-2026"
 date: "2026-10-02"
 status: published
 silo: "E"
+pilar: "caja"
 type: "escalable"
 plan_row: 48
 target_keyword: "cuota autónomo reformas 2026 cuánto pagar"
@@ -50,12 +51,6 @@ En 2026 sube un poco una cotización extra llamada **MEI** (al 0,9%). Se traduce
 - [ ] Calcula tus rendimientos netos para saber tu tramo.
 - [ ] Cuenta unos euros más por el MEI.
 - [ ] Para tu caso exacto, que te lo cuadre tu gestor.
-
----
-
-### Para saber lo que ganas de verdad, necesitas los números a mano
-
-Tu tramo de cuota depende de lo que ganas neto, y eso solo lo sabes si llevas las cuentas de cada obra. Con KonquerAI tienes presupuestos, facturas y números ordenados, así sabes lo que ganas sin pelearte con hojas de Excel. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "libreta-excel-cuesta-dinero"
 date: "2026-10-01"
 status: published
 silo: "C"
+pilar: "sistema"
 type: "viral"
 plan_row: 47
 target_keyword: "llevar reformas libreta excel cuesta dinero"
@@ -39,12 +40,6 @@ Suma por lo bajo: una obra perdida al mes por ir lento, 200 € de material olvi
 ## No es trabajar más, es dejar de perder
 
 La cuestión no es echarle más horas. Es dejar de perder lo que ya estás perdiendo: obras, material, cobros y noches. Eso no se arregla apretando más, se arregla cambiando la forma de llevarlo.
-
----
-
-### Deja de pagar el "gratis" de la libreta
-
-Lo que parece gratis te está costando obras, material y noches. Con KonquerAI llevas presupuestos, facturas y cobros ordenados, respondes rápido y no se te escapa nada, ni con Hacienda ni con el dinero. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

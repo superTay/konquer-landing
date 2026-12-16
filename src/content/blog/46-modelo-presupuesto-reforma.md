@@ -4,6 +4,7 @@ slug: "modelo-presupuesto-reforma"
 date: "2026-09-29"
 status: published
 silo: "D"
+pilar: "presupuesto"
 type: "escalable"
 plan_row: 46
 target_keyword: "modelo presupuesto reforma que cierra obras estructura"
@@ -49,12 +50,6 @@ Empieza por lo que el cliente quiere (la reforma de sus sueños, descrita), sigu
 - [ ] Desglosa por partidas, no un número suelto.
 - [ ] Cuídale la imagen: ordenado y con tu logo.
 - [ ] Entrégalo rápido y fácil de aceptar.
-
----
-
-### El mismo precio, presentado para que te digan que sí
-
-Un presupuesto claro y con buena imagen cierra más obras que uno garabateado, aunque el precio sea idéntico. Con KonquerAI montas presupuestos profesionales y desglosados en minutos, de los que el cliente entiende y firma. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

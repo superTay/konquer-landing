@@ -4,6 +4,7 @@ slug: "multa-50000-verifactu-reformas"
 date: "2026-08-18"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 22
 target_keyword: "multa Verifactu autónomos reformas a quién afecta desde cuándo"
@@ -43,12 +44,6 @@ Con eso, la multa de 50.000 € deja de ser tu problema.
 ## ¿Esto va a pasar de un día para otro?
 
 No. Hasta el 6 de octubre de 2028 la adaptación es voluntaria y la obligación para autónomos empieza ese día. Tienes tiempo de sobra para cambiar con calma. El error sería dejarlo para el último mes.
-
----
-
-### La forma más fácil de no arriesgar la multa
-
-No hace falta que entiendas la norma al detalle: solo que factures con algo que cumpla. KonquerAI lo hace por ti, con cada factura en regla con Verifactu, para que esa multa no te quite el sueño. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

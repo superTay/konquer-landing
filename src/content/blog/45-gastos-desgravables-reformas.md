@@ -4,6 +4,7 @@ slug: "gastos-desgravables-reformas"
 date: "2026-09-28"
 status: published
 silo: "E"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 45
 target_keyword: "gastos deducibles autónomo reformas furgoneta herramienta"
@@ -54,12 +55,6 @@ Sin **factura a tu nombre** (con tu NIF), un gasto no se desgrava, por mucho que
 - [ ] Pide siempre **factura a tu nombre**, no tique.
 - [ ] Guarda las facturas de gasto ordenadas.
 - [ ] Lo dudoso, consúltalo con tu gestor antes.
-
----
-
-### Desgravas más cuando no se te pierde ni una factura
-
-Lo que no puedes justificar con factura, no te lo desgravas. Con KonquerAI tienes las facturas de gasto guardadas y localizadas, así que al cerrar el año te has deducido todo lo que te corresponde sin buscar papeles. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

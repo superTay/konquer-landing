@@ -4,6 +4,7 @@ slug: "papeleo-numeros-autonomo-reformas"
 date: "2026-09-01"
 status: published
 silo: "E"
+pilar: "sistema"
 type: "pilar"
 plan_row: 30
 target_keyword: "papeleo autónomo reformas guía poner en orden 2026"
@@ -67,12 +68,6 @@ IVA mal puesto, tiques en vez de facturas, anticipos sin facturar... casi todos 
 - [ ] Aplica bien el IVA (10% o 21%) y factura con Verifactu.
 - [ ] Desgrávate todo con factura a tu nombre.
 - [ ] Guarda las facturas 6 años y tenlas localizadas.
-
----
-
-### Todo el papeleo del autónomo, en un solo sitio y en orden
-
-Alta, IVA, cuota, gastos, facturas... son pocas cosas, pero hay que tenerlas a mano. Con KonquerAI llevas la facturación y los números de tu actividad ordenados y cumpliendo la ley, así te dedicas a las obras y no a perseguir papeles. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

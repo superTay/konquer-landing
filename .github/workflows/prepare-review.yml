@@ -3,7 +3,7 @@
 # botones Aprobar / Suspender.
 #
 # Cron en UTC: 16:00 UTC = 18:00 Madrid en verano (CEST), 17:00 en invierno.
-# Corre dom/lun/mié/jue — las vísperas de los días de publicación (L,M,J,V).
+# Corre dom/mié — las vísperas de los días de publicación (L y J).
 #
 # Si algo falla después de marcar el post como pending (preview, email…),
 # el último paso lo revierte a draft: ningún post queda camino de publicarse
@@ -13,7 +13,7 @@ name: Preparar revisión del blog (víspera)
 
 on:
   schedule:
-    - cron: '0 16 * * 0,1,3,4' # domingo, lunes, miércoles y jueves
+    - cron: '0 16 * * 0,3' # domingo y miércoles
   workflow_dispatch:
     inputs:
       dry_run:
