@@ -8,6 +8,7 @@
  * 3. Reescribe enlaces internos entre posts de /slug a /blog/slug
  *    (los posts se escribieron con enlaces raíz-relativos).
  * 4. Elimina separadores --- sobrantes al final del documento.
+ * 5. Quita los comentarios HTML (notas para el revisor, marcadores).
  */
 
 // Rutas de primer nivel del sitio que NO son posts del blog.
@@ -32,6 +33,19 @@ function rewriteLinks(node) {
     }
   }
   for (const child of node.children ?? []) rewriteLinks(child);
+}
+
+// Removes HTML comments from raw html nodes; drops nodes left empty.
+function stripHtmlComments(node) {
+  if (!node.children) return;
+  node.children = node.children.filter((child) => {
+    if (child.type === 'html' && typeof child.value === 'string') {
+      child.value = child.value.replace(/<!--[\s\S]*?-->/g, '').trim();
+      return child.value !== '';
+    }
+    stripHtmlComments(child);
+    return true;
+  });
 }
 
 export function remarkBlogClean() {
@@ -64,6 +78,10 @@ export function remarkBlogClean() {
 
     // 3. Enlaces internos entre posts → /blog/slug
     rewriteLinks(tree);
+
+    // 5. Comentarios HTML (notas para el revisor, marcadores): no deben llegar
+    //    al HTML servido, donde los leen buscadores y asistentes.
+    stripHtmlComments(tree);
 
     // 4. Separadores huérfanos al final
     while (
