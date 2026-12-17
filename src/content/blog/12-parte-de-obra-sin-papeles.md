@@ -5,6 +5,7 @@ date: "2026-07-30"
 status: published
 review: approved 2026-07-29T18:09:48.261Z
 silo: "C"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 12
 target_keyword: "parte de trabajo obra reformas sin papeles"
@@ -49,12 +50,6 @@ Aquí está el truco, y no es escribir más:
 ## ¿Qué gano con esto?
 
 Cobras lo justo, tienes con qué defenderte, y a final de mes sabes qué obras te dejan dinero y cuáles no. Además das una imagen de profesional que ordena su trabajo, y eso también vende.
-
----
-
-### Que el parte se haga casi solo
-
-Lo ideal es no tener ni que pensarlo. Con KonquerAI dejas el parte de cada obra en un momento desde el móvil, con sus horas, su material y sus fotos, todo junto y siempre a mano. Sin libretas que se pierdan. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

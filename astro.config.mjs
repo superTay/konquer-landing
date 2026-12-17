@@ -38,6 +38,10 @@ const gitDate = (paths) => {
 const pageSources = {
   '/': ['src/pages/index.astro', 'src/components/home'],
   '/sobre-nosotros/': ['src/pages/sobre-nosotros.astro'],
+  '/recursos/': ['src/pages/recursos', 'src/lib/recursos.ts'],
+  '/recursos/plantilla-presupuesto-por-partidas/': ['src/pages/recursos/plantilla-presupuesto-por-partidas.astro'],
+  '/recursos/checklist-papeles-gestor/': ['src/pages/recursos/checklist-papeles-gestor.astro'],
+  '/recursos/prevision-de-caja/': ['src/pages/recursos/prevision-de-caja.astro'],
 };
 function lastmodFor(url) {
   const path = new URL(url).pathname;

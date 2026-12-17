@@ -4,6 +4,7 @@ slug: "guardar-facturas-reformas"
 date: "2026-10-08"
 status: published
 silo: "E"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 51
 target_keyword: "cuántos años guardar facturas reformas autónomo"
@@ -44,12 +45,6 @@ Guardar es fácil. Lo difícil es que, cuando te pidan la factura número tal de
 - [ ] Ordénalas por fecha, cliente y obra.
 - [ ] No te fíes de tiques sueltos: pide factura y guárdala.
 - [ ] Haz copia de seguridad si las llevas en digital.
-
----
-
-### Que viene Hacienda y la encuentras en cinco minutos
-
-Tener las facturas guardadas no sirve de nada si luego no las encuentras. Con KonquerAI tus facturas quedan ordenadas y buscables por cliente y por fecha, así que si te piden una de hace dos años, la tienes al momento. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

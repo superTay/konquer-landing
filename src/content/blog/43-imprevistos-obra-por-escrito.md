@@ -4,6 +4,7 @@ slug: "imprevistos-obra-por-escrito"
 date: "2026-09-24"
 status: published
 silo: "D"
+pilar: "caja"
 type: "escalable"
 plan_row: 43
 target_keyword: "imprevistos reforma cobrar dejarlos por escrito"
@@ -45,12 +46,6 @@ No hace falta un contrato nuevo por cada imprevisto. Un mensaje claro con la fot
 - [ ] Cuéntale al cliente qué pasa y cuánto cuesta, en el momento.
 - [ ] Déjalo por escrito y espera su OK antes de hacerlo.
 - [ ] Guarda ese OK: es lo que te deja cobrarlo.
-
----
-
-### Cada extra aprobado por escrito es un extra que cobras
-
-Documentar los imprevistos en el momento es la diferencia entre cobrarlos o comértelos. Con KonquerAI dejas cada extra reflejado y aprobado, y luego sale en la factura final sin discusiones. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

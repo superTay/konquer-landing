@@ -5,6 +5,7 @@ date: "2026-07-14"
 status: published
 review: approved 2026-07-13T19:02:58.668Z
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 3
 target_keyword: "Verifactu escayolistas pladuristas"
@@ -52,12 +53,6 @@ Que dejará de ser legal. Word y Excel permiten cambiar o borrar una factura ya 
 - [ ] Si es Word o Excel, ve buscando un programa que ya cumpla Verifactu.
 - [ ] Asegúrate de que aplica bien el 10% en las reformas que lo permiten.
 - [ ] Pruébalo con calma durante 2026, sin prisas de última hora.
-
----
-
-### Que la norma no te quite tiempo del andamio
-
-Tú a lo tuyo, que es dejar el techo perfecto. De que la factura salga en regla, con el 10% bien puesto y lista para Verifactu, ya se encarga KonquerAI por detrás. Haces la factura como siempre y lo demás se cumple solo. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

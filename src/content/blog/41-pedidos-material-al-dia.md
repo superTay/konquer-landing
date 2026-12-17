@@ -4,6 +4,7 @@ slug: "pedidos-material-al-dia"
 date: "2026-09-21"
 status: published
 silo: "C"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 41
 target_keyword: "llevar pedidos material reforma organizados sin liarse"
@@ -51,12 +52,6 @@ Cuando el material está atado a cada obra, al terminar sabes **exactamente lo q
 - [ ] Guarda albaranes y facturas del proveedor.
 - [ ] Apunta lo que te falta para no parar la obra.
 - [ ] Reparte el gasto de material por obra, no en montón.
-
----
-
-### El material atado a cada obra, no en un montón de albaranes
-
-Saber qué pediste, para qué obra y cuánto costó es lo que te dice si ganas dinero de verdad. Con KonquerAI llevas los materiales y gastos ligados a cada obra, sin albaranes sueltos por la furgoneta. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

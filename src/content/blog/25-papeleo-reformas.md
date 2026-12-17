@@ -4,6 +4,7 @@ slug: "papeleo-reformas"
 date: "2026-08-24"
 status: published
 silo: "C"
+pilar: "sistema"
 type: "pilar-resource"
 plan_row: 25
 target_keyword: "llevar presupuestos facturas reformas sin ordenador"
@@ -47,12 +48,6 @@ Hacerlo en papel y en la cabeza se puede, pero acabas perdiendo presupuestos, re
 - [ ] Apuntar el parte de cada obra en el momento.
 - [ ] Que la factura salga del presupuesto, sin repetir datos.
 - [ ] Llevar los cobros (anticipos y fases) en un solo sitio.
-
----
-
-### Todo el papeleo en un sitio, hecho desde el móvil
-
-Esto que parece mucho cabe en una sola herramienta pensada para el de a pie de obra. Con KonquerAI presupuestas, facturas en regla con Verifactu y ves lo que ganas y lo que te deben, desde el móvil y sin pelearte con nada. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

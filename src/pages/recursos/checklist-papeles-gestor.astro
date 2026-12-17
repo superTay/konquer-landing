@@ -1,0 +1,248 @@
+---
+/**
+ * Recurso gratis del paso 2 «Todo cuadra»: checklist de papeles que pide el gestor cada trimestre.
+ * Marcable en el móvil e imprimible en A4. URL fija: la enlaza el blog.
+ *
+ * Fechas y modelos comprobados en fuente oficial el 16-dic-2026:
+ * - Modelo 303 (IVA): del 1 al 20 de abril, julio y octubre; 4T del 1 al 30 de enero
+ *   (AEAT, instrucciones del modelo 303, 2026).
+ * - Modelo 130 (IRPF, estimación directa): mismas fechas; si el último día es sábado o inhábil,
+ *   pasa al primer día hábil siguiente (AEAT, ficha G601 e instrucciones del modelo 130).
+ * - Retenciones de trabajadores (111) y de alquiler (115): primeros 20 días naturales de abril,
+ *   julio, octubre y enero (RD 439/2007, Reglamento del IRPF, art. 108.1).
+ * - Libros registro de facturas expedidas, recibidas y bienes de inversión (RD 1624/1992, art. 62).
+ * No se afirman a propósito: el porcentaje del 130 ni sus exenciones (hay cambios de 2027 por el
+ * RDL 43/2026) ni la fecha límite de domiciliación (no la publica la ficha del modelo).
+ */
+import RecursoPagina from "../../components/recursos/RecursoPagina.astro";
+import { recursoPorSlug } from "../../lib/recursos";
+
+const recurso = recursoPorSlug("checklist-papeles-gestor");
+
+type Item = { id: string; t: string; d?: string };
+const bloques: { titulo: string; items: Item[] }[] = [
+  {
+    titulo: "1. Lo que has facturado",
+    items: [
+      { id: "v1", t: "Todas las facturas que has hecho en el trimestre", d: "Numeradas seguidas, sin saltos. Si falta un número, explica por qué." },
+      { id: "v2", t: "Las facturas rectificativas", d: "Las que hiciste para corregir o anular otra factura." },
+      { id: "v3", t: "Las facturas de anticipos", d: "Si cobraste una señal antes de empezar la obra." },
+      { id: "v4", t: "Marcadas las que llevan IVA del 10 % y las del 21 %", d: "Así tu gestor no tiene que adivinarlo." },
+      { id: "v5", t: "Avisadas las que hiciste sin IVA", d: "Por ejemplo, si trabajaste de subcontrata para otra empresa de construcción. Tu gestor tiene que saber por qué." },
+    ],
+  },
+  {
+    titulo: "2. Lo que has gastado",
+    items: [
+      { id: "g1", t: "Facturas del almacén, la ferretería y tus proveedores de material", d: "Factura con tu nombre y tu NIF. Con el ticket solo, muchas veces tu gestor no puede descontarte el IVA." },
+      { id: "g2", t: "Cada albarán con su factura al lado", d: "El albarán no es una factura. Si tienes albaranes sin factura, pídesela al proveedor ya." },
+      { id: "g3", t: "Facturas de subcontratas y colaboradores" },
+      { id: "g4", t: "Gastos de la furgoneta", d: "Gasoil, taller, ITV, seguro y la cuota del renting o del préstamo." },
+      { id: "g5", t: "Maquinaria, herramienta cara o vehículo que hayas comprado", d: "Apártalo: va en un libro aparte, el de bienes de inversión." },
+      { id: "g6", t: "Gastos fijos del negocio", d: "Alquiler del local o la nave, teléfono, seguros, gestoría." },
+      { id: "g7", t: "Los recibos de tu cuota de autónomo" },
+    ],
+  },
+  {
+    titulo: "3. El banco",
+    items: [
+      { id: "b1", t: "El extracto del trimestre de la cuenta del negocio", d: "En PDF o en Excel, de los tres meses enteros." },
+      { id: "b2", t: "Apuntado lo que cobraste o pagaste en efectivo", d: "Lo que no pasa por el banco, tu gestor no lo ve." },
+    ],
+  },
+  {
+    titulo: "4. Si tienes trabajadores o alquilas un local",
+    items: [
+      { id: "t1", t: "Nóminas y seguros sociales del trimestre" },
+      { id: "t2", t: "Altas, bajas o cambios de contrato", d: "Avísalo antes del cierre, no después." },
+      { id: "t3", t: "Recibos del alquiler del local o la nave", d: "Si pagas alquiler a un particular o una empresa, tu gestor puede tener que presentar las retenciones (modelo 115)." },
+    ],
+  },
+  {
+    titulo: "5. Avisos para tu gestor",
+    items: [
+      { id: "a1", t: "Obras cobradas que aún no has facturado" },
+      { id: "a2", t: "Facturas que te deben y no te han pagado", d: "Con el nombre del cliente y desde cuándo." },
+      { id: "a3", t: "Compras a proveedores de otro país de la Unión Europea" },
+      { id: "a4", t: "Cambios en el negocio", d: "Furgoneta nueva, cambio de cuenta del banco, una obra fuera de tu provincia, un socio nuevo." },
+    ],
+  },
+];
+
+const plazos = [
+  { t: "1.º trimestre", periodo: "enero, febrero y marzo", plazo: "del 1 al 20 de abril" },
+  { t: "2.º trimestre", periodo: "abril, mayo y junio", plazo: "del 1 al 20 de julio" },
+  { t: "3.º trimestre", periodo: "julio, agosto y septiembre", plazo: "del 1 al 20 de octubre" },
+  { t: "4.º trimestre", periodo: "octubre, noviembre y diciembre", plazo: "del 1 al 30 de enero" },
+];
+---
+
+<RecursoPagina
+  recurso={recurso}
+  description="Checklist gratis de los papeles que te pide el gestor cada trimestre: facturas, albaranes, gastos y banco. Con las fechas del 303 y el 130 según la Agencia Tributaria."
+  sub="La lista de todo lo que tienes que juntar para que tu gestor presente el IVA y el IRPF del trimestre sin llamarte tres veces. Márcala en el móvil o imprímela y tenla en la furgoneta."
+  uso={[
+    "Elige el trimestre y, unos días antes de que empiece el plazo, repasa la lista punto por punto.",
+    "Marca lo que ya tienes. Lo que quede sin marcar es lo que te falta pedir o buscar.",
+    "Cuando esté todo, mándaselo al gestor y apunta la fecha. Y el trimestre que viene, otra vez.",
+  ]}
+  ctaTitulo="¿Y si los papeles se ordenaran solos durante el trimestre?"
+  ctaTexto="Este checklist te dice qué falta. Si quieres dejar de buscar el albarán en la guantera, te enseño cómo las facturas de tus proveedores entran solas desde tu correo, se emparejan con su albarán y se las mandas a tu gestor en un clic."
+  pieHoja="Checklist gratis de KonquerAI · konquerai.com/recursos · Fechas según la Agencia Tributaria, revisadas el 16-12-2026: confírmalas cada año. ¿Quieres tener los papeles siempre en orden? WhatsApp 624 536 640."
+  revisado="2026-12-16"
+>
+  <form class="cl" onsubmit="return false" autocomplete="off">
+    <header class="h-cab">
+      <div>
+        <p class="h-titulo">Papeles para el gestor</p>
+        <p class="h-titulo-sub">Repásalo cada trimestre antes de mandárselo.</p>
+      </div>
+      <div class="cl-trim">
+        <fieldset class="cl-trim-sel">
+          <legend class="h-etiqueta">Trimestre</legend>
+          {["1T", "2T", "3T", "4T"].map((t) => (
+            <label class="cl-trim-op"><input type="checkbox" name={`trim_${t}`} /><span>{t}</span></label>
+          ))}
+        </fieldset>
+        <label class="h-campo cl-anyo"><span>Año</span><input class="h-in" name="anyo" inputmode="numeric" placeholder="2027" /></label>
+      </div>
+    </header>
+
+    <div class="cl-cols">
+      {bloques.map((b) => (
+        <section class="cl-bloque h-bloque">
+          <h2 class="h-seccion">{b.titulo}</h2>
+          <ul class="h-checks">
+            {b.items.map((it) => (
+              <li class="h-check">
+                <label>
+                  <input type="checkbox" name={it.id} />
+                  <span><span class="h-check-t">{it.t}</span>{it.d && <span class="h-check-d">{it.d}</span>}</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+
+      <section class="cl-bloque cl-plazos h-bloque">
+        <h2 class="h-seccion">Cuándo se presenta (IVA 303 e IRPF 130)</h2>
+        <table class="h-tabla cl-tabla">
+          <thead><tr><th>Trimestre</th><th>Meses</th><th>Plazo</th></tr></thead>
+          <tbody>
+            {plazos.map((p) => (
+              <tr><td><strong>{p.t}</strong></td><td>{p.periodo}</td><td>{p.plazo}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="h-nota">
+          Si el último día cae en sábado o festivo, el plazo pasa al siguiente día hábil. Si lo pagas
+          domiciliado, el plazo para domiciliar acaba unos días antes: pregúntale la fecha a tu gestor.
+          Las retenciones de trabajadores (111) y de alquiler (115) van en los primeros 20 días de
+          abril, julio, octubre y enero.
+        </p>
+      </section>
+    </div>
+
+    <div class="h-campos is-3 cl-envio">
+      <label class="h-campo"><span>Se lo mando al gestor el día</span><input class="h-in" name="envio_fecha" placeholder="dd/mm/aaaa" /></label>
+      <label class="h-campo"><span>Me ha pedido además</span><input class="h-in" name="envio_extra" /></label>
+      <label class="h-campo"><span>Notas</span><input class="h-in" name="envio_notas" /></label>
+    </div>
+  </form>
+
+  <Fragment slot="guia">
+    <h2>Qué presenta tu gestor cada trimestre, en palabras de obra</h2>
+    <p>
+      Cada tres meses tu gestor presenta, como mínimo, dos papeles a Hacienda con lo que tú le das.
+      Si le falta algo, o te llama o lo presenta incompleto. Por eso conviene tenerlo todo junto antes
+      de que empiece el plazo, no el día 19.
+    </p>
+    <ul>
+      <li><strong>El modelo 303, el del IVA.</strong> Es la cuenta del IVA del trimestre: el IVA que has cobrado en tus facturas menos el que has pagado en tus compras. Si cobraste más del que pagaste, la diferencia se paga a Hacienda.</li>
+      <li><strong>El modelo 130, el adelanto del IRPF.</strong> Es un pago a cuenta de tu renta por lo que ganas con el negocio, si estás en estimación directa. Si estás en módulos o tu gestor te dice que no te toca, no lo presentas: cada caso es distinto.</li>
+    </ul>
+    <p>
+      Las fechas son las mismas para los dos: del 1 al 20 de abril, julio y octubre, y del 1 al 30 de
+      enero para el último trimestre del año. En enero, además, tu gestor suele preparar el resumen
+      anual del IVA (modelo 390), si te toca, en el mismo plazo.
+    </p>
+
+    <h3>Por qué tantos papeles</h3>
+    <p>
+      Porque el IVA que pagas en una compra solo te lo puedes descontar si tienes la factura bien
+      hecha, a tu nombre y con tu NIF. Un ticket de la gasolinera o un albarán del almacén no bastan.
+      Cada factura que se pierde en la guantera es IVA que pagas de más. Lo contamos en
+      <a href="/blog/gastos-desgravables-reformas/">los gastos que te puedes desgravar en reformas</a>.
+    </p>
+
+    <h3>Y después, guárdalos</h3>
+    <p>
+      Hacienda puede revisarte durante 4 años y el Código de Comercio pide guardar la documentación 6
+      años, así que lo seguro es guardar las facturas 6 años, en papel o en digital. Te lo explicamos
+      en <a href="/blog/guardar-facturas-reformas/">cuántos años tienes que guardar las facturas</a>.
+    </p>
+
+    <p class="rc-nota">
+      Esta lista no sustituye a tu gestor: cada negocio tiene sus cosas. Úsala para ir preparado y
+      pregúntale qué más necesita en tu caso.
+    </p>
+
+    <h3>Fuentes oficiales</h3>
+    <ul class="rc-fuentes">
+      <li><a href="https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/iva/modelo-303-iva-autoliquidacion_/instrucciones-2026.html" target="_blank" rel="noopener">Agencia Tributaria: instrucciones del modelo 303 (IVA), plazos de presentación</a></li>
+      <li><a href="https://sede.agenciatributaria.gob.es/Sede/procedimientos/G601.shtml" target="_blank" rel="noopener">Agencia Tributaria: modelo 130 (IRPF, pago fraccionado en estimación directa)</a></li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" target="_blank" rel="noopener">BOE: Reglamento del IRPF (Real Decreto 439/2007), artículo 108, plazos de las retenciones</a></li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925" target="_blank" rel="noopener">BOE: Reglamento del IVA (Real Decreto 1624/1992), artículo 62, libros registro de facturas</a></li>
+    </ul>
+  </Fragment>
+</RecursoPagina>
+
+<style>
+  .cl-trim { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1rem 1.5rem; }
+  .cl-trim-sel { border: none; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .cl-trim-sel legend { width: 100%; margin-bottom: 0.25rem; }
+  .cl-trim-op {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-weight: 700;
+    font-family: var(--font-heading);
+    cursor: pointer;
+  }
+  .cl-trim-op input {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid var(--color-ink);
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  .cl-trim-op input:checked { background: var(--color-teal-dark); border-color: var(--color-teal-dark); box-shadow: inset 0 0 0 3px #fff; }
+  .cl-trim-op input:focus-visible { outline: 2px solid var(--color-teal); outline-offset: 2px; }
+  .cl-anyo { width: 6rem; }
+
+  .cl-cols { display: grid; gap: 0 2rem; }
+  @media (min-width: 800px) { .cl-cols { grid-template-columns: 1fr 1fr; } }
+
+  .cl-tabla td { padding-block: 0.4rem; font-size: 0.875rem; }
+  .cl-plazos { background: var(--color-teal-light); border-radius: var(--radius-lg); padding: 0 1rem 1rem; margin-top: 1.25rem; }
+  .cl-plazos .h-seccion { border-bottom-color: rgba(0, 155, 137, 0.3); padding-top: 1rem; margin-top: 0; }
+  .cl-envio { margin-top: 1.5rem; }
+
+  @media print {
+    .cl-cols { grid-template-columns: 1fr 1fr; gap: 0 1.25rem; }
+    .h-check label { padding: 0.12rem 0.1rem; gap: 0.5rem; }
+    .h-seccion { margin-top: 0.6rem; margin-bottom: 0.2rem; }
+    .h-titulo { font-size: 17pt; }
+    .cl-plazos .h-nota { font-size: 7.5pt; margin-top: 0.3rem; }
+    .h-check input[type="checkbox"] { width: 0.95rem; height: 0.95rem; border-width: 1.5px; }
+    .h-check-d { font-size: 7.5pt; }
+    .h-cab { padding-bottom: 0.6rem; grid-template-columns: 1fr auto; }
+    .cl-plazos { padding: 0 0.6rem 0.6rem; margin-top: 0.8rem; }
+    .cl-plazos .h-seccion { padding-top: 0.6rem; }
+    .cl-tabla td { padding-block: 0.15rem; font-size: 8.5pt; }
+    .cl-envio { margin-top: 0.8rem; grid-template-columns: repeat(3, 1fr); }
+  }
+</style>

@@ -5,6 +5,7 @@ date: "2026-07-27"
 status: published
 review: approved 2026-07-26T18:49:50.460Z
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 10
 target_keyword: "factura reforma particular Verifactu datos obligatorios"
@@ -63,12 +64,6 @@ Todo esto lo genera el programa por ti: tú no tienes que dibujar ningún QR ni 
 - [ ] Aplica el 10% o el 21% según la reforma.
 - [ ] Asegúrate de que la factura sale con QR y leyenda "VERI*FACTU".
 - [ ] Emítela en el momento de la operación.
-
----
-
-### Que la factura salga bien sin que tengas que pensarla
-
-Acordarte de cada dato obligatorio factura tras factura cansa. KonquerAI te pide lo justo y saca la factura completa, con el QR y la leyenda de Verifactu y el IVA correcto, lista para entregar. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

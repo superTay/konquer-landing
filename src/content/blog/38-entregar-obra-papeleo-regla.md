@@ -4,6 +4,7 @@ slug: "entregar-obra-papeleo-regla"
 date: "2026-09-15"
 status: published
 silo: "C"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 38
 target_keyword: "entregar reforma terminada papeleo factura final"
@@ -43,12 +44,6 @@ Date una vuelta con el cliente por la obra terminada antes de entregar. Si algo 
 - [ ] Ten por escrito los extras acordados.
 - [ ] Deja clara la garantía de lo que has hecho.
 - [ ] Haz el repaso final con el cliente antes de cobrar.
-
----
-
-### Cierra cada obra cobrando limpio y dejando buena imagen
-
-Entregar con la factura cuadrada y los papeles en regla es lo que hace que cobres antes y que te recomienden. Con KonquerAI la factura final sale sola con todo descontado, así cierras la obra sin echarle la tarde. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

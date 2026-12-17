@@ -4,6 +4,7 @@ slug: "partidas-olvidadas-presupuesto"
 date: "2026-08-21"
 status: published
 silo: "D"
+pilar: "presupuesto"
 type: "escalable"
 plan_row: 24
 target_keyword: "partidas que se olvidan presupuestar reforma"
@@ -35,12 +36,6 @@ imagen: "images/partidas-olvidadas-presupuesto.webp"
 Con una **lista fija** que repases en cada presupuesto. No te fíes de la memoria: ten estas 7 partidas siempre delante y márcalas una a una. Lo que se mira, no se olvida.
 
 Y deja por escrito en el presupuesto lo que entra y lo que no. Así, si el imprevisto aparece, lo cobras sin discusión.
-
----
-
-### Que no se te escape ni una partida
-
-Lo ideal es presupuestar siempre con la misma plantilla, para que ninguna de estas 7 se quede fuera. Con KonquerAI partes de tu propia plantilla y no se te olvida nada: presupuestas completo y con margen, en un momento. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

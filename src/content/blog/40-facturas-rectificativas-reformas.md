@@ -4,6 +4,7 @@ slug: "facturas-rectificativas-reformas"
 date: "2026-09-18"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 40
 target_keyword: "factura rectificativa reforma cuándo cómo hacerla"
@@ -52,12 +53,6 @@ Con Verifactu, las facturas quedan registradas; manipular una es justo lo que la
 - [ ] Indica siempre qué factura corrige y por qué.
 - [ ] Elige por diferencias o por sustitución.
 - [ ] Nunca borres ni manipules la original.
-
----
-
-### Corregir una factura sin liarte ni saltarte la ley
-
-Equivocarse en una factura pasa; lo que no puede pasar es "arreglarla" mal. Con KonquerAI haces la rectificativa en un par de clics, bien enlazada a la original y cumpliendo Verifactu. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

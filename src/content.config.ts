@@ -19,6 +19,9 @@ const blog = defineCollection({
         ymyl: z.boolean().default(false),
         schema: z.string().optional(),
         silo: z.string().optional(),
+        // Pilar del sistema KonquerAI (plan de contenido de 16-dic-2026). Decide el CTA del post
+        // (recurso gratis + WhatsApp) y, en las piezas madre (type: pilar), qué satélites se listan.
+        pilar: z.enum(['sistema', 'presupuesto', 'cuadra', 'caja']).optional(),
         type: z.string().optional(),
         plan_row: z.number().optional(),
         status: z.string().optional(),

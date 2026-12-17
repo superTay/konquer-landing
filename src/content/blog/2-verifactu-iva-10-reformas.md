@@ -5,6 +5,7 @@ date: "2026-07-13"
 status: published
 review: approved 2026-07-12T17:04:02.545Z
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 2
 target_keyword: "Verifactu IVA 10% reformas factura"
@@ -76,12 +77,6 @@ Por eso la regla de oro es simple: **el 10% solo cuando estás seguro de las tre
 - [ ] ¿He desglosado material y mano de obra?
 - [ ] ¿He puesto la mención del art. 91.Uno.2.10º?
 - [ ] ¿Tengo la declaración firmada del cliente?
-
----
-
-### Tú a lo tuyo, que es la obra
-
-Saber esto está bien, pero estar pendiente de cada requisito factura a factura quita tiempo y da dolores de cabeza. **KonquerAI te lo deja hecho**: pones si el cliente es particular y la vivienda cumple, y la factura sale con el 10% bien aplicado, el desglose y la mención que pide Hacienda, ya preparada para Verifactu. Sin sustos y sin pelearte con papeles. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

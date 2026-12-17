@@ -4,6 +4,7 @@ slug: "cliente-no-paga-reforma"
 date: "2026-09-04"
 status: published
 silo: "D"
+pilar: "caja"
 type: "escalable"
 plan_row: 32
 target_keyword: "cliente no paga reforma terminada qué hacer"
@@ -44,12 +45,6 @@ Todo esto es mucho más fácil si desde el principio tienes **presupuesto firmad
 - [ ] Guarda presupuesto, contrato, factura y prueba de entrega.
 
 > Esto es una guía general, no asesoría legal. Para tu caso concreto, habla con un abogado.
-
----
-
-### El mejor seguro contra impagos es el orden
-
-Tener presupuesto, contrato y facturas de cada obra a mano es lo que te da fuerza si alguien no paga. Con KonquerAI lo tienes todo guardado y localizado, listo para reclamar si hace falta. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

@@ -5,6 +5,7 @@ date: "2026-08-04"
 status: published
 review: approved 2026-08-03T19:20:19.713Z
 silo: "A"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 15
 target_keyword: "Verifactu carpinteros autónomos"
@@ -53,12 +54,6 @@ Deja de ser legal. Word y Excel permiten cambiar facturas y eso es lo que Verifa
 - [ ] Si es Word o Excel, busca un programa que cumpla Verifactu.
 - [ ] En cada trabajo, calcula el reparto material/mano de obra para aplicar bien el 10% o el 21%.
 - [ ] Pruébalo durante 2026.
-
----
-
-### Tú con la madera, el papeleo que se cumpla solo
-
-Calcular en cada factura si va al 10% o al 21% cansa y se presta a errores. KonquerAI lo hace por ti: metes el material y la mano de obra y la factura sale con el IVA correcto y en regla con Verifactu. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

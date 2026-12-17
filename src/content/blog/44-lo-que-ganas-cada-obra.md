@@ -4,6 +4,7 @@ slug: "lo-que-ganas-cada-obra"
 date: "2026-09-25"
 status: published
 silo: "C"
+pilar: "caja"
 type: "escalable"
 plan_row: 44
 target_keyword: "saber lo que ganas en cada reforma margen real"
@@ -51,12 +52,6 @@ Sin ese número, repites los mismos errores obra tras obra.
 - [ ] Resta material, horas y gastos a cada obra.
 - [ ] Mira el beneficio real, no el total facturado.
 - [ ] Usa ese dato para ajustar precios y elegir obras.
-
----
-
-### El número que de verdad importa, sin pelearte con el Excel
-
-Saber lo que ganas en cada obra es lo que te hace ganar más en la siguiente. Con KonquerAI tienes el material, los gastos y los cobros de cada obra en un sitio, así ves tu beneficio real sin montar hojas de cálculo. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

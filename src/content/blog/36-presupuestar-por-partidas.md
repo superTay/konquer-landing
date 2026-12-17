@@ -4,6 +4,7 @@ slug: "presupuestar-por-partidas"
 date: "2026-09-11"
 status: published
 silo: "D"
+pilar: "presupuesto"
 type: "escalable"
 plan_row: 36
 target_keyword: "presupuestar por partidas reforma cliente no discuta precio"
@@ -52,12 +53,6 @@ Cuando el cliente ve el desglose pasan tres cosas:
 - [ ] Pon el precio de cada una, no solo el total.
 - [ ] Deja que el cliente vea dónde se va el dinero.
 - [ ] Si quiere ajustar, que recorte partidas, no que te regatee el total.
-
----
-
-### El mismo precio convence más cuando se entiende
-
-Presupuestar por partidas no te hace más barato; te hace parecer más serio y te ahorra regateos. Con KonquerAI montas presupuestos desglosados y con buena imagen en minutos, de esos que el cliente entiende y firma. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

@@ -4,6 +4,7 @@ slug: "verifactu-vs-factura-electronica"
 date: "2026-09-08"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 34
 target_keyword: "Verifactu o factura electrónica cuál obliga autónomo reformas"
@@ -43,12 +44,6 @@ La buena noticia: si trabajas con un programa serio, se va actualizando para cum
 - [ ] Verifactu es lo que te afecta ya (programa legal + QR).
 - [ ] La factura electrónica entre profesionales llegará después.
 - [ ] Con un buen programa, te adaptas a ambas sin liarte.
-
----
-
-### Tú a tus obras; que el programa se ocupe de cumplir la ley
-
-Verifactu hoy, factura electrónica mañana: lo que no quieres es estar pendiente de cada cambio de normativa. Con KonquerAI facturas cumpliendo lo que toca en cada momento, sin tener que entender la letra pequeña. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 

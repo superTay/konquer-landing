@@ -4,6 +4,7 @@ slug: "resenas-google-reformas"
 date: "2026-08-14"
 status: published
 silo: "C"
+pilar: "presupuesto"
 type: "escalable"
 plan_row: 20
 target_keyword: "conseguir reseñas Google reformas"
@@ -43,12 +44,6 @@ Tres reglas:
 ## ¿Y si me dejan una reseña regular?
 
 Contéstala siempre, con educación y sin entrar al trapo. Un cliente futuro no mira solo las estrellas, mira **cómo respondes** cuando algo no fue perfecto. Una buena respuesta a una crítica vende más que diez reseñas de cinco estrellas.
-
----
-
-### Que pedir reseñas no se te olvide
-
-Lo difícil de esto es acordarse al cerrar cada obra, con las prisas. KonquerAI te lo recuerda al terminar el trabajo y le manda al cliente el enlace para que deje la reseña en un toque. Tú a la siguiente obra. [Quítate el papeleo de encima →](https://www.konquerai.com/).
 
 ---
 

@@ -1,0 +1,174 @@
+/* Hoja rellenable e imprimible de los recursos gratis (/recursos/*).
+   Clases con prefijo h- para no chocar con el resto de la web. Las importa RecursoPagina. */
+
+.hoja {
+  --h-linea: #C9D3D6;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.h-cab {
+  display: grid;
+  gap: 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 3px solid var(--color-teal);
+}
+@media (min-width: 700px) {
+  .h-cab { grid-template-columns: 1fr auto; align-items: start; }
+}
+
+.h-titulo {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--color-ink);
+}
+.h-titulo-sub { margin-top: 0.375rem; color: var(--color-slate); font-size: 0.9375rem; }
+
+.h-seccion {
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.375rem;
+  border-bottom: 1px solid var(--color-border);
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-teal-dark);
+}
+
+.h-campos {
+  display: grid;
+  gap: 0.75rem 1.25rem;
+}
+@media (min-width: 600px) {
+  .h-campos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .h-campos.is-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .h-campo.is-ancho { grid-column: 1 / -1; }
+}
+
+.h-campo { display: flex; flex-direction: column; gap: 0.125rem; min-width: 0; }
+.h-campo > span,
+.h-etiqueta {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-slate);
+}
+
+/* Campo de escribir: una raya, como en un papel. */
+.h-in {
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  color: var(--color-ink);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--h-linea);
+  border-radius: 0;
+  padding: 0.375rem 0.125rem;
+  min-height: 2.25rem;
+}
+.h-in::placeholder { color: #A3AFB3; }
+.h-in:focus { outline: none; border-bottom-color: var(--color-teal); background: var(--color-teal-hover); }
+textarea.h-in { resize: vertical; min-height: 3.25rem; line-height: 1.45; }
+select.h-in { appearance: auto; cursor: pointer; }
+.h-in.is-num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.h-nota { font-size: 0.8125rem; color: var(--color-slate); line-height: 1.45; margin-top: 0.5rem; }
+
+/* Tablas */
+.h-tabla-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.h-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.h-tabla th {
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--color-slate);
+  padding: 0.5rem 0.375rem;
+  border-bottom: 2px solid var(--color-ink);
+  white-space: nowrap;
+}
+.h-tabla td {
+  padding: 0.125rem 0.375rem;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+.h-tabla td .h-in { border-bottom-color: transparent; }
+.h-tabla td .h-in:focus { border-bottom-color: var(--color-teal); }
+.h-num { text-align: right !important; white-space: nowrap; }
+.h-calc { font-weight: 600; text-align: right; white-space: nowrap; padding-inline: 0.375rem; }
+
+/* Casillas */
+.h-checks { list-style: none; display: grid; gap: 0.125rem; }
+.h-check label {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px dashed var(--color-border);
+  cursor: pointer;
+}
+.h-check input[type="checkbox"] {
+  flex: none;
+  appearance: none;
+  -webkit-appearance: none;
+  width: 1.375rem;
+  height: 1.375rem;
+  margin-top: 0.0625rem;
+  border: 2px solid var(--color-ink);
+  border-radius: 4px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.h-check input[type="checkbox"]::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.8rem;
+  border: solid #fff;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg) translate(-1px, -1px);
+  opacity: 0;
+}
+.h-check input[type="checkbox"]:checked { background: var(--color-teal-dark); border-color: var(--color-teal-dark); }
+.h-check input[type="checkbox"]:checked::after { opacity: 1; }
+.h-check input[type="checkbox"]:focus-visible { outline: 2px solid var(--color-teal); outline-offset: 2px; }
+.h-check-t { font-weight: 600; color: var(--color-ink); }
+.h-check-d { display: block; font-size: 0.8125rem; color: var(--color-slate); margin-top: 0.125rem; }
+
+.h-firma {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+@media (min-width: 600px) { .h-firma { grid-template-columns: 1fr 1fr; } }
+.h-firma-caja {
+  border-bottom: 1px solid var(--color-ink);
+  min-height: 4rem;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--color-slate);
+}
+
+@media print {
+  .hoja { font-size: 9.5pt; }
+  .h-in { min-height: 0; padding: 0.15rem 0.1rem; }
+  textarea.h-in { resize: none; overflow: hidden; }
+  select.h-in { appearance: none; -webkit-appearance: none; }
+  .h-tabla-wrap { overflow: visible; }
+  .h-seccion { margin-top: 0.9rem; margin-bottom: 0.4rem; break-after: avoid; }
+  .h-tabla tr, .h-check, .h-bloque { break-inside: avoid; }
+}

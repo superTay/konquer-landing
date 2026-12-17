@@ -4,6 +4,7 @@ slug: "iva-10-21-reformas"
 date: "2026-08-25"
 status: published
 silo: "B"
+pilar: "cuadra"
 type: "escalable"
 plan_row: 26
 target_keyword: "IVA 10 o 21 reforma cuál aplicar"
@@ -42,12 +43,6 @@ Pregúntate tres cosas. Si las tres son "sí", es **10%**. Si alguna es "no", es
 ## ¿Y si me equivoco?
 
 Si pones el 10% sin que tocara, Hacienda puede reclamarte la diferencia hasta el 21% **de toda la obra**, más recargo. En una reforma de 10.000 €, eso son 1.100 € de tu bolsillo. Por eso, ante la duda, mira las tres preguntas y, si no lo tienes claro, pregunta a tu asesor.
-
----
-
-### El IVA correcto en cada factura, sin pensarlo
-
-Tener que decidir 10 o 21 en cada factura es donde más se falla. Con KonquerAI lo resuelves con dos datos (tipo de cliente y reparto de material) y la factura sale con el IVA que toca, en regla con Verifactu. [Factura sin sustos con KonquerAI →](https://www.konquerai.com/).
 
 ---
 
