@@ -1,8 +1,8 @@
 ---
 title: "Presupuesto en el día: cómo hacerlo desde la obra sin pasar las noches en el ordenador"
 slug: "presupuesto-en-el-dia"
-date: "2026-12-16"
-status: pending
+date: "2026-12-21"
+status: published
 pilar: "presupuesto"
 silo: "presupuesto"
 type: "pilar"
