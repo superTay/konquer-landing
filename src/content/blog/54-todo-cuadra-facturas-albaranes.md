@@ -2,7 +2,7 @@
 title: "Todo cuadra: cómo llevar facturas y albaranes de tus obras sin carpetas ni sustos en el trimestre"
 slug: "todo-cuadra-facturas-albaranes"
 date: "2026-12-16"
-status: draft
+status: pending
 pilar: "cuadra"
 silo: "cuadra"
 type: "pilar"
